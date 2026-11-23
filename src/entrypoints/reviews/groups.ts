@@ -9,7 +9,7 @@ export interface OriginGroup {
 
 export type CheckState = 'none' | 'some' | 'all';
 
-function hostOf(origin: string): string {
+export function hostOf(origin: string): string {
   try {
     return new URL(origin).host || origin;
   } catch {

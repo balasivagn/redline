@@ -17,18 +17,18 @@ export function copiedMessage(count: number, format: CopyFormat): string {
   return `Copied ${count} comment${count === 1 ? '' : 's'} as ${FORMAT_LABEL[format]}`;
 }
 
-/** All comments on every page (listAll, then listPages for every key). */
-export async function loadAllAnnotations(): Promise<Annotation[]> {
+/** Load comments for the exact origin, optionally restricted to checked pages. */
+export async function loadSiteAnnotations(origin: string, checked?: ReadonlySet<string>): Promise<Annotation[]> {
   const pages = await rpc('ann/listAll', {});
-  if (pages.length === 0) return [];
-  return rpc('ann/listPages', { pageKeys: pages.map((p) => p.pageKey) });
+  const pageKeys = pages.filter((p) => p.origin === origin && (!checked || checked.has(p.pageKey))).map((p) => p.pageKey);
+  return pageKeys.length ? rpc('ann/listPages', { pageKeys }) : [];
 }
 
 export interface ScopeContext {
   /** Annotations currently shown in the list (already in display order). */
   annotations: readonly Annotation[];
   selectedIds: ReadonlySet<string>;
-  loadAll?: () => Promise<Annotation[]>;
+  siteOrigin?: string;
 }
 
 /** Turn a copy scope into the annotations to export. */
@@ -39,7 +39,7 @@ export async function resolveScope(scope: ListScope, ctx: ScopeContext): Promise
     case 'page':
       return [...ctx.annotations];
     case 'all':
-      return (ctx.loadAll ?? loadAllAnnotations)();
+      return ctx.siteOrigin ? loadSiteAnnotations(ctx.siteOrigin) : [];
   }
 }
 

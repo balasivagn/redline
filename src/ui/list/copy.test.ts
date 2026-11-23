@@ -16,7 +16,7 @@ import {
   defaultScope,
   effectiveScope,
   formatAnnotations,
-  loadAllAnnotations,
+  loadSiteAnnotations,
   resolveScope,
 } from './copy';
 
@@ -34,10 +34,8 @@ describe('copy scope resolution', () => {
     expect(await resolveScope('page', { annotations: list, selectedIds: new Set(['a1']) })).toEqual(list);
   });
 
-  it('all loads through the loader (listAll → listPages)', async () => {
-    const loadAll = vi.fn().mockResolvedValue([a1]);
-    expect(await resolveScope('all', { annotations: list, selectedIds: new Set(), loadAll })).toEqual([a1]);
-    expect(loadAll).toHaveBeenCalledOnce();
+  it('all without a site returns nothing', async () => {
+    expect(await resolveScope('all', { annotations: list, selectedIds: new Set() })).toEqual([]);
   });
 
   it('default / effective scope fall back when nothing is selected', () => {
@@ -50,24 +48,38 @@ describe('copy scope resolution', () => {
   });
 });
 
-describe('loadAllAnnotations', () => {
+describe('loadSiteAnnotations', () => {
+  const origin = 'http://localhost:3000';
   beforeEach(() => {
     vi.mocked(rpc).mockReset();
   });
 
-  it('lists pages then fetches every key', async () => {
+  it('all fetches only pages on the exact origin, including its port', async () => {
     vi.mocked(rpc).mockImplementation((async (type: string) => {
-      if (type === 'ann/listAll') return [{ pageKey: 'k1' }, { pageKey: 'k2' }];
+      if (type === 'ann/listAll') return [
+        { pageKey: 'k1', origin },
+        { pageKey: 'k2', origin },
+        { pageKey: 'k3', origin: 'http://localhost:3001' },
+        { pageKey: 'k4', origin: 'https://localhost:3000' },
+      ];
       if (type === 'ann/listPages') return [a1, a2];
       throw new Error(type);
     }) as never);
-    expect(await loadAllAnnotations()).toEqual([a1, a2]);
+    expect(await resolveScope('all', { annotations: [], selectedIds: new Set(), siteOrigin: origin })).toEqual([a1, a2]);
     expect(rpc).toHaveBeenLastCalledWith('ann/listPages', { pageKeys: ['k1', 'k2'] });
+  });
+
+  it('intersects checked keys with the site pages', async () => {
+    vi.mocked(rpc)
+      .mockResolvedValueOnce([{ pageKey: 'k1', origin }, { pageKey: 'k2', origin }, { pageKey: 'k3', origin: 'https://other.test' }] as never)
+      .mockResolvedValueOnce([a2] as never);
+    expect(await loadSiteAnnotations(origin, new Set(['k2', 'k3']))).toEqual([a2]);
+    expect(rpc).toHaveBeenLastCalledWith('ann/listPages', { pageKeys: ['k2'] });
   });
 
   it('skips the second call when there are no pages', async () => {
     vi.mocked(rpc).mockResolvedValueOnce([] as never);
-    expect(await loadAllAnnotations()).toEqual([]);
+    expect(await loadSiteAnnotations(origin)).toEqual([]);
     expect(rpc).toHaveBeenCalledTimes(1);
   });
 });

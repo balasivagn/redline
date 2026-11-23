@@ -1,14 +1,14 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { onRedlineEvent, rpc } from '../../core/rpc';
 import type { Annotation, PageSummary } from '../../core/schema';
 import { CopyMenu, type CopyScopeOption } from '../../ui/list/CopyMenu';
-import { loadAllAnnotations } from '../../ui/list/copy';
+import { loadSiteAnnotations } from '../../ui/list/copy';
 import { ReviewList } from '../../ui/list/ReviewList';
 import { ToastHost, useToasts } from '../../ui/list/Toast';
 import { formatRelativeTime } from '../../ui/list/time';
 import { useSettings } from '../../ui/list/useSettings';
 import { cn } from '../../ui/shared/cn';
-import { groupByOrigin, hashForPage, originCheckState, pageFromHash, toggleOrigin, togglePage, type OriginGroup } from './groups';
+import { groupByOrigin, hashForPage, hostOf, originCheckState, pageFromHash, toggleOrigin, togglePage, type OriginGroup } from './groups';
 import { filterPages, tokenize } from './search';
 
 const focusRing = 'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rl-accent-2';
@@ -28,13 +28,19 @@ export function App() {
   const [error, setError] = useState('');
   const [query, setQuery] = useState('');
   const [checked, setChecked] = useState<ReadonlySet<string>>(new Set());
+  const [site, setSite] = useState<string>();
   const [openKey, setOpenKey] = useState<string | null>(() => pageFromHash(location.hash));
+  const [pendingDelete, setPendingDelete] = useState<string[] | null>(null);
+  const [deleting, setDeleting] = useState(false);
   const [annotations, setAnnotations] = useState<Record<string, Annotation[]> | undefined>();
   const [now, setNow] = useState(() => Date.now());
+  const loadSequence = useRef(0);
 
   const load = useCallback(async () => {
+    const sequence = ++loadSequence.current;
     try {
       const rows = await rpc('ann/listAll', {});
+      if (sequence !== loadSequence.current) return;
       setPages(rows);
       setError('');
       const alive = new Set(rows.map((r) => r.pageKey));
@@ -43,6 +49,7 @@ export function App() {
         return next.size === c.size ? c : next;
       });
     } catch (e) {
+      if (sequence !== loadSequence.current) return;
       setError(e instanceof Error ? e.message : String(e));
       setPages((p) => p ?? []);
     }
@@ -64,7 +71,11 @@ export function App() {
   }, [load]);
 
   useEffect(() => {
-    const onHash = () => setOpenKey(pageFromHash(location.hash));
+    const onHash = () => {
+      setOpenKey(pageFromHash(location.hash));
+      setSite(undefined);
+      setChecked(new Set());
+    };
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
@@ -95,22 +106,61 @@ export function App() {
   const groups = useMemo(() => groupByOrigin(matches.map((m) => m.page)), [matches]);
   const total = (pages ?? []).reduce((n, p) => n + p.count, 0);
 
-  const selectPage = (key: string) => {
-    setOpenKey(key);
-    history.replaceState(null, '', hashForPage(key));
+  const openPage = pages?.find((p) => p.pageKey === openKey);
+  const linkedOrigin = openKey ? URL.parse(openKey)?.origin : undefined;
+  const activeOrigin = site ?? openPage?.origin ?? pages?.find((p) => p.origin === linkedOrigin)?.origin ?? pages?.[0]?.origin;
+  const activeSite = pages?.find((p) => p.origin === activeOrigin);
+  const activeHost = activeOrigin ? hostOf(activeOrigin) : undefined;
+
+  const selectPage = (page: PageSummary) => {
+    setSite(page.origin);
+    if (page.origin !== activeOrigin) setChecked(new Set());
+    setOpenKey(page.pageKey);
+    history.replaceState(null, '', hashForPage(page.pageKey));
   };
 
   const scopes: CopyScopeOption[] = [
     { id: 'checked', label: `Checked pages${checked.size ? ` (${checked.size})` : ''}`, disabled: checked.size === 0 },
-    { id: 'all', label: 'All pages' },
+    { id: 'all', label: `All pages on ${activeHost ?? 'this site'}`, disabled: !activeSite },
   ];
-  const resolve = async (scope: string): Promise<Annotation[]> => {
-    if (scope === 'all') return loadAllAnnotations();
-    const keys = [...checked];
-    return keys.length ? rpc('ann/listPages', { pageKeys: keys }) : [];
+  const resolve = async (scope: string): Promise<Annotation[]> =>
+    activeOrigin ? loadSiteAnnotations(activeOrigin, scope === 'checked' ? checked : undefined) : [];
+
+  const reportError = (e: unknown) => push(e instanceof Error ? e.message : String(e), { kind: 'error' });
+  const prepareDelete = async () => {
+    setDeleting(true);
+    try {
+      const rows = await resolve('checked');
+      if (rows.length) setPendingDelete(rows.map((a) => a.id));
+      else push('No comments to delete');
+    } catch (e) {
+      reportError(e);
+    } finally {
+      setDeleting(false);
+    }
   };
 
-  const openPage = pages?.find((p) => p.pageKey === openKey);
+  const deleteChecked = async () => {
+    if (!pendingDelete) return;
+    setDeleting(true);
+    try {
+      const { deleted } = await rpc('ann/delete', { ids: pendingDelete });
+      setPendingDelete(null);
+      void load();
+      if (deleted.length) {
+        push(`Deleted ${deleted.length} comment${deleted.length === 1 ? '' : 's'}`, {
+          action: {
+            label: 'Undo',
+            run: () => void rpc('ann/restore', { annotations: deleted }).then(load).catch(reportError),
+          },
+        });
+      }
+    } catch (e) {
+      reportError(e);
+    } finally {
+      setDeleting(false);
+    }
+  };
 
   return (
     <div className="flex h-screen flex-col bg-rl-ink text-rl-text">
@@ -134,19 +184,38 @@ export function App() {
             />
           </label>
           <CopyMenu
-            label={checked.size ? `Copy ${checked.size} page${checked.size === 1 ? '' : 's'}` : 'Copy'}
+            label={checked.size ? `Copy ${checked.size} page${checked.size === 1 ? '' : 's'}` : activeSite ? `Copy ${activeHost}` : 'Copy'}
             scopes={scopes}
             defaultScope={checked.size ? 'checked' : 'all'}
             defaultFormat={settings.copyFormat}
             resolve={resolve}
             onToast={(m, kind) => push(m, { kind })}
-            disabled={!pages || pages.length === 0}
+            disabled={!activeSite}
           />
+          <button
+            type="button"
+            disabled={!checked.size || deleting || !!pendingDelete}
+            onClick={() => void prepareDelete()}
+            className={cn('rounded-md border border-rl-accent/50 px-2.5 py-1 text-sm text-rl-accent-2 hover:bg-rl-accent/10 disabled:opacity-50', focusRing)}
+          >
+            Delete comments on checked pages
+          </button>
         </div>
       </header>
+      {pendingDelete && (
+        <div role="alertdialog" aria-label="Confirm deletion of comments on checked pages" className="flex flex-wrap items-center gap-3 border-b border-rl-line bg-rl-ink-2 px-5 py-3">
+          <p className="flex-1 font-medium">Delete {pendingDelete.length} comment{pendingDelete.length === 1 ? '' : 's'} from the checked pages?</p>
+          <button type="button" autoFocus disabled={deleting} onClick={() => setPendingDelete(null)} className={cn('rounded-md border border-rl-line px-2.5 py-1', focusRing)}>
+            Cancel
+          </button>
+          <button type="button" disabled={deleting} onClick={() => void deleteChecked()} className={cn('rounded-md bg-rl-accent px-2.5 py-1 font-medium text-white disabled:opacity-50', focusRing)}>
+            Delete comments
+          </button>
+        </div>
+      )}
 
       <div className="flex min-h-0 flex-1">
-        <nav aria-label="Pages" className="w-[min(520px,48%)] shrink-0 overflow-y-auto border-r border-rl-line">
+        <nav aria-label="Pages" inert={deleting || !!pendingDelete} className="w-[min(520px,48%)] shrink-0 overflow-y-auto border-r border-rl-line">
           {pages === null && <p className="p-6 text-center text-rl-muted">Loading…</p>}
           {error && <p className="p-4 text-rl-accent-2">Couldn&apos;t load reviews: {error}</p>}
           {pages && pages.length === 0 && !error && (
@@ -169,36 +238,44 @@ export function App() {
               now={now}
               searching={searching}
               matchCount={matchCount}
-              onToggleOrigin={() => setChecked(toggleOrigin(g, checked))}
-              onTogglePage={(k) => setChecked(togglePage(checked, k))}
+              onToggleOrigin={() => {
+                setSite(g.origin);
+                setChecked((previous) => toggleOrigin(g, activeOrigin === g.origin ? previous : new Set()));
+              }}
+              onTogglePage={(k) => {
+                setSite(g.origin);
+                setChecked((previous) => togglePage(activeOrigin === g.origin ? previous : new Set(), k));
+              }}
               onSelect={selectPage}
             />
           ))}
         </nav>
 
         <main className="min-w-0 flex-1">
-          {openKey && openPage ? (
+          {openKey ? (
             <div className="flex h-full flex-col">
-              <div className="border-b border-rl-line px-4 py-3">
-                <p className="truncate font-medium">{openPage.title || openPage.path}</p>
-                <a
-                  href={openPage.url}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    openUrl(openPage.url);
-                  }}
-                  className={cn('block truncate text-xs text-rl-muted hover:underline', focusRing)}
-                >
-                  {openPage.url} ↗
-                </a>
-              </div>
+              {openPage && (
+                <div className="border-b border-rl-line px-4 py-3">
+                  <p className="truncate font-medium">{openPage.title || openPage.path}</p>
+                  <a
+                    href={openPage.url}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      openUrl(openPage.url);
+                    }}
+                    className={cn('block truncate text-xs text-rl-muted hover:underline', focusRing)}
+                  >
+                    {openPage.url} ↗
+                  </a>
+                </div>
+              )}
               <div className="min-h-0 flex-1">
-                <ReviewList variant="page" pageKeys={[openKey]} onFocus={(a) => openUrl(a.page.url)} />
+                <ReviewList variant="page" pageKeys={[openKey]} siteOrigin={openPage?.origin ?? linkedOrigin} onFocus={(a) => openUrl(a.page.url)} />
               </div>
             </div>
           ) : (
             <div className="flex h-full items-center justify-center p-10 text-center text-rl-muted">
-              {openKey && pages ? 'That page has no comments any more.' : 'Pick a page to see its comments.'}
+              Pick a page to see its comments.
             </div>
           )}
         </main>
@@ -227,7 +304,7 @@ function OriginBlock({
   matchCount: Map<string, number>;
   onToggleOrigin: () => void;
   onTogglePage: (key: string) => void;
-  onSelect: (key: string) => void;
+  onSelect: (page: PageSummary) => void;
 }) {
   const state = originCheckState(group, checked);
   return (
@@ -261,7 +338,7 @@ function OriginBlock({
             />
             <button
               type="button"
-              onClick={() => onSelect(p.pageKey)}
+              onClick={() => onSelect(p)}
               aria-current={openKey === p.pageKey ? 'true' : undefined}
               className={cn('grid min-w-0 flex-1 grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 rounded-sm px-1 py-1 text-left', focusRing)}
             >

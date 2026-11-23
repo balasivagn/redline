@@ -12,6 +12,7 @@ export interface ReviewRowProps {
   detached: boolean;
   /** Show the page path (when the list spans several pages). */
   showPath: boolean;
+  opensPage?: boolean;
   editing: boolean;
   now: number;
   canRepin: boolean;
@@ -100,7 +101,7 @@ export function ReviewRow(p: ReviewRowProps) {
                 <button
                   type="button"
                   onClick={p.onFocus}
-                  title={p.variant === 'drawer' ? 'Scroll to this pin' : 'Open this page'}
+                  title={p.variant === 'drawer' && !p.opensPage ? 'Scroll to this pin' : 'Open this page'}
                   className="block min-w-0 flex-1 rounded-sm text-left focus-visible:outline-2 focus-visible:outline-rl-accent-2"
                 >
                   <span className="line-clamp-3 block whitespace-pre-wrap break-words text-sm text-rl-text">

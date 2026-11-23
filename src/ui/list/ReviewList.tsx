@@ -11,7 +11,7 @@ import { onRedlineEvent, rpc } from '../../core/rpc';
 import type { Annotation } from '../../core/schema';
 import { cn } from '../shared/cn';
 import { CopyMenu, type CopyScopeOption } from './CopyMenu';
-import { copyAnnotations, defaultScope, resolveScope, writeClipboard, type ListScope } from './copy';
+import { copyAnnotations, defaultScope, loadSiteAnnotations, resolveScope, writeClipboard, type ListScope } from './copy';
 import { sortAnnotations } from './describe';
 import { ReviewRow } from './ReviewRow';
 import { ShotLightbox } from './ShotLightbox';
@@ -21,9 +21,13 @@ import { ToastHost, useToasts } from './Toast';
 import { useSettings } from './useSettings';
 
 export interface ReviewListProps {
-  /** Pages whose comments are shown (one for the drawer, one or many on the reviews page). */
+  /** Pages whose comments are shown, or the current page when showing the whole site. */
   pageKeys: string[];
   variant: 'drawer' | 'page';
+  /** Origin for the site-wide copy scope. */
+  siteOrigin?: string;
+  /** Include comments from every page on siteOrigin. */
+  showSite?: boolean;
   /** Drawer: scroll to and flash the pin. Reviews page: open the URL with pins. */
   onFocus?: (a: Annotation) => void;
   /** Drawer only: start re-pin mode for a detached comment. */
@@ -36,7 +40,7 @@ export interface ReviewListProps {
 
 const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
-export function ReviewList({ pageKeys, variant, onFocus, onRepin, onEditInPage, detachedIds }: ReviewListProps) {
+export function ReviewList({ pageKeys, variant, siteOrigin, showSite, onFocus, onRepin, onEditInPage, detachedIds }: ReviewListProps) {
   const { settings } = useSettings();
   const [annotations, setAnnotations] = useState<Annotation[]>([]);
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
@@ -51,20 +55,21 @@ export function ReviewList({ pageKeys, variant, onFocus, onRepin, onEditInPage, 
   const keysSig = pageKeys.join('\n');
   const keysRef = useRef(pageKeys);
   keysRef.current = pageKeys;
+  const listOrigin = showSite ? siteOrigin : undefined;
+  const listOriginRef = useRef(listOrigin);
+  listOriginRef.current = listOrigin;
   const requestSeq = useRef(0);
 
   const load = useCallback(async () => {
     const keys = keysRef.current;
+    const origin = listOriginRef.current;
     const seq = ++requestSeq.current;
-    if (keys.length === 0) {
-      setAnnotations([]);
-      setStatus('ready');
-      return;
-    }
     try {
-      const rows = await rpc('ann/listPages', { pageKeys: keys });
+      const rows = origin
+        ? await loadSiteAnnotations(origin)
+        : keys.length ? await rpc('ann/listPages', { pageKeys: keys }) : [];
       if (seq !== requestSeq.current) return; // a newer request superseded this one
-      const sorted = sortAnnotations(rows, keys);
+      const sorted = origin ? rows : sortAnnotations(rows, keys);
       setAnnotations(sorted);
       setSelected((s) => pruneSelection(s, sorted.map((r) => r.id)));
       setEditingId((id) => (id && sorted.some((r) => r.id === id) ? id : null));
@@ -78,19 +83,23 @@ export function ReviewList({ pageKeys, variant, onFocus, onRepin, onEditInPage, 
 
   useEffect(() => {
     setStatus('loading');
+    setAnnotations([]);
     setSelected(new Set());
     setEditingId(null);
     setConfirming(false);
     setLightboxId(null);
     void load();
-  }, [keysSig, load]);
+    return () => {
+      requestSeq.current++;
+    };
+  }, [keysSig, listOrigin, load]);
 
   useEffect(() => {
     return onRedlineEvent((e) => {
       if (e.type !== 'ann/changed') return;
-      if (e.pageKeys.some((k) => keysRef.current.includes(k))) void load();
+      if (listOrigin || e.pageKeys.some((k) => keysRef.current.includes(k))) void load();
     });
-  }, [load]);
+  }, [listOrigin, load]);
 
   useEffect(() => {
     const t = setInterval(() => setNow(Date.now()), 30_000);
@@ -113,7 +122,7 @@ export function ReviewList({ pageKeys, variant, onFocus, onRepin, onEditInPage, 
       const { deleted } = await rpc('ann/delete', { ids: toDelete });
       const gone = new Set(deleted.map((d) => d.id));
       setAnnotations((all) => all.filter((a) => !gone.has(a.id)));
-      setSelected((s) => pruneSelection(s, ids.filter((id) => !gone.has(id))));
+      setSelected((s) => new Set([...s].filter((id) => !gone.has(id))));
       setConfirming(false);
       if (deleted.length === 0) return;
       push(deleted.length === 1 ? 'Deleted' : `Deleted ${deleted.length} comments`, {
@@ -170,8 +179,8 @@ export function ReviewList({ pageKeys, variant, onFocus, onRepin, onEditInPage, 
 
   const scopes: CopyScopeOption[] = [
     { id: 'selected', label: `Selected${selectedCount ? ` (${selectedCount})` : ''}`, disabled: selectedCount === 0 },
-    { id: 'page', label: pageKeys.length === 1 ? 'This page' : 'These pages' },
-    { id: 'all', label: 'All pages' },
+    ...(!showSite ? [{ id: 'page', label: pageKeys.length === 1 ? 'This page' : 'These pages' }] : []),
+    ...(siteOrigin ? [{ id: 'all', label: 'All pages on this site' }] : []),
   ];
 
   return (
@@ -203,12 +212,12 @@ export function ReviewList({ pageKeys, variant, onFocus, onRepin, onEditInPage, 
           <CopyMenu
             label={selectedCount > 0 ? `Copy ${selectedCount}` : 'Copy'}
             scopes={scopes}
-            defaultScope={defaultScope(selectedCount)}
+            defaultScope={showSite && !selectedCount ? 'all' : defaultScope(selectedCount)}
             defaultFormat={settings.copyFormat}
-            resolve={(scope) => resolveScope(scope as ListScope, { annotations, selectedIds: selected })}
+            resolve={(scope) => resolveScope(scope as ListScope, { annotations, selectedIds: selected, siteOrigin })}
             onToast={(m, kind) => push(m, { kind })}
             align="left"
-            disabled={annotations.length === 0}
+            disabled={status === 'loading' || (!siteOrigin && annotations.length === 0)}
           />
           {selectedCount > 0 && (
             <button
@@ -223,7 +232,7 @@ export function ReviewList({ pageKeys, variant, onFocus, onRepin, onEditInPage, 
         {confirming && selectedCount > 0 && (
           <div role="alertdialog" aria-label="Confirm delete" className="mt-2 rounded-lg border border-rl-line bg-rl-ink-2 p-3">
             <p className="font-medium">Delete {plural(selectedCount, 'comment')}?</p>
-            <p className="mt-0.5 text-xs text-rl-muted">This can&apos;t be undone.</p>
+            <p className="mt-0.5 text-xs text-rl-muted">You can undo this for 5 seconds.</p>
             <div className="mt-2.5 flex justify-end gap-2">
               <button
                 type="button"
@@ -266,7 +275,7 @@ export function ReviewList({ pageKeys, variant, onFocus, onRepin, onEditInPage, 
           <div className="px-6 py-10 text-center">
             <p className="text-base font-medium">No comments yet</p>
             <p className="mt-1 text-rl-muted">
-              {variant === 'drawer'
+              {showSite ? 'This site has no saved comments.' : variant === 'drawer'
                 ? 'Pin an element or draw an area on the page to add the first one.'
                 : 'This page has no comments.'}
             </p>
@@ -281,14 +290,15 @@ export function ReviewList({ pageKeys, variant, onFocus, onRepin, onEditInPage, 
                 variant={variant}
                 selected={selected.has(a.id)}
                 detached={detachedIds?.has(a.id) ?? false}
-                showPath={pageKeys.length > 1}
+                showPath={!!showSite || pageKeys.length > 1}
+                opensPage={showSite && a.pageKey !== pageKeys[0]}
                 editing={editingId === a.id}
                 now={now}
                 canRepin={!!onRepin}
                 onToggle={() => setSelected(toggleOne(selected, a.id))}
                 onFocus={() => onFocus?.(a)}
                 onRepin={() => onRepin?.(a)}
-                onStartEdit={() => (onEditInPage ? onEditInPage(a) : setEditingId(a.id))}
+                onStartEdit={() => (onEditInPage && (!showSite || a.pageKey === pageKeys[0]) ? onEditInPage(a) : setEditingId(a.id))}
                 onCancelEdit={() => setEditingId(null)}
                 onSaveEdit={(text) => saveEdit(a, text)}
                 onCopy={() => copyOne(a)}

@@ -23,6 +23,8 @@ vi.mock('../../core/export', () => ({
 }));
 
 import { rpc } from '../../core/rpc';
+import { App as ReviewsApp } from '../../entrypoints/reviews/App';
+import { Drawer } from '../overlay/Drawer';
 import { ReviewList, type ReviewListProps } from './ReviewList';
 import { clearShotCache } from './shots';
 
@@ -74,8 +76,15 @@ beforeEach(() => {
   mockedRpc.mockReset();
   mockedRpc.mockImplementation(async (type: string, payload: never) => {
     switch (type) {
+      case 'ann/listAll':
+        return [...new Map(store.map((a) => [a.pageKey, {
+          pageKey: a.pageKey,
+          ...a.page,
+          updatedAt: a.updatedAt,
+          count: store.filter((comment) => comment.pageKey === a.pageKey).length,
+        }])).values()];
       case 'ann/listPages':
-        return [...store];
+        return store.filter((a) => (payload as { pageKeys: string[] }).pageKeys.includes(a.pageKey));
       case 'settings/get':
         return DEFAULT_SETTINGS;
       case 'shot/get':
@@ -129,6 +138,28 @@ describe('<ReviewList>', () => {
     store = [];
     await mount();
     expect(host.textContent).toContain('No comments yet');
+  });
+
+  it('shows and deletes comments from other pages on the site even when the current page is empty', async () => {
+    const origin = location.origin;
+    const checkout = `${origin}/checkout`;
+    const other = 'https://other.test/checkout';
+    store = [
+      makeAnnotation({ id: 'checkout', number: 1, pageKey: checkout, page: { ...store[0]!.page, origin, url: checkout, path: '/checkout' } }),
+      makeAnnotation({ id: 'other', number: 1, pageKey: other, page: { ...store[0]!.page, origin: 'https://other.test', url: other, path: '/checkout' } }),
+    ];
+    await act(async () => root.render(
+      <Drawer open pageKey={`${origin}/empty`} count={0} detachedIds={new Set()} onClose={vi.fn()} onFocus={vi.fn()} onRepin={vi.fn()} onEditInPage={vi.fn()} />,
+    ));
+    expect(qa('[data-testid="review-row"]')).toHaveLength(0);
+    await click(byText('button', 'All pages on this site'));
+    expect(qa('[data-testid="review-row"]').map((row) => row.dataset.id)).toEqual(['checkout']);
+    expect(host.textContent).toContain('/checkout');
+
+    await click(q('button[aria-label="Delete comment 1"]'));
+    expect(store.map((a) => a.id)).toEqual(['other']);
+    expect(host.textContent).toContain('This site has no saved comments.');
+    expect(byText('button', 'Undo')).toBeTruthy();
   });
 
   it('renders detached rows with re-pin that calls onRepin, and row click calls onFocus', async () => {
@@ -329,5 +360,38 @@ describe('<ReviewList>', () => {
     expect(document.body.querySelector('[role="menu"]')).toBeNull();
     act(() => r.unmount());
     shadowHost.remove();
+  });
+});
+
+describe('All reviews', () => {
+  it('copies the active site and confirms deletion of comments on checked pages', async () => {
+    const origin = 'https://other.test';
+    const path = '/checkout';
+    const url = `${origin}${path}`;
+    store.push(makeAnnotation({ id: 'other', number: 1, pageKey: url, page: { ...store[0]!.page, origin, url, path } }));
+    const writeText = vi.spyOn(navigator.clipboard, 'writeText').mockResolvedValue(undefined);
+    try {
+      await act(async () => root.render(<ReviewsApp />));
+      await flush();
+      await click(q('[aria-label="Select all pages on localhost:3000"]'));
+      await click(q('[aria-label="Select all pages on other.test"]'));
+      expect(q<HTMLInputElement>('[aria-label="Select all pages on localhost:3000"]')!.checked).toBe(false);
+      await click(byText('button', 'Copy 1 page'));
+      await click(byText('label', 'All pages on other.test'));
+      await click(byText('[role="menuitem"]', 'Copy as Markdown'));
+      expect(writeText).toHaveBeenCalledWith('MD(1)');
+      expect(mockedRpc).toHaveBeenLastCalledWith('ann/listPages', { pageKeys: [url] });
+
+      await click(byText('button', 'Delete comments on checked pages'));
+      expect(q('[role="alertdialog"]')?.textContent).toContain('Delete 1 comment');
+      expect(mockedRpc).not.toHaveBeenCalledWith('ann/delete', expect.anything());
+      await click(byText('[role="alertdialog"] button', 'Delete comments'));
+      expect(store.map((a) => a.id)).toEqual(['a1', 'a2', 'a3']);
+      expect(q('[aria-label="Select all pages on other.test"]')).toBeNull();
+      await click(byText('button', 'Undo'));
+      expect(q('[aria-label="Select all pages on other.test"]')).toBeTruthy();
+    } finally {
+      writeText.mockRestore();
+    }
   });
 });
