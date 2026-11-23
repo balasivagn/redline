@@ -6,6 +6,7 @@
  * bump SCHEMA and add a step to `migrateAnnotation`.
  */
 import { z } from 'zod';
+import { measurementSchema } from './measure/schema';
 
 export const SCHEMA = 'redline/v1' as const;
 export const EXPORT_SCHEMA = 'redline/export/v1' as const;
@@ -112,6 +113,8 @@ export const annotationSchema = z.object({
   meta: z.record(z.string(), z.unknown()).default({}),
   anchor: anchorSchema,
   dom: domSnapshotSchema,
+  /** Frozen measurement evidence attached to this finding. Absent on older findings. */
+  measurements: z.array(measurementSchema).optional(),
   screenshot: z
     .object({
       shotId: z.string(),
@@ -156,6 +159,16 @@ export interface ExportDocument {
 
 /** Upgrade any stored/imported shape to the current schema. Throws on garbage. */
 export function migrateAnnotation(raw: unknown): Annotation {
+  if (annotationSchema.safeParse(raw).success) return annotationSchema.parse(raw);
+  // Salvage path: drop only the invalid measurement entries, keep the finding.
+  const m = raw as { measurements?: unknown } | null;
+  if (m && typeof m === 'object' && Array.isArray(m.measurements)) {
+    const cleaned = {
+      ...m,
+      measurements: m.measurements.filter((item) => measurementSchema.safeParse(item).success),
+    };
+    return annotationSchema.parse(cleaned);
+  }
   return annotationSchema.parse(raw);
 }
 

@@ -1,0 +1,61 @@
+{
+  "product": "raval",
+  "task": "T08C",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "pass": "corrections",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "viewport capture (S): NEW completed download, exact 1280×800 PNG",
+      "outcome": "ok",
+      "ms": 294,
+      "detail": {
+        "downloadId": 1,
+        "file": "67f9e002-f26a-49ee-81d3-f3cb4a939cd7",
+        "png": {
+          "width": 1280,
+          "height": 800,
+          "magic": "PNG"
+        },
+        "requested": {
+          "width": 1280,
+          "height": 800
+        },
+        "exactMatch": true
+      }
+    },
+    {
+      "name": "region capture: drag 300×200 → NEW completed download, exact crop dims",
+      "outcome": "ok",
+      "ms": 452,
+      "detail": {
+        "downloadId": 2,
+        "file": "eabf0d04-193a-4047-a8da-b6e667f6949e",
+        "mime": "image/png",
+        "png": {
+          "width": 300,
+          "height": 200,
+          "magic": "PNG"
+        },
+        "requested": {
+          "w": 300,
+          "h": 200
+        },
+        "exactMatch": true,
+        "delta": {
+          "w": 0,
+          "h": 0
+        }
+      }
+    }
+  ],
+  "counts": {
+    "inputs": 3,
+    "clicks": 0,
+    "keys": 1,
+    "passed": 2,
+    "failed": 0
+  }
+}

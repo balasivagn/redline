@@ -1,0 +1,70 @@
+{
+  "product": "redline",
+  "task": "VISC",
+  "repeat": 1,
+  "viewport": "1280x800",
+  "theme": "dark",
+  "pass": "corrections",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "dormant (fonts.ready + settled)",
+      "outcome": "ok",
+      "ms": 730
+    },
+    {
+      "name": "toolbar/panel — REST state (pointer parked at neutral, settled)",
+      "outcome": "ok",
+      "ms": 1241,
+      "detail": {
+        "opacity": "1",
+        "filter": "none",
+        "animations": []
+      }
+    },
+    {
+      "name": "toolbar/panel — HOVER state (pointer over surface)",
+      "outcome": "ok",
+      "ms": 30650,
+      "detail": {
+        "opacity": "1",
+        "filter": "none",
+        "animations": []
+      }
+    },
+    {
+      "name": "runtime font evidence",
+      "outcome": "ok",
+      "ms": 3,
+      "detail": {
+        "facesDeclared": [],
+        "facesLoadedAtCapture": [],
+        "forcedLoad": {
+          "tried": [],
+          "settled": [],
+          "after": []
+        },
+        "renderedProbe": {
+          "neuePlakTextWidth": 154.146484375,
+          "appleSystemWidth": 154.146484375,
+          "distinctFace": false,
+          "checkNow": true
+        },
+        "surfaceFont": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "fontResourcesSeen": 0
+      }
+    },
+    {
+      "name": "hover inspect (unchanged VIS surface, for pairing)",
+      "outcome": "ok",
+      "ms": 710
+    }
+  ],
+  "counts": {
+    "inputs": 4,
+    "clicks": 0,
+    "keys": 0,
+    "passed": 5,
+    "failed": 0
+  }
+}

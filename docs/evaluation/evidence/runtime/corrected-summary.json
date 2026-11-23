@@ -1,0 +1,1949 @@
+{
+  "generatedAt": "2026-11-05T17:36:28.420530+00:00",
+  "pass": "corrections \u2014 second pass over canonical trials; raw canonical dirs trials/ (repeats 1-3, shakeout 9-*) untouched",
+  "purpose": "Correct evidence/harness weaknesses from parent review. Evidence ledger only \u2014 no numeric product ratings, no category scores.",
+  "supersedes": "claims listed in canonicalStepsDisputed; all other canonical step outcomes accepted as executed evidence",
+  "correctionRuns": {
+    "T08C": {
+      "redline": [
+        {
+          "run": "trials-corrections/redline/T08C/c1-1280x800",
+          "steps": [
+            {
+              "name": "region capture: drag 300\u00d7200 \u2192 card declaration vs exact PNG dims",
+              "outcome": "ok",
+              "detail": {
+                "liveDims": "300\u00d7200",
+                "cardDeclared": "300\u00d7200\u2715Download PNGRetake",
+                "filename": "redline-region-300x200-2026-11-05-17-25-21.png",
+                "pageDownloadEvents": {
+                  "before": 0,
+                  "after": 1
+                },
+                "requested": {
+                  "w": 300,
+                  "h": 200
+                },
+                "png": {
+                  "width": 298,
+                  "height": 198,
+                  "magic": "PNG"
+                },
+                "exactMatch": false,
+                "delta": {
+                  "w": -2,
+                  "h": -2
+                },
+                "note": "declared geometry over-reports actual PNG \u2014 1px selection border excluded per edge (observed product behavior, recorded without tolerance)"
+              },
+              "error": null
+            },
+            {
+              "name": "comment screenshot: captureVisibleTab crop saved with annotation",
+              "outcome": "ne",
+              "detail": null,
+              "error": "screenshot toggle state \"enabled-by-harness\" but annotation has no screenshot record \u2014 capture-with-comment path unverified"
+            }
+          ]
+        },
+        {
+          "run": "trials-corrections/redline/T08C/c2-1280x800",
+          "steps": [
+            {
+              "name": "region capture: drag 300\u00d7200 \u2192 card declaration vs exact PNG dims",
+              "outcome": "ok",
+              "detail": {
+                "liveDims": "300\u00d7200",
+                "cardDeclared": "300\u00d7200\u2715Download PNGRetake",
+                "filename": "redline-region-300x200-2026-11-05-17-25-23.png",
+                "pageDownloadEvents": {
+                  "before": 0,
+                  "after": 1
+                },
+                "requested": {
+                  "w": 300,
+                  "h": 200
+                },
+                "png": {
+                  "width": 298,
+                  "height": 198,
+                  "magic": "PNG"
+                },
+                "exactMatch": false,
+                "delta": {
+                  "w": -2,
+                  "h": -2
+                },
+                "note": "declared geometry over-reports actual PNG \u2014 1px selection border excluded per edge (observed product behavior, recorded without tolerance)"
+              },
+              "error": null
+            },
+            {
+              "name": "comment screenshot: captureVisibleTab crop saved with annotation",
+              "outcome": "ne",
+              "detail": null,
+              "error": "screenshot toggle state \"enabled-by-harness\" but annotation has no screenshot record \u2014 capture-with-comment path unverified"
+            }
+          ]
+        },
+        {
+          "run": "trials-corrections/redline/T08C/c3-1280x800",
+          "steps": [
+            {
+              "name": "region capture: drag 300\u00d7200 \u2192 card declaration vs exact PNG dims",
+              "outcome": "ok",
+              "detail": {
+                "liveDims": "300\u00d7200",
+                "cardDeclared": "300\u00d7200\u2715Download PNGRetake",
+                "filename": "redline-region-300x200-2026-11-05-17-25-25.png",
+                "pageDownloadEvents": {
+                  "before": 0,
+                  "after": 1
+                },
+                "requested": {
+                  "w": 300,
+                  "h": 200
+                },
+                "png": {
+                  "width": 298,
+                  "height": 198,
+                  "magic": "PNG"
+                },
+                "exactMatch": false,
+                "delta": {
+                  "w": -2,
+                  "h": -2
+                },
+                "note": "declared geometry over-reports actual PNG \u2014 1px selection border excluded per edge (observed product behavior, recorded without tolerance)"
+              },
+              "error": null
+            },
+            {
+              "name": "comment screenshot: captureVisibleTab crop saved with annotation",
+              "outcome": "ne",
+              "detail": null,
+              "error": "screenshot toggle state \"enabled-by-harness\" but annotation has no screenshot record \u2014 capture-with-comment path unverified"
+            }
+          ]
+        }
+      ],
+      "raval": [
+        {
+          "run": "trials-corrections/raval/T08C/c1-1280x800",
+          "steps": [
+            {
+              "name": "viewport capture (S): NEW completed download, exact 1280\u00d7800 PNG",
+              "outcome": "ok",
+              "detail": {
+                "downloadId": 1,
+                "file": "30d3e741-1886-46e2-babe-6c7023286a67",
+                "png": {
+                  "width": 1280,
+                  "height": 800,
+                  "magic": "PNG"
+                },
+                "requested": {
+                  "width": 1280,
+                  "height": 800
+                },
+                "exactMatch": true
+              },
+              "error": null
+            },
+            {
+              "name": "region capture: drag 300\u00d7200 \u2192 NEW completed download, exact crop dims",
+              "outcome": "ok",
+              "detail": {
+                "downloadId": 2,
+                "file": "57a5235a-b347-46c3-9331-dec1610a1746",
+                "mime": "image/png",
+                "png": {
+                  "width": 300,
+                  "height": 200,
+                  "magic": "PNG"
+                },
+                "requested": {
+                  "w": 300,
+                  "h": 200
+                },
+                "exactMatch": true,
+                "delta": {
+                  "w": 0,
+                  "h": 0
+                }
+              },
+              "error": null
+            }
+          ]
+        },
+        {
+          "run": "trials-corrections/raval/T08C/c2-1280x800",
+          "steps": [
+            {
+              "name": "viewport capture (S): NEW completed download, exact 1280\u00d7800 PNG",
+              "outcome": "ok",
+              "detail": {
+                "downloadId": 1,
+                "file": "67f9e002-f26a-49ee-81d3-f3cb4a939cd7",
+                "png": {
+                  "width": 1280,
+                  "height": 800,
+                  "magic": "PNG"
+                },
+                "requested": {
+                  "width": 1280,
+                  "height": 800
+                },
+                "exactMatch": true
+              },
+              "error": null
+            },
+            {
+              "name": "region capture: drag 300\u00d7200 \u2192 NEW completed download, exact crop dims",
+              "outcome": "ok",
+              "detail": {
+                "downloadId": 2,
+                "file": "eabf0d04-193a-4047-a8da-b6e667f6949e",
+                "mime": "image/png",
+                "png": {
+                  "width": 300,
+                  "height": 200,
+                  "magic": "PNG"
+                },
+                "requested": {
+                  "w": 300,
+                  "h": 200
+                },
+                "exactMatch": true,
+                "delta": {
+                  "w": 0,
+                  "h": 0
+                }
+              },
+              "error": null
+            }
+          ]
+        },
+        {
+          "run": "trials-corrections/raval/T08C/c3-1280x800",
+          "steps": [
+            {
+              "name": "viewport capture (S): NEW completed download, exact 1280\u00d7800 PNG",
+              "outcome": "ok",
+              "detail": {
+                "downloadId": 1,
+                "file": "28c0e454-8a9b-4d18-9ff5-99be1b1ffb3d",
+                "png": {
+                  "width": 1280,
+                  "height": 800,
+                  "magic": "PNG"
+                },
+                "requested": {
+                  "width": 1280,
+                  "height": 800
+                },
+                "exactMatch": true
+              },
+              "error": null
+            },
+            {
+              "name": "region capture: drag 300\u00d7200 \u2192 NEW completed download, exact crop dims",
+              "outcome": "ok",
+              "detail": {
+                "downloadId": 2,
+                "file": "bc90b4c8-53e1-4212-98bc-f8cffd28bf30",
+                "mime": "image/png",
+                "png": {
+                  "width": 300,
+                  "height": 200,
+                  "magic": "PNG"
+                },
+                "requested": {
+                  "w": 300,
+                  "h": 200
+                },
+                "exactMatch": true,
+                "delta": {
+                  "w": 0,
+                  "h": 0
+                }
+              },
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    "T12C": {
+      "redline": [
+        {
+          "run": "trials-corrections/redline/T12C/c1-1280x800-n100",
+          "nodes": 100,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "toolbar-open-no-mode",
+            "activeMode": "measure-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": 40,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 3,
+              "clicksAfter": 3
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/redline/T12C/c2-1280x800-n100",
+          "nodes": 100,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "toolbar-open-no-mode",
+            "activeMode": "measure-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": 40,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 3,
+              "clicksAfter": 3
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/redline/T12C/c3-1280x800-n100",
+          "nodes": 100,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "toolbar-open-no-mode",
+            "activeMode": "measure-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": 40,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 3,
+              "clicksAfter": 3
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/redline/T12C/c1-1280x800-n1000",
+          "nodes": 1000,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "toolbar-open-no-mode",
+            "activeMode": "measure-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": -1640,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 3,
+              "clicksAfter": 3
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/redline/T12C/c2-1280x800-n1000",
+          "nodes": 1000,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "toolbar-open-no-mode",
+            "activeMode": "measure-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": -1640,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 3,
+              "clicksAfter": 3
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/redline/T12C/c3-1280x800-n1000",
+          "nodes": 1000,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "toolbar-open-no-mode",
+            "activeMode": "measure-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": -1640,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 3,
+              "clicksAfter": 3
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/redline/T12C/c1-1280x800-n10000",
+          "nodes": 10000,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "toolbar-open-no-mode",
+            "activeMode": "measure-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": -1640,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 3,
+              "clicksAfter": 3
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/redline/T12C/c2-1280x800-n10000",
+          "nodes": 10000,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "toolbar-open-no-mode",
+            "activeMode": "measure-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": -1640,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 3,
+              "clicksAfter": 3
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/redline/T12C/c3-1280x800-n10000",
+          "nodes": 10000,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "toolbar-open-no-mode",
+            "activeMode": "measure-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": -1640,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 3,
+              "clicksAfter": 3
+            }
+          }
+        }
+      ],
+      "raval": [
+        {
+          "run": "trials-corrections/raval/T12C/c1-1280x800-n100",
+          "nodes": 100,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "browse",
+            "activeMode": "inspect-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": 40,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 2,
+              "clicksAfter": 2
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/raval/T12C/c2-1280x800-n100",
+          "nodes": 100,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "browse",
+            "activeMode": "inspect-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": 40,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 2,
+              "clicksAfter": 2
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/raval/T12C/c3-1280x800-n100",
+          "nodes": 100,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "browse",
+            "activeMode": "inspect-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": 40,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 2,
+              "clicksAfter": 2
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/raval/T12C/c1-1280x800-n1000",
+          "nodes": 1000,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "browse",
+            "activeMode": "inspect-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": -1640,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 2,
+              "clicksAfter": 2
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/raval/T12C/c2-1280x800-n1000",
+          "nodes": 1000,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "browse",
+            "activeMode": "inspect-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": -1640,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 2,
+              "clicksAfter": 2
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/raval/T12C/c3-1280x800-n1000",
+          "nodes": 1000,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "browse",
+            "activeMode": "inspect-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": -1640,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 2,
+              "clicksAfter": 2
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/raval/T12C/c1-1280x800-n10000",
+          "nodes": 10000,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "browse",
+            "activeMode": "inspect-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": -1640,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 2,
+              "clicksAfter": 2
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/raval/T12C/c2-1280x800-n10000",
+          "nodes": 10000,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "browse",
+            "activeMode": "inspect-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": -1640,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 2,
+              "clicksAfter": 2
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/raval/T12C/c3-1280x800-n10000",
+          "nodes": 10000,
+          "longtaskSupport": {
+            "supported": true,
+            "prior": 0
+          },
+          "modes": {
+            "passiveMode": "browse",
+            "activeMode": "inspect-hover",
+            "hoverTarget": {
+              "selector": "#n50",
+              "box": {
+                "x": 0,
+                "y": -1640,
+                "width": 1280,
+                "height": 17
+              }
+            }
+          },
+          "phases": {
+            "dormant": {
+              "scrollMs": 0,
+              "framesIn2s": 122,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 0,
+              "clicksAfter": 1
+            },
+            "passive": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": true,
+              "clicksBefore": 1,
+              "clicksAfter": 2
+            },
+            "active": {
+              "scrollMs": 0,
+              "framesIn2s": 121,
+              "longtasksObserved": 0,
+              "legacyGetEntriesByType": 0,
+              "pageClickDelivered": false,
+              "clicksBefore": 2,
+              "clicksAfter": 2
+            }
+          }
+        }
+      ]
+    },
+    "VISC": {
+      "redline": [
+        {
+          "run": "trials-corrections/redline/VISC/c1-1280x800-dark/",
+          "states": {
+            "restState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": []
+            },
+            "hoverState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": []
+            }
+          },
+          "fontEvidence": {
+            "declared": [],
+            "forcedLoad": [],
+            "surfaceFont": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+            "surfaceFontSize": "13px",
+            "renderedProbe": {
+              "neuePlakTextWidth": 154.146484375,
+              "appleSystemWidth": 154.146484375,
+              "distinctFace": false,
+              "checkNow": true
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/redline/VISC/c1-1280x800-light/",
+          "states": {
+            "restState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": []
+            },
+            "hoverState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": []
+            }
+          },
+          "fontEvidence": {
+            "declared": [],
+            "forcedLoad": [],
+            "surfaceFont": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+            "surfaceFontSize": "13px",
+            "renderedProbe": {
+              "neuePlakTextWidth": 154.146484375,
+              "appleSystemWidth": 154.146484375,
+              "distinctFace": false,
+              "checkNow": true
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/redline/VISC/c1-1440x900-dark/",
+          "states": {
+            "restState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": []
+            },
+            "hoverState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": []
+            }
+          },
+          "fontEvidence": {
+            "declared": [],
+            "forcedLoad": [],
+            "surfaceFont": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+            "surfaceFontSize": "13px",
+            "renderedProbe": {
+              "neuePlakTextWidth": 154.146484375,
+              "appleSystemWidth": 154.146484375,
+              "distinctFace": false,
+              "checkNow": true
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/redline/VISC/c1-1440x900-light/",
+          "states": {
+            "restState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": []
+            },
+            "hoverState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": []
+            }
+          },
+          "fontEvidence": {
+            "declared": [],
+            "forcedLoad": [],
+            "surfaceFont": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+            "surfaceFontSize": "13px",
+            "renderedProbe": {
+              "neuePlakTextWidth": 154.146484375,
+              "appleSystemWidth": 154.146484375,
+              "distinctFace": false,
+              "checkNow": true
+            }
+          }
+        }
+      ],
+      "raval": [
+        {
+          "run": "trials-corrections/raval/VISC/c1-1280x800-dark/",
+          "states": {
+            "restState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": [
+                "finished"
+              ]
+            },
+            "hoverState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": [
+                "finished"
+              ]
+            }
+          },
+          "fontEvidence": {
+            "declared": [
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "300"
+              },
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "400"
+              },
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "600"
+              },
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "700"
+              }
+            ],
+            "forcedLoad": [
+              "Neue Plak Text/300:ok",
+              "Neue Plak Text/400:ok",
+              "Neue Plak Text/600:ok",
+              "Neue Plak Text/700:ok"
+            ],
+            "surfaceFont": "\"Neue Plak Text\", -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "surfaceFontSize": "13px",
+            "renderedProbe": {
+              "neuePlakTextWidth": 165.1387939453125,
+              "appleSystemWidth": 154.146484375,
+              "distinctFace": true,
+              "checkNow": true
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/raval/VISC/c1-1280x800-light/",
+          "states": {
+            "restState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": [
+                "finished"
+              ]
+            },
+            "hoverState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": [
+                "finished"
+              ]
+            }
+          },
+          "fontEvidence": {
+            "declared": [
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "300"
+              },
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "400"
+              },
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "600"
+              },
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "700"
+              }
+            ],
+            "forcedLoad": [
+              "Neue Plak Text/300:ok",
+              "Neue Plak Text/400:ok",
+              "Neue Plak Text/600:ok",
+              "Neue Plak Text/700:ok"
+            ],
+            "surfaceFont": "\"Neue Plak Text\", -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "surfaceFontSize": "13px",
+            "renderedProbe": {
+              "neuePlakTextWidth": 165.1387939453125,
+              "appleSystemWidth": 154.146484375,
+              "distinctFace": true,
+              "checkNow": true
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/raval/VISC/c1-1440x900-dark/",
+          "states": {
+            "restState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": [
+                "finished"
+              ]
+            },
+            "hoverState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": [
+                "finished"
+              ]
+            }
+          },
+          "fontEvidence": {
+            "declared": [
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "300"
+              },
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "400"
+              },
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "600"
+              },
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "700"
+              }
+            ],
+            "forcedLoad": [
+              "Neue Plak Text/300:ok",
+              "Neue Plak Text/400:ok",
+              "Neue Plak Text/600:ok",
+              "Neue Plak Text/700:ok"
+            ],
+            "surfaceFont": "\"Neue Plak Text\", -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "surfaceFontSize": "13px",
+            "renderedProbe": {
+              "neuePlakTextWidth": 165.1387939453125,
+              "appleSystemWidth": 154.146484375,
+              "distinctFace": true,
+              "checkNow": true
+            }
+          }
+        },
+        {
+          "run": "trials-corrections/raval/VISC/c1-1440x900-light/",
+          "states": {
+            "restState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": [
+                "finished"
+              ]
+            },
+            "hoverState": {
+              "opacity": "1",
+              "filter": "none",
+              "animations": [
+                "finished"
+              ]
+            }
+          },
+          "fontEvidence": {
+            "declared": [
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "300"
+              },
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "400"
+              },
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "600"
+              },
+              {
+                "family": "Neue Plak Text",
+                "status": "unloaded",
+                "weight": "700"
+              }
+            ],
+            "forcedLoad": [
+              "Neue Plak Text/300:ok",
+              "Neue Plak Text/400:ok",
+              "Neue Plak Text/600:ok",
+              "Neue Plak Text/700:ok"
+            ],
+            "surfaceFont": "\"Neue Plak Text\", -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "surfaceFontSize": "13px",
+            "renderedProbe": {
+              "neuePlakTextWidth": 165.1387939453125,
+              "appleSystemWidth": 154.146484375,
+              "distinctFace": true,
+              "checkNow": true
+            }
+          }
+        }
+      ]
+    }
+  },
+  "canonicalStepsDisputed": [
+    {
+      "item": "raval T08 region capture file",
+      "canonical": "trials/raval/T08/*/raval-region.png recorded as 1280x800 PNG",
+      "finding": "raval-region.png is byte-identical to raval-viewport.png in all 4 runs (sha256 equal). waitForChromeDownload(since=t0-1000) re-matched the preceding viewport download; the real region download was never verified.",
+      "status": "corrected",
+      "correction": "T08C baselines chrome.downloads item IDs before each action and requires a NEW completed download. Raval region capture produces an exact 300x200 PNG \u00d73 (downloadId distinct). Canonical file evidence invalid; the product behavior is correct, not defective.",
+      "evidence": "trials-corrections/raval/T08C/c{1,2,3}-1280x800/"
+    },
+    {
+      "item": "redline T08 region PNG dims",
+      "canonical": "PNG 298x198 passed a \u00b18px tolerance against the declared 300x200 region",
+      "finding": "Card declares 300x200; actual PNG is 298x198 \u2014 the 1px selection border is excluded per edge. Reproduced \u00d73. The canonical step masked this with tolerance; a PNG-magic check is a type check, not a fidelity pass.",
+      "status": "corrected",
+      "correction": "exactMatch=false recorded explicitly with delta {-2,-2}; declared-vs-actual discrepancy stands as observed output-truth behavior (minor). No tolerance applied in T08C.",
+      "evidence": "trials-corrections/redline/T08C/c{1,2,3}-1280x800/"
+    },
+    {
+      "item": "T12 mode comparability",
+      "canonical": "Redline 'active' measured with the collapsed pill only; Raval 'active' measured in inspect mode with its global click interceptor",
+      "finding": "Unequal modes \u2014 no overhead/interference comparison was valid. Canonical 'Raval consumes page clicks while active; Redline passes them' was a mode artifact.",
+      "status": "corrected",
+      "correction": "T12C measures dormant \u2192 passive (Redline toolbar-open-no-mode \u2261 Raval browse) \u2192 active inspect-hover (Redline Measure-hover \u2261 Raval Inspect-hover, same node #n50 and click coords 200,300). Result \u00d73 at 100/1k/10k nodes: BOTH products deliver page clicks dormant+passive and BOTH consume them in the active capture mode. Click interception is contextual to an active capture tool, not a Raval-specific defect.",
+      "evidence": "trials-corrections/*/T12C/"
+    },
+    {
+      "item": "T12 longtask metric",
+      "canonical": "'0 longtasks for both at all sizes' via performance.getEntriesByType('longtask')",
+      "finding": "getEntriesByType('longtask') is unreliable without a PerformanceObserver \u2014 the value may be structurally empty rather than measured-zero.",
+      "status": "corrected",
+      "correction": "T12C installs a buffered PerformanceObserver (supported:true, verified) before measurement. 0 longtask entries observed in all 18 runs \u2014 now a real measurement. Fixed-2s rAF frame counts (~121) are kept as raw data only; no performance superiority is claimed from them.",
+      "evidence": "trials-corrections/*/T12C/*/trace.json longtaskSupport"
+    },
+    {
+      "item": "raval VIS toolbar capture",
+      "canonical": "trials/raval/VIS/*/toolbar.png shows the panel faded (~40%) beside fully-opaque Redline toolbar shots",
+      "finding": "Capture taken during the 0.25s raval-panel-in entry animation (waitFor resolves on attach) \u2014 a transient state, not rest or hover state; biased the visual pair.",
+      "status": "corrected",
+      "correction": "VISC waits fonts.ready + 1200ms settle, then captures defined states: toolbar-rest (pointer parked at 400,380 \u2014 computed opacity 1, animations finished) and toolbar-hover (pointer over panel). Raval renders fully opaque at rest \u2014 no auto-dim observed; the canonical fade was capture timing, confirmed \u00d74 viewport/theme combos.",
+      "evidence": "trials-corrections/raval/VISC/"
+    },
+    {
+      "item": "raval T10 export",
+      "canonical": "step outcome 'harness' + RUNTIME.md note 'export code ran: toast \"Exported tokens.json\"'",
+      "finding": "Toast confirms the code path completed but the exported artifact is unobservable in headless Chromium. Must not be read as successful output.",
+      "status": "reaffirmed-harness",
+      "correction": "Outcome stays 'harness'. The toast is not export-output evidence; the design-tokens.json content remains unverified in this environment.",
+      "evidence": "trials/raval/T10/"
+    },
+    {
+      "item": "redline T10 'global token browser (shared?)' step",
+      "canonical": "outcome 'capability-absent' inside the shared T10 step list",
+      "finding": "Per the frozen appendix, global token browsing is a unique-Raval surface, not a shared requirement. Its absence in Redline is not a core-task failure and must not count in a shared denominator.",
+      "status": "reclassified",
+      "correction": "Moved to unique-feature appendix status in coverage: shared T10 = scoped CSS-value/token inspection + disclosure only. Redline's shared portion (per-element vars + stylesheet-access disclosure on the cross-origin element) was asserted ok.",
+      "evidence": "trials/redline/T10/"
+    },
+    {
+      "item": "provenance hash method",
+      "canonical": "redline dirtyTreeContentSha256 over unfiltered git ls-files set",
+      "finding": "The digest included docs/evaluation/** evidence files as they were written \u2014 not reproducible; cannot attest product unchanged after collection.",
+      "status": "corrected",
+      "correction": "Source-only hashes generated (docs/, .output/, .orca-scratch/ excluded). Raval reference reproduces canonical 27673810\u2026 exactly (unchanged). Redline: HEAD 5504b5c and 60 dirty entries unchanged; loaded artifact (.output/chrome-mv3, 18 files, newest mtime before all trials) attested. Absolute redline source-equality with eval time is not provable from the canonical digest \u2014 limitation recorded.",
+      "evidence": "provenance-source-hashes.json + hash-manifests/"
+    },
+    {
+      "item": "RUNTIME.md 'no NE \u2014 all T01\u2013T12 ran'",
+      "canonical": "NE count 0 for both products",
+      "finding": "Executed \u2260 asserted. Several METHOD-required states ran but were recorded without assertion, or never ran (T05 sticky target, T05 shift expectation, T08 offscreen/view-change, T07 edit, T09 raval edit/undo outcome, raval scoped #d2 token inspect).",
+      "status": "corrected",
+      "correction": "coverageMatrix below marks unasserted/uncovered METHOD states NE per product.",
+      "evidence": "coverageMatrix"
+    },
+    {
+      "item": "raval T10 'inaccessible stylesheet disclosure' step ok",
+      "canonical": "step outcome ok",
+      "finding": "Step returned discloses:false \u2014 executed and observed non-disclosure, but 'ok' masked that the disclosure expectation was not met. Recorded as observed product behavior, not a pass.",
+      "status": "reclassified",
+      "correction": "Coverage marks this 'observed (expectation not met)' \u2014 the token panel does not flag the cross-origin stylesheet as unreadable.",
+      "evidence": "trials/raval/T10/1-1280x800/trace.json"
+    },
+    {
+      "item": "raval T11 Esc deactivation",
+      "canonical": "step 'keyboard: R rulers, D tokens, Esc deactivates; focus return' outcome ok",
+      "finding": "Step returned deactivatedByEsc:false \u2014 Esc did NOT deactivate in that sequence (focus returned to BODY). Executed + observed, but 'ok' masks an unmet expectation.",
+      "status": "reclassified",
+      "correction": "Recorded as observed behavior: the Esc cascade did not fully deactivate within the scripted sequence; focus-return target = BODY (host-level).",
+      "evidence": "trials/raval/T11/1-1280x800/trace.json"
+    },
+    {
+      "item": "redline T08 comment-screenshot",
+      "canonical": "step ok with detail 'no screenshot record in export (helper absent?)'",
+      "finding": "Step passed while returning screenshot:null \u2014 asserted nothing about the capture-with-comment output.",
+      "status": "corrected",
+      "correction": "T08C enables the screenshot toggle explicitly; the exported annotation still has no screenshot record \u2192 outcome 'ne' (capture-with-comment path unverified in this environment).",
+      "evidence": "trials-corrections/redline/T08C/"
+    }
+  ],
+  "coverageMatrix": {
+    "T01": {
+      "redline": {
+        "asserted": [
+          "dormant no-UI",
+          "activate",
+          "locate tools",
+          "hover inspect",
+          "exit",
+          "page input restored"
+        ],
+        "observedOnly": [],
+        "ne": [
+          "chrome.commands activation (headless \u2014 harness)"
+        ]
+      },
+      "raval": {
+        "asserted": [
+          "dormant no-UI",
+          "activate",
+          "locate tools",
+          "hover inspect",
+          "exit",
+          "page input restored"
+        ],
+        "observedOnly": [],
+        "ne": [
+          "chrome.commands activation (headless \u2014 harness)"
+        ]
+      }
+    },
+    "T02": {
+      "redline": {
+        "asserted": [
+          "hover size+box-model",
+          "pinned computed styles+custom props via Copy JSON"
+        ],
+        "observedOnly": [
+          "box-model padding/border values (screenshot only, no value assertion)"
+        ],
+        "ne": []
+      },
+      "raval": {
+        "asserted": [
+          "hover W\u00d7H",
+          "details panel typography/colors",
+          "Copy CSS",
+          "F color cycle",
+          "padding/border panel values"
+        ],
+        "observedOnly": [],
+        "ne": []
+      }
+    },
+    "T03": {
+      "redline": {
+        "asserted": [
+          "A\u2192B exact fractional chooser + pin",
+          "B\u2192A reversed signed output",
+          "V1\u2192V2 vertical"
+        ],
+        "observedOnly": [],
+        "ne": []
+      },
+      "raval": {
+        "asserted": [
+          "A\u2192B label vs truth (\u03940.25 recorded)",
+          "B\u2192A symmetry",
+          "V1\u2192V2 vertical"
+        ],
+        "observedOnly": [],
+        "ne": []
+      }
+    },
+    "T04": {
+      "redline": {
+        "asserted": [
+          "overlap/containment/touching/diagonal per-pair semantics"
+        ],
+        "observedOnly": [],
+        "ne": []
+      },
+      "raval": {
+        "asserted": [
+          "a distance label per pair (executed+recorded)"
+        ],
+        "observedOnly": [
+          "per-relationship semantics \u2014 product emits single distance metric; steps could not fail on missing dist"
+        ],
+        "ne": []
+      }
+    },
+    "T05": {
+      "redline": {
+        "asserted": [
+          "pinned chip document-anchored after scroll (dy=-700)",
+          "nested scroller reachability"
+        ],
+        "observedOnly": [
+          "fixed element pinned while scrolled",
+          "layout-shift outcome (positions recorded, expectation unasserted)",
+          "live measure values while scrolled"
+        ],
+        "ne": [
+          "sticky target (#sticky-bar never exercised)"
+        ]
+      },
+      "raval": {
+        "asserted": [
+          "nested scroller reachability"
+        ],
+        "observedOnly": [
+          "labels before/after scroll (label boxes null \u2014 scroll-following unasserted)",
+          "fixed element pin while scrolled",
+          "layout-shift labels"
+        ],
+        "ne": [
+          "sticky target",
+          "distinguish live vs historical (not established)"
+        ]
+      }
+    },
+    "T06": {
+      "redline": {
+        "asserted": [
+          "place",
+          "numeric add+undo/redo",
+          "drag snap 140.25",
+          "right-click delete+\u2318Z",
+          "mode-switch visibility",
+          "reload persistence"
+        ],
+        "observedOnly": [],
+        "ne": []
+      },
+      "raval": {
+        "asserted": [
+          "place+snap to storage",
+          "drag",
+          "delete+undo via storage",
+          "mode-switch overlay alive",
+          "reload rehydrate after manual recovery"
+        ],
+        "observedOnly": [
+          "post-reload auto-reactivation gap (panel shows active while content dormant; needs power off/on) \u2014 observed, not defect-classified"
+        ],
+        "ne": []
+      }
+    },
+    "T07": {
+      "redline": {
+        "asserted": [
+          "pen stroke",
+          "arrow draw",
+          "undo/redo",
+          "tool switch both directions",
+          "esc cancel + page input"
+        ],
+        "observedOnly": [],
+        "ne": [
+          "edit/move an existing annotation"
+        ]
+      },
+      "raval": {
+        "asserted": [
+          "arrow draw (pixel diff)",
+          "pen draw",
+          "\u2318Z undo",
+          "mode-switch",
+          "esc deactivate + page input"
+        ],
+        "observedOnly": [
+          "annotate items visibility across modes (recorded, ambiguous)"
+        ],
+        "ne": [
+          "edit/move an existing annotation",
+          "which tool received each input beyond tool-key selection"
+        ]
+      }
+    },
+    "T08": {
+      "redline": {
+        "asserted": [
+          "region capture + exact PNG dims (298x198 recorded; \u22122/\u22122 vs declared \u2014 T08C)"
+        ],
+        "observedOnly": [],
+        "ne": [
+          "comment-screenshot output (toggle enabled, no record \u2014 T08C ne)",
+          "offscreen/view-change capture behavior"
+        ]
+      },
+      "raval": {
+        "asserted": [
+          "viewport S \u2192 exact 1280x800 PNG (T08C)",
+          "region drag \u2192 NEW download, exact 300x200 PNG (T08C \u00d73)"
+        ],
+        "observedOnly": [],
+        "ne": [
+          "offscreen/view-change capture behavior"
+        ]
+      }
+    },
+    "T09": {
+      "redline": {
+        "asserted": [
+          "save",
+          "reload persist+re-anchor",
+          "edit",
+          "delete+undo"
+        ],
+        "observedOnly": [],
+        "ne": []
+      },
+      "raval": {
+        "asserted": [
+          "note editor appears + commit flow executes",
+          "session-scoped (no reload persistence) documented"
+        ],
+        "observedOnly": [
+          "edit/delete/undo outcome (steps record behavior, assert nothing)"
+        ],
+        "ne": [
+          "note edit/delete verified outcome",
+          "voice notes (no counterpart \u2014 unique gap documented)"
+        ]
+      }
+    },
+    "T10": {
+      "redline": {
+        "asserted": [
+          "per-element vars on cross-origin element",
+          "stylesheet-access disclosure present"
+        ],
+        "observedOnly": [],
+        "ne": [],
+        "appendix_unique_raval": [
+          "global token browser \u2014 capability-absent, excluded from shared denominator"
+        ]
+      },
+      "raval": {
+        "asserted": [
+          "global token panel collects declared values (eval-brand found)"
+        ],
+        "observedOnly": [
+          "inaccessible-stylesheet disclosure absent (discloses:false, observed)"
+        ],
+        "ne": [
+          "export artifact (harness \u2014 toast is not output evidence)",
+          "scoped per-element inspect of cross-origin #d2"
+        ],
+        "appendix_unique_raval": [
+          "global token browser \u2014 present+working"
+        ]
+      }
+    },
+    "T11": {
+      "redline": {
+        "asserted": [
+          "shortcut scope while typing",
+          "M/Enter/Esc flow",
+          "P pin+Esc cascade",
+          "focus return target recorded"
+        ],
+        "observedOnly": [],
+        "ne": [
+          "global activation shortcut (harness, both)"
+        ]
+      },
+      "raval": {
+        "asserted": [
+          "1-4 mode keys",
+          "? shortcuts panel open/close",
+          "R/D keys",
+          "focus return target recorded"
+        ],
+        "observedOnly": [
+          "Esc did not deactivate in scripted sequence (deactivatedByEsc:false, observed)"
+        ],
+        "ne": [
+          "global activation shortcut (harness, both)"
+        ]
+      }
+    },
+    "T12": {
+      "redline": {
+        "asserted": [
+          "dormant/passive/active phases, clicks + frames + longtasks \u2014 comparable modes (T12C \u00d73 @3 sizes)"
+        ],
+        "observedOnly": [],
+        "ne": []
+      },
+      "raval": {
+        "asserted": [
+          "same (T12C)"
+        ],
+        "observedOnly": [],
+        "ne": []
+      }
+    },
+    "VIS": {
+      "redline": {
+        "asserted": [
+          "dormant/toolbar-rest/toolbar-hover/hover-inspect at settled states (VISC)"
+        ],
+        "observedOnly": [],
+        "ne": []
+      },
+      "raval": {
+        "asserted": [
+          "same \u2014 opaque rest state confirmed; loaded-fonts variant captured"
+        ],
+        "observedOnly": [],
+        "ne": []
+      }
+    }
+  },
+  "notes": [
+    "Canonical trials/ left untouched. Correction trials live under trials-corrections/ with cN-* dirs.",
+    "No numeric product ratings anywhere in this pass; category/subcriteria scoring is for the council step.",
+    "Longtask observer supported:true in all 18 T12C runs; 0 entries observed = measured result, not instrumentation void. Legacy getEntriesByType count kept alongside for contrast.",
+    "Raval Neue Plak Text webfont faces are declared but UNLOADED at render time in this environment \u2014 canonical+VISC shots show the -apple-system fallback; forced load succeeds (all 4 faces) so 'toolbar-loaded-fonts.png' shows intended rendering. Extension-URL font fetches do not appear in page resource timing (expected).",
+    "document.fonts.check() returned true for 'Neue Plak'/'JetBrains Mono' \u2014 those match locally installed system families, not shipped webfonts; do not read as webfont-loaded.",
+    "Redline ships no webfonts (empty document.fonts); toolbar uses ui-sans-serif/system-ui 13px.",
+    "Fixed-2s scripted rAF counts (~121-122 frames all products/all sizes) show no measurable difference at this resolution \u2014 no performance superiority claim is made from them."
+  ]
+}

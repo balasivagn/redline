@@ -1,0 +1,1329 @@
+{
+ "reviewer": "opus",
+ "protocol": "v1",
+ "model": "claude-opus-5-5",
+ "reviewedAt": "2026-11-06",
+ "disclosures": [
+  "Visual inspection was not blinded (product chrome identifies each product); this review is written from inside the Redline repo, which creates a potential familiarity bias.",
+  "No human study; all U/V/B judgements are expert inspection of native-resolution screenshots, not user data.",
+  "No product edits, no reruns, no subagents. Only docs/evaluation/reviews/opus.{md,json} were written.",
+  "Raval brand icons were judged from the shipped public/assets/icons (hash-matched to the loaded dist), read-only outside the workspace.",
+  "Raval default runtime renders the -apple-system fallback (Neue Plak declared but unloaded); toolbar-loaded-fonts.png is the supplementary intended view only and was not used for rating."
+ ],
+ "items": [
+  {
+   "id": "F1",
+   "category": "F",
+   "criterion": "Inspection",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/T01/1-1280x800/result.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/t02-boxmodel.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/hover-inspect.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+     "docs/evaluation/evidence/runtime/corrected-summary.json"
+    ],
+    "rationale": "Hover size + box-model tooltip, pinned inspector with computed type/colour, CSS variables with candidate sources, matched rules, Copy CSS/selector/JSON. Asserted ×3 (T01/T02). All core inspection capabilities are present and work. It is not a 4 because the padding/border values were only observed in a screenshot, never asserted (coverage matrix T02 observedOnly).",
+    "confidence": "medium",
+    "limitations": [
+     "Box-model padding/border values not value-asserted.",
+     "Word/text-range inspection is unique-Raval and not counted against Redline."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/raval/T01/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/inspect-panel-text.txt",
+     "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/inspect-copied.css",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/hover-inspect.png",
+     "docs/evaluation/evidence/runtime/corrected-summary.json"
+    ],
+    "rationale": "Hover W×H label, click-to-open details (font, size, weight, line height, letter spacing, colour with HEX/RGB/HSL cycle, margin/border/padding) and Copy CSS. All asserted ×3. All core capabilities are present. It is not a 4 because the scoped inspect of the cross-origin #d2 element is NE.",
+    "confidence": "medium",
+    "limitations": [
+     "Details-panel screenshot t02-details.png was captured mid-fade, so its legibility can't be judged.",
+     "Scoped cross-origin inspect NE (coverage matrix T10)."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "category": "F",
+   "criterion": "Measurement",
+   "redline": {
+    "rating": 4,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/t03-chooser-ab.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T04/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/measurement.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/measurement.png"
+    ],
+    "rationale": "Element-pair measurement exposes gap, span, offset, overlap and inset relations with signed, fractional values that match DOM truth (59.75, 79.75, reversed order signed). T04 overlap, containment, touching and diagonal each return correct relation semantics, ×3 repeats. Point-pair and rectangle sub-modes add to this. Core plus the sampled edge cases are covered.",
+    "confidence": "medium",
+    "limitations": [
+     "T05 sticky target is NE and the layout-shift expectation is unasserted; those belong to R, not capability.",
+     "The chooser pins one relation at a time and shows no full redline overlay; that is a usability question, not capability."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/raval/T03/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/t04-containment.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/measurement.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/measurement.png"
+    ],
+    "rationale": "The core two-element closest-edge distance works and is symmetric (×3), with clear A/B badges and a size label. Chaining 2–5 pins is unique (appendix). Edge semantics are missing: overlap, containment and touching all display a single '0px' (×3), so there is no inset or overlap value. Core complete, edges incomplete.",
+    "confidence": "medium",
+    "limitations": [
+     "Values are rounded to whole px (59.75 shown as 60px); the accuracy implications are scored under R1."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "F3",
+   "category": "F",
+   "criterion": "Guides/rulers",
+   "redline": {
+    "rating": 4,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/t06-guides.json",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/guides.png"
+    ],
+    "rationale": "Click placement, numeric x/y entry, drag-to-snap (140.25 box edge), right-click delete with ⌘Z restore, undo/redo buttons, visible rulers with position readouts, persistence across mode switch and reload. All asserted ×3. Includes the sampled edge cases (snap to a fractional edge, reload).",
+    "confidence": "medium",
+    "limitations": [
+     "Guides under scroll/zoom were not sampled."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/t06-guides.json",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/guides.png",
+     "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/t06-after-reload.png"
+    ],
+    "rationale": "Place H+V/H-only/V-only with snap, drag, delete with ⌘Z, 'measure between guides', position labels, persisted storage (×3). It is not a 4 because the 'Rulers' toggle is off in every captured frame, so ruler rendering was never evidenced at runtime.",
+    "confidence": "medium",
+    "limitations": [
+     "Ruler capability is source/UI-toggle only (no runtime frame).",
+     "The post-reload reactivation gap is a lifecycle issue, scored under R2."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "F4",
+   "category": "F",
+   "criterion": "Annotation/markup",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/T07/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/markup.png",
+     "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-saved.png"
+    ],
+    "rationale": "Pen, arrow, rectangle region, 5 colours, S/M/L widths, undo/redo, clear. Anchored comments save, re-anchor after reload, edit and undo-delete (T09 ×3). It is not a 4 because editing or moving an existing mark is NE, and markup marks are session-scoped.",
+    "confidence": "medium",
+    "limitations": [
+     "T07 'edit/move existing annotation' NE (coverage matrix)."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/t07-back-in-annotate.png",
+     "docs/evaluation/evidence/runtime/trials/raval/T09/1-1280x800/t09-note.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png"
+    ],
+    "rationale": "Callout, note (four hand/marker/neat/script faces, S–XL), arrow with configurable start/end caps, pen, 8 colours, ⌘Z undo. Draw and undo verified by pixel diff ×3. It is not a 4 because editing or moving an existing annotation is NE and note edit/delete outcomes were unasserted.",
+    "confidence": "medium",
+    "limitations": [
+     "Notes are session-scoped by design (documented); not penalised as missing persistence in F."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "category": "F",
+   "criterion": "Capture/export",
+   "redline": {
+    "rating": 2,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/result.json",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/redline-region-300x200-2026-11-05-17-25-21.png",
+     "docs/evaluation/evidence/runtime/trials/redline/T08/1-1280x800/t08-export.json",
+     "docs/evaluation/evidence/runtime/corrected-summary.json"
+    ],
+    "rationale": "Region PNG capture works (×3). The shared viewport-capture path has no direct standalone counterpart in the frozen inventory, and comment-screenshot output is NE (toggle enabled, no record ×3). The agent-ready Markdown/JSON export is unique-Redline and is not counted here. Of the shared capture requirement, a basic subset works.",
+    "confidence": "medium",
+    "limitations": [
+     "Comment-screenshot NE may be a harness limitation, not a product failure.",
+     "Marks-in-capture fidelity not verified."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/result.json",
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/raval-region.png",
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/raval-viewport.png",
+     "docs/evaluation/evidence/runtime/corrected-summary.json"
+    ],
+    "rationale": "Viewport S produces an exact 1280×800 PNG, and region drag produces an exact 300×200 PNG as a new download ID (×3, T08C). Both core capture modes are present. It is not a 4 because offscreen/view-change capture is NE and token-JSON export content is unverified (harness).",
+    "confidence": "medium",
+    "limitations": [
+     "Whether measurement marks are included in the capture was not verified."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "R1",
+   "category": "R",
+   "criterion": "Numeric/output truth",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T04/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/result.json",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png"
+    ],
+    "rationale": "Measurements equal DOM ground truth exactly, including fractional and signed values (T03/T04 ×3). One minor output-truth discrepancy: the region PNG is 298×198 while the pre-download card, live label, hint and filename say 300×200 (×3). After download the card reads '300×200 → 298×198px', so the discrepancy is partly disclosed. That discrepancy is what separates a 3 from a 4.",
+    "confidence": "high",
+    "limitations": [
+     "Layout-shift and live-vs-stored expectations unasserted (T05)."
+    ]
+   },
+   "raval": {
+    "rating": 2,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/raval/T03/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/t04-containment.png",
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/result.json"
+    ],
+    "rationale": "Capture dimensions are exact (T08C). Separated-pair distances are correct but rounded (59.75→60, 79.75→80). For overlap (60.5×60 overlap), containment (inset 24/76) and touching, the label reads '0px' in 3/3 repeats. The README describes the value as 'distance between their closest edges', and for containment those edges are 24px apart. Showing 0px there is misleading output, which separates a 2 from a 3.",
+    "confidence": "medium",
+    "limitations": [
+     "Whether '0px' for containment is 'materially incorrect measurement represented as true' (a METHOD release gate) needs council adjudication; I flag it, not assert it.",
+     "Rounding policy is undisclosed in UI."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "R2",
+   "category": "R",
+   "criterion": "Persistence/lifecycle",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-saved.png",
+     "docs/evaluation/evidence/runtime/trials/redline/T05/1-1280x800/trace.json"
+    ],
+    "rationale": "Guides persist through mode switch and reload; comments persist, re-anchor after reload, edits persist, and delete has a 5s undo (×3). No loss of a saved record was observed. It is not a 4 because the layout-shift outcome was recorded but unasserted, the sticky target is NE, and markup is session-only.",
+    "confidence": "medium",
+    "limitations": [
+     "Route-change (SPA) persistence not sampled."
+    ]
+   },
+   "raval": {
+    "rating": 2,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/t06-after-reload.png",
+     "docs/evaluation/evidence/runtime/trials/raval/T09/1-1280x800/trace.json"
+    ],
+    "rationale": "Guides are stored and rehydrate. After reload, in 3/3 repeats the panel showed a mode as active while the content script was dormant, and recovery needed a power off/on. Notes and annotations are session-scoped by documented design (not counted as loss). The lifecycle desync is reproducible.",
+    "confidence": "medium",
+    "limitations": [
+     "How the desync was detected is harness-defined; reproduce manually before classifying severity."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "R3",
+   "category": "R",
+   "criterion": "Cancellation/undo",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T07/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-undeleted.png",
+     "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json"
+    ],
+    "rationale": "Guide undo/redo (buttons and ⌘Z), markup undo/redo, single-delete with timed undo, Esc cascade back to the toolbar and collapse, with page input restored (×3). Expected cases work. It is not a 4 because undo for an edited annotation and for multi-step histories is NE.",
+    "confidence": "medium",
+    "limitations": []
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/t07-back-in-annotate.png",
+     "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json"
+    ],
+    "rationale": "⌘Z undoes guide deletes and annotation items ('Undone' toast, pixel diff ×3). In T07, Esc deactivates and page input is restored (×3). The T11 'Esc did not deactivate' result tests whether #raval-overlay-root was removed after R→D→Esc→Esc. That is a DOM-presence proxy, and it conflicts with T07, so I don't treat it as a defect. Note edit/delete outcomes are unasserted.",
+    "confidence": "low",
+    "limitations": [
+     "T11 Esc result ambiguous (see findings).",
+     "Note delete/undo NE."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "R4",
+   "category": "R",
+   "criterion": "Tool transitions",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/T07/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png"
+    ],
+    "rationale": "Markup→measure→markup keeps strokes (2/2) and guides persist while markup is open (×3); measure input goes to measure. Markup closes when Measure opens (markupStayedOpenOverMeasure:false); that looks intentional. It is not a 4 because sibling panels visibly collide (scored under U4/V3) and the per-tool routing edge cases were not exhaustively sampled.",
+    "confidence": "medium",
+    "limitations": []
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/t07-back-in-annotate.png",
+     "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png"
+    ],
+    "rationale": "Mode keys 1–4 switch tools (×3) and guides remain in inspect. After annotate→measure→annotate the arrow is still visible in the screenshot, even though the step recorded itemsStayedVisible:false (an ambiguous detail). Stale measure-mode hint toasts persist into Guides/Annotate/Tokens (visual state leakage, minor). Per-tool input routing beyond the mode keys is NE.",
+    "confidence": "low",
+    "limitations": [
+     "Trace detail contradicts screenshot."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "R5",
+   "category": "R",
+   "criterion": "Capture/failure integrity",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/result.json",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png",
+     "docs/evaluation/evidence/runtime/trials/redline/T10/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png"
+    ],
+    "rationale": "No wrong-page or blank capture was seen. The region crop is consistent ×3 (−1px per edge, post-hoc disclosed on the card). The failure path is disclosed: '1 cross-origin stylesheet couldn't be read' (T10 asserted). It is not a 4 because comment-screenshot output is NE and the filename over-reports dimensions.",
+    "confidence": "medium",
+    "limitations": [
+     "Offscreen capture NE."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/result.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T10/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/corrected-summary.json"
+    ],
+    "rationale": "Viewport and region captures are pixel-exact ×3 with no wrong-page output. However, the token panel gives no disclosure that a cross-origin stylesheet was unreadable (discloses:false ×3), so a silent partial result is presented as complete. That missing disclosure is what keeps it from a 4. Offscreen capture NE.",
+    "confidence": "medium",
+    "limitations": [
+     "Token export artifact unverified (harness)."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "U1",
+   "category": "U",
+   "criterion": "Findability/labels",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-dark/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/hover-inspect.png"
+    ],
+    "rationale": "The main toolbar uses icon+text labels (Pin, Area, Measure, List N), and the measure sub-mode bar spells out the steps ('hover to inspect · click/Enter to pick A · Esc'). Minor issues: Guides and Markup live as separate pills in other screen corners, and the camera toggle reads 'off' without a noun. Those keep it at 3.",
+    "confidence": "medium",
+    "limitations": [
+     "No human participants; agent-scripted traces measure automation, not human ease."
+    ]
+   },
+   "raval": {
+    "rating": 2,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-hover.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png"
+    ],
+    "rationale": "The toolbar is 11 icon-only buttons with no visible text labels, and no tooltip appeared in the settled toolbar-hover capture. The ? shortcuts panel is a well-written discovery aid ('Annotate — critique UI like a notebook'), but it has to be found first. Icon-only first-use findability is the friction that makes this a 2.",
+    "confidence": "low",
+    "limitations": [
+     "Hover capture may not have targeted a specific button, so tooltip existence is unverified.",
+     "No human participants; agent-scripted traces measure automation, not human ease."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "U2",
+   "category": "U",
+   "criterion": "Task steps and feedback",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/measurement.png",
+     "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-saved.png",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png"
+    ],
+    "rationale": "Continuous inline instructions in the mode bar, a numbered pin and comment card, and a region preview card with Download/Retake. Measurement uses a relation chooser (more keystrokes, 13 inputs in T03) but gives explicit semantics. Feedback is clear. The chooser step adds friction, so 3.",
+    "confidence": "medium",
+    "limitations": [
+     "No human participants; agent-scripted traces measure automation, not human ease."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/raval/T03/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/measurement.png",
+     "docs/evaluation/evidence/runtime/trials/raval/T09/1-1280x800/t09-note.png",
+     "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/t07-back-in-annotate.png"
+    ],
+    "rationale": "Two clicks give an immediate distance label. Bottom toasts ('Click another element to measure', 'Enter to save · Esc to cancel', 'Undone') give step feedback. Hovering text highlights only the word, with no size or type readout until click (hover-inspect frames). The stale toast after the task changes is a minor issue.",
+    "confidence": "medium",
+    "limitations": [
+     "No human participants; agent-scripted traces measure automation, not human ease."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "U3",
+   "category": "U",
+   "criterion": "Recovery",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-undeleted.png",
+     "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png"
+    ],
+    "rationale": "Timed undo on delete, undo/redo chips, a Retake option for region capture, and a predictable Esc cascade. Recovery paths are visible.",
+    "confidence": "medium",
+    "limitations": []
+   },
+   "raval": {
+    "rating": 2,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/t07-back-in-annotate.png"
+    ],
+    "rationale": "⌘Z undo with an 'Undone' toast works. After reload, in 3/3 repeats the UI shows a mode active while tools are dormant, and the user must power the extension off and on. That is a recovery that the UI doesn't explain, and it is the friction that makes this a 2.",
+    "confidence": "medium",
+    "limitations": []
+   },
+   "note": ""
+  },
+  {
+   "id": "U4",
+   "category": "U",
+   "criterion": "Obstruction/density",
+   "redline": {
+    "rating": 2,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/markup.png",
+     "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/t02-boxmodel.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/guides.png"
+    ],
+    "rationale": "Several material obstruction defects. (a) The 'Guides' pill sits on top of the page's fixed top-right element in all four viewport/theme captures. (b) The Markup bar overlaps the main toolbar by about 60–140px at both 1280 and 1440. (c) The pinned inspector is clipped by the toolbar at 1280×800, so its action buttons wrap and are cut off ('Pin inspect', 'Copy CSS', 'Copy selector'). (d) The hover tooltip occludes the paragraph under the target. (e) The Guides panel covers the top-right page band.",
+    "confidence": "high",
+    "limitations": []
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/markup.png"
+    ],
+    "rationale": "A compact top-centre pill, with popovers that drop below it and cover a local area only. In inspect mode at rest, the whole page gets a light orange wash with a viewport border, which changes the host colours while you are judging them. Stale hint toasts linger at the bottom centre. These are minor issues.",
+    "confidence": "medium",
+    "limitations": []
+   },
+   "note": ""
+  },
+  {
+   "id": "U5",
+   "category": "U",
+   "criterion": "Coherent navigation/modes",
+   "redline": {
+    "rating": 2,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/measurement.png"
+    ],
+    "rationale": "Modes are spread across four separate surfaces: the bottom-right toolbar (Pin/Area/Measure), the top-centre measure sub-mode bar, the top-right Guides pill/panel and the bottom-left Markup pill/bar. Each has a different control language. Transitions work (R4), but the mental model is fragmented. That is the material inconsistency behind a 2.",
+    "confidence": "medium",
+    "limitations": []
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png"
+    ],
+    "rationale": "A single toolbar with numbered modes 0–4 (Browse, Inspect, Measure, Guides, Annotate) and one settings popover pattern reused per mode. It is not a 4 because stale cross-mode hints persist and the mode indicator desyncs after reload.",
+    "confidence": "medium",
+    "limitations": []
+   },
+   "note": ""
+  },
+  {
+   "id": "V1",
+   "category": "V",
+   "criterion": "Typography/readability",
+   "redline": {
+    "rating": 2,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+     "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/t02-boxmodel.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/hover-inspect.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/guides.png",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/font-evidence.json"
+    ],
+    "rationale": "The system sans 13px toolbar and monospace metrics are crisp. The defect separating 2 from 3 is truncation that loses data. In the inspector: 'f. rgb(37, 99…', 'b… transpare…', ':root: #b45309 · html · inline <…'. In the hover card: 'margin 0/0/…'. Button labels wrap and clip. Ruler ticks and guide hints are tiny monospace (~8–10px) grey text on ink.",
+    "confidence": "medium",
+    "limitations": [
+     "Visual inspection was not blinded (product chrome identifies each product); this review is written from inside the Redline repo, which creates a potential familiarity bias."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/markup.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/font-evidence.json"
+    ],
+    "rationale": "Labels are untruncated, the shortcut sheet is legible, and token names render in coloured monospace. It is not a 4 for two reasons: the declared Neue Plak doesn't render by default (fallback), and segmented-control labels ('None/Arrow/Bar/Dot', 'H only') are about 9–10px light grey on a light grey track.",
+    "confidence": "low",
+    "limitations": [
+     "Raval default runtime renders the -apple-system fallback (Neue Plak declared but unloaded); toolbar-loaded-fonts.png is the supplementary intended view only and was not used for rating.",
+     "Details panel (t02-details.png) captured mid-fade; not assessable.",
+     "Visual inspection was not blinded (product chrome identifies each product); this review is written from inside the Redline repo, which creates a potential familiarity bias."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "V2",
+   "category": "V",
+   "criterion": "Hierarchy/composition",
+   "redline": {
+    "rating": 2,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png"
+    ],
+    "rationale": "Inside a single surface the hierarchy is clear: an ink toolbar with one red active pill and the selector in bold mono. Across the screen the composition has four competing anchors (BR toolbar, BL Markup, TR Guides, TC mode bar) plus stacked bars at the bottom, with no single focal tool zone.",
+    "confidence": "medium",
+    "limitations": [
+     "Visual inspection was not blinded (product chrome identifies each product); this review is written from inside the Redline repo, which creates a potential familiarity bias."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1440x900-dark/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/measurement.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png"
+    ],
+    "rationale": "One top-centre anchor with popovers attached beneath it gives a consistent card hierarchy (title, segmented control, toggles). The measurement A/B badges, gap chip and size chip read in order. Not a 4 because the stale toast competes for attention.",
+    "confidence": "medium",
+    "limitations": [
+     "Visual inspection was not blinded (product chrome identifies each product); this review is written from inside the Redline repo, which creates a potential familiarity bias."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "V3",
+   "category": "V",
+   "criterion": "Spacing/alignment",
+   "redline": {
+    "rating": 2,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/markup.png",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png",
+     "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/t02-boxmodel.png"
+    ],
+    "rationale": "Toolbar spacing is regular. The defect is collisions between the product's own surfaces: the Markup bar overlaps the main toolbar at both widths, and the inspector bottom collides with the toolbar so its action row clips.",
+    "confidence": "high",
+    "limitations": []
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png"
+    ],
+    "rationale": "Consistent 8-ish px rhythm in the popover and aligned rows of toggles and segments. Minor: the measure gap chip sits on the edge line and the A badge overlaps the element label text.",
+    "confidence": "medium",
+    "limitations": []
+   },
+   "note": ""
+  },
+  {
+   "id": "V4",
+   "category": "V",
+   "criterion": "Color/contrast/state differentiation",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-dark/toolbar-hover.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/measurement.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/markup.png"
+    ],
+    "rationale": "Strong red-on-ink active state, consistent annotation red, and an amber disclosure warning. It is not a 4 because the dark measurement chips and selector labels (#111-ish on a navy page) barely separate from the page, and disabled panel icons are very dim.",
+    "confidence": "medium",
+    "limitations": [
+     "No measured contrast ratios; visual judgement only."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/measurement.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/guides.png"
+    ],
+    "rationale": "Orange #FF4500 active and mark colour on white chrome, and white chips stand out on dark pages. It is not a 4 because the inspect-at-rest orange page wash shifts the host colours, and the light-grey segmented labels have low contrast.",
+    "confidence": "medium",
+    "limitations": [
+     "No measured contrast ratios."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "V5",
+   "category": "V",
+   "criterion": "Component/icon/motion consistency",
+   "redline": {
+    "rating": 2,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png"
+    ],
+    "rationale": "Component languages are mixed. The toolbar uses outline icons with text. The Guides panel uses red-filled icon toggles of unclear meaning plus mono hints. The Markup bar packs glyph buttons, colour dots and S/M/L letters. The Markup pill uses a ✎ glyph, and Settings uses 📷 emoji. That is a material inconsistency.",
+    "confidence": "medium",
+    "limitations": [
+     "Motion not captured."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png"
+    ],
+    "rationale": "One outline icon family, and the same swatch row, segmented control and toggle components in every popover. The panel-in motion settles correctly (VISC). It is not a 4 because the details panel fades slowly enough to be captured semi-transparent, and the toast persistence is inconsistent.",
+    "confidence": "medium",
+    "limitations": [
+     "Motion assessed only from settled/transient frames."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "category": "B",
+   "criterion": "Distinctive identity",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/brand/redline-icon-128.png",
+     "docs/brand/README.md",
+     "docs/brand/assets/redline-mark.svg",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png"
+    ],
+    "rationale": "The 'R_' mark's extended foot is literally a red line, which ties the name, mark and function together, with a consistent red/ink palette. The letter-mark category is common, so it is moderately distinctive. Marketing board not compared.",
+    "confidence": "low",
+    "limitations": [
+     "Visual inspection was not blinded (product chrome identifies each product); this review is written from inside the Redline repo, which creates a potential familiarity bias."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/hash-manifests/raval-artifact.txt",
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png"
+    ],
+    "rationale": "The shipped mark (two stacked parallelograms forming an abstract R/Z, white on near-black) matches the toolbar glyph, with an orange accent. It is clean and recognisable but abstract, with no reference to measurement. Moderately distinctive.",
+    "confidence": "low",
+    "limitations": [
+     "The evidence pack's raval-icon-*.png are NOT the shipped icons (see findings); I judged the dist-matching public/assets/icons files (outside the workspace, read-only).",
+     "Visual inspection was not blinded (product chrome identifies each product); this review is written from inside the Redline repo, which creates a potential familiarity bias."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "category": "B",
+   "criterion": "Icon/wordmark legibility at actual sizes",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/brand/redline-icon-16.png",
+     "docs/evaluation/evidence/brand/redline-icon-32.png",
+     "docs/evaluation/evidence/brand/redline-icon-128.png",
+     "docs/evaluation/evidence/brand/assets.json"
+    ],
+    "rationale": "At 16px the R reads clearly and the foot survives as about a 1px bar, so it stays legible. The transparent background means legibility depends on the browser toolbar theme; red on dark is fine, but red themes are untested. That untested case keeps it from a 4. Evidence copies match public/ and .output/ by hash.",
+    "confidence": "medium",
+    "limitations": [
+     "Not rendered against real light/dark Chrome toolbars."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/hash-manifests/raval-artifact.txt"
+    ],
+    "rationale": "Shipped 16/32/128 icons (public/assets/icons, hash-equal to the loaded dist): the white glyph sits on its own dark rounded tile, so it is theme-independent. At 16px the two shapes merge into a 'Z' silhouette but stay recognisable.",
+    "confidence": "medium",
+    "limitations": [
+     "Viewed from external path /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/icons/icon-{16,32,128}.png; the workspace copies under evidence/brand are a different (unshipped) caliper icon set."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "category": "B",
+   "criterion": "Coherence across surfaces/assets",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-dark/reviews.png",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-saved.png",
+     "docs/brand/README.md"
+    ],
+    "rationale": "The same vector mark appears on the toolbar, Settings, All reviews and the icon, and the red/ink tokens are applied consistently. Minor: the brand doc prescribes 'dark floating toolbars and light feedback cards', but the runtime comment card is dark, and Settings uses emoji. The fragmented in-page chrome is scored under V.",
+    "confidence": "medium",
+    "limitations": [
+     "Extension pages render dark in the 'light' run; prefers-color-scheme was not emulated, so theme adaptation is untested."
+    ]
+   },
+   "raval": {
+    "rating": 2,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/font-evidence.json",
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+     "docs/evaluation/evidence/runtime/hash-manifests/raval-artifact.txt",
+     "docs/evaluation/evidence/brand/assets.json"
+    ],
+    "rationale": "The toolbar glyph matches the shipped icon and the orange accent is consistent. The defect separating 2 from 3: the declared brand typeface (Neue Plak Text, 4 faces shipped) does not load in the default runtime, so the UI renders the system fallback. The repo also carries a second, different orange caliper icon set in src/assets/icons. The Welcome page was not runtime-captured.",
+    "confidence": "medium",
+    "limitations": [
+     "Raval default runtime renders the -apple-system fallback (Neue Plak declared but unloaded); toolbar-loaded-fonts.png is the supplementary intended view only and was not used for rating."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "B4",
+   "category": "B",
+   "criterion": "Product language and positioning",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/brand/README.md",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-dark/reviews.png",
+     "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/measurement.png"
+    ],
+    "rationale": "'Make your point. Precisely.' / 'Pin feedback. Keep the context.' Short UI verbs (Pin, Area, Measure, Copy) and helpful empty-state copy. 'Markdown (for coding agents)' positions the product clearly. Minor tension: 'Precisely' sits beside the 298×198 output labelled 300×200.",
+    "confidence": "low",
+    "limitations": []
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png"
+    ],
+    "rationale": "The README's 'Precision measurement for the web' and the in-UI copy ('Measure — click two elements to compare', 'critique UI like a notebook') are clear and friendly. Minor overclaims: 'pixel-perfect accuracy' sits beside rounded/0px outputs, and 'Keyboard-first … no mouse required' sits beside click-only element selection.",
+    "confidence": "low",
+    "limitations": [
+     "README read-only from external checkout; not a workspace path."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "A1",
+   "category": "A",
+   "criterion": "Keyboard task completion/focus",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/trace.json"
+    ],
+    "rationale": "M enters Measure, Enter picks A/B, Esc backs out, P pins with an Esc cascade, and shortcuts are suppressed while typing (×3). The full measurement flow is keyboard-completable. It is not a 4 because focus returns to BODY rather than the prior element, and the global shortcut is NE (harness).",
+    "confidence": "medium",
+    "limitations": []
+   },
+   "raval": {
+    "rating": 2,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png"
+    ],
+    "rationale": "Mode keys 1–4, ?, R, D, F, B and H/V/C work (×3). Element selection for inspect/measure and placing or deleting guides require a click (the shortcut sheet lists 'Click' and 'Click a guide'), so core tasks need a pointer. Focus returns to BODY. The T11 Esc result is ambiguous (see R3).",
+    "confidence": "medium",
+    "limitations": [
+     "Global shortcut NE (harness)."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "A2",
+   "category": "A",
+   "criterion": "Semantics/announcements",
+   "redline": {
+    "rating": null,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/corrected-summary.json"
+    ],
+    "rationale": "No accessibility-tree, ARIA role/name or live-region evidence was collected for either product. Source presence would not count.",
+    "confidence": "high",
+    "limitations": [
+     "NE: no runtime a11y semantics check in evidence pack."
+    ]
+   },
+   "raval": {
+    "rating": null,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/corrected-summary.json"
+    ],
+    "rationale": "Same: no evidence collected.",
+    "confidence": "high",
+    "limitations": [
+     "NE: no runtime a11y semantics check in evidence pack."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "A3",
+   "category": "A",
+   "criterion": "Contrast/reduced motion",
+   "redline": {
+    "rating": null,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/corrected-summary.json"
+    ],
+    "rationale": "No measured contrast ratios and no prefers-reduced-motion emulation. Visual impressions are recorded under V4, but METHOD requires measured checks.",
+    "confidence": "high",
+    "limitations": [
+     "NE."
+    ]
+   },
+   "raval": {
+    "rating": null,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/corrected-summary.json"
+    ],
+    "rationale": "Same: no measured contrast or reduced-motion check.",
+    "confidence": "high",
+    "limitations": [
+     "NE."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "P1",
+   "category": "P",
+   "criterion": "Dormant/active overhead",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n10000/trace.json",
+     "docs/evaluation/evidence/runtime/corrected-summary.json"
+    ],
+    "rationale": "18 matched runs at 100/1k/10k nodes: 0 longtasks (buffered observer, supported), ~121–122 rAF frames over 2s in every phase. No overhead was observed at this resolution. It is not a 4 because there is no CPU, memory, script-eval or injection-cost measurement and the frame metric is coarse.",
+    "confidence": "medium",
+    "limitations": [
+     "At 1k/10k nodes the 'active hover' target #n50 sat at y=-1640 (offscreen), so active-hover cost on large pages may not have been exercised."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n10000/trace.json",
+     "docs/evaluation/evidence/runtime/corrected-summary.json"
+    ],
+    "rationale": "Identical result to Redline: 0 longtasks and ~121 frames in all phases and sizes. Same limits.",
+    "confidence": "medium",
+    "limitations": [
+     "Same offscreen-hover-target caveat."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "P2",
+   "category": "P",
+   "criterion": "Interaction latency",
+   "redline": {
+    "rating": null,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/summary.json"
+    ],
+    "rationale": "Only harness step durations exist (activation ≈150–180ms via __redlineTest.toggleTab). They include fixed waits and differ in activation path, and no hover→label or click→result latency was measured. scrollMs is 0 in every T12C phase, which suggests a synchronous scrollTo rather than a measurement.",
+    "confidence": "medium",
+    "limitations": [
+     "NE: no comparable interaction-latency measurement."
+    ]
+   },
+   "raval": {
+    "rating": null,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials/summary.json"
+    ],
+    "rationale": "Same: activation steps ≈21–98ms via TOGGLE_PANEL use a different path and different step boundaries, so they are not comparable. No interaction latency was measured.",
+    "confidence": "medium",
+    "limitations": [
+     "NE."
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "P3",
+   "category": "P",
+   "criterion": "Page interference across fixtures",
+   "redline": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n100/trace.json",
+     "docs/evaluation/evidence/runtime/trials/redline/T01/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png"
+    ],
+    "rationale": "Page clicks are delivered while dormant and passive and consumed only in the active tool (×9), and page input is restored on exit (T01 ×3). Not a 4: the always-on Guides pill visually covers the host's fixed top-right element, and only synthetic fixtures were used.",
+    "confidence": "medium",
+    "limitations": [
+     "No real-site fixtures."
+    ]
+   },
+   "raval": {
+    "rating": 3,
+    "evidence": [
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n100/trace.json",
+     "docs/evaluation/evidence/runtime/trials/raval/T01/1-1280x800/trace.json",
+     "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png"
+    ],
+    "rationale": "Same click-delivery pattern (×9) and input restored on exit. Not a 4: inspect mode tints the host page, and only synthetic fixtures were used.",
+    "confidence": "medium",
+    "limitations": [
+     "No real-site fixtures."
+    ]
+   },
+   "note": ""
+  }
+ ],
+ "viewedImages": [
+  "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+  "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+  "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-hover.png",
+  "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-dark/toolbar-hover.png",
+  "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1440x900-dark/toolbar-rest.png",
+  "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-dark/toolbar-rest.png",
+  "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-light/toolbar-rest.png",
+  "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1440x900-dark/hover-inspect.png",
+  "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-dark/hover-inspect.png",
+  "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-loaded-fonts.png",
+  "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/hover-inspect.png",
+  "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/hover-inspect.png",
+  "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/measurement.png",
+  "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/measurement.png",
+  "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/measurement.png",
+  "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/measurement.png",
+  "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+  "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+  "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/guides.png",
+  "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/guides.png",
+  "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+  "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+  "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/markup.png",
+  "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/markup.png",
+  "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+  "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+  "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+  "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-dark/reviews.png",
+  "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-light/reviews.png",
+  "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png",
+  "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/t02-details.png",
+  "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/t02-boxmodel.png",
+  "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/t04-containment.png",
+  "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/t06-after-reload.png",
+  "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/t07-back-in-annotate.png",
+  "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-saved.png",
+  "docs/evaluation/evidence/runtime/trials/raval/T09/1-1280x800/t09-note.png",
+  "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png",
+  "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/redline-region-300x200-2026-11-05-17-25-21.png",
+  "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/raval-region.png",
+  "docs/evaluation/evidence/brand/redline-icon-16.png",
+  "docs/evaluation/evidence/brand/redline-icon-32.png",
+  "docs/evaluation/evidence/brand/redline-icon-128.png",
+  "docs/evaluation/evidence/brand/raval-icon-16.png",
+  "docs/evaluation/evidence/brand/raval-icon-32.png",
+  "docs/evaluation/evidence/brand/raval-icon-128.png",
+  "EXTERNAL(read-only): /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/icons/icon-16.png",
+  "EXTERNAL(read-only): /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/icons/icon-32.png",
+  "EXTERNAL(read-only): /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/icons/icon-128.png"
+ ],
+ "categoryCoverage": {
+  "F": {
+   "evaluatedForBoth": 5,
+   "total": 5,
+   "coverage": 1.0,
+   "qualifies": true
+  },
+  "R": {
+   "evaluatedForBoth": 5,
+   "total": 5,
+   "coverage": 1.0,
+   "qualifies": true
+  },
+  "U": {
+   "evaluatedForBoth": 5,
+   "total": 5,
+   "coverage": 1.0,
+   "qualifies": true
+  },
+  "V": {
+   "evaluatedForBoth": 5,
+   "total": 5,
+   "coverage": 1.0,
+   "qualifies": true
+  },
+  "B": {
+   "evaluatedForBoth": 4,
+   "total": 4,
+   "coverage": 1.0,
+   "qualifies": true
+  },
+  "A": {
+   "evaluatedForBoth": 1,
+   "total": 3,
+   "coverage": 0.333,
+   "qualifies": false
+  },
+  "P": {
+   "evaluatedForBoth": 2,
+   "total": 3,
+   "coverage": 0.667,
+   "qualifies": false
+  }
+ },
+ "provisionalCategoryMeans": {
+  "F": {
+   "redline": 8.0,
+   "raval": 7.5,
+   "label": "single-reviewer observed-only mean ×2.5; informational, NOT a council score"
+  },
+  "R": {
+   "redline": 7.5,
+   "raval": 6.5,
+   "label": "single-reviewer observed-only mean ×2.5; informational, NOT a council score"
+  },
+  "U": {
+   "redline": 6.5,
+   "raval": 6.5,
+   "label": "single-reviewer observed-only mean ×2.5; informational, NOT a council score"
+  },
+  "V": {
+   "redline": 5.5,
+   "raval": 7.5,
+   "label": "single-reviewer observed-only mean ×2.5; informational, NOT a council score"
+  },
+  "B": {
+   "redline": 7.5,
+   "raval": 6.88,
+   "label": "single-reviewer observed-only mean ×2.5; informational, NOT a council score"
+  },
+  "A": {
+   "redline": 7.5,
+   "raval": 5.0,
+   "label": "single-reviewer observed-only mean ×2.5; informational, NOT a council score; PROVISIONAL — category below 80% coverage"
+  },
+  "P": {
+   "redline": 7.5,
+   "raval": 7.5,
+   "label": "single-reviewer observed-only mean ×2.5; informational, NOT a council score; PROVISIONAL — category below 80% coverage"
+  }
+ },
+ "overall": {
+  "redline": null,
+  "raval": null,
+  "reason": "WITHHELD. METHOD requires every category to have ≥80% of its subcriteria evaluated for both products. A has 1/3 (A2 and A3 NE: no a11y-tree, measured-contrast or reduced-motion evidence), and P has 2/3 (P2 NE: no comparable interaction-latency measurement). Weighted item coverage is about 95%, but the per-category gate fails, so no overall /10 and no winner. A possible release-gate candidate (Raval containment/overlap '0px', FND-02) awaits council adjudication."
+ },
+ "findings": [
+  {
+   "id": "FND-01",
+   "priority": "P1",
+   "product": "redline",
+   "classification": "design-inconsistency",
+   "title": "In-page chrome surfaces collide with each other and the host page",
+   "impact": "Every session that opens Markup or the inspector at common laptop widths; controls are hidden or clipped and host content is covered.",
+   "frequency": "Deterministic: all 4 viewport/theme captures (Guides pill over the fixed chip); Markup overlaps the toolbar at 1280 and 1440; inspector action row clipped at 1280×800.",
+   "evidence": [
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/markup.png",
+    "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/t02-boxmodel.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-light/toolbar-rest.png"
+   ],
+   "acceptance": "At 1280×800 and 1440×900, light and dark: no bounding-box intersection between any two Redline surfaces (toolbar, markup bar, guides panel/pill, inspector, region card), and every inspector action button fully visible. Assert with getBoundingClientRect inside the shadow root; the Guides pill must avoid or auto-offset from host fixed elements in the corner."
+  },
+  {
+   "id": "FND-02",
+   "priority": "P1",
+   "product": "raval",
+   "classification": "product-defect",
+   "title": "Overlap/containment/touching pairs all show '0px'",
+   "impact": "Users measuring nested padding or overlap get 0px instead of a 24px inset or 60px overlap. This is a potential METHOD release gate (materially incorrect measurement represented as true) pending council adjudication.",
+   "frequency": "3/3 repeats, all three non-separated relations.",
+   "evidence": [
+    "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/trace.json",
+    "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/t04-containment.png"
+   ],
+   "acceptance": "T04 rerun: containment #outer→#inner shows the inset values (24/76) or explicitly labels 'inside'/'overlap 60.5×60', never a bare 0px; touching shows 0 only along the touching axis."
+  },
+  {
+   "id": "FND-03",
+   "priority": "P2",
+   "product": "raval",
+   "classification": "product-defect",
+   "title": "Post-reload mode indicator desync (panel active, content dormant)",
+   "impact": "After any reload with Raval on, the tools appear active but don't respond until a power cycle.",
+   "frequency": "3/3 T06 repeats.",
+   "evidence": [
+    "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json"
+   ],
+   "acceptance": "Reload the fixture with guides mode active: within 1s either content tools respond to a click, or the panel shows the inactive state. No power cycle needed. Reproduce once manually in headed Chrome to rule out harness timing."
+  },
+  {
+   "id": "FND-04",
+   "priority": "P2",
+   "product": "redline",
+   "classification": "product-defect",
+   "title": "Region PNG 298×198 while label/filename say 300×200",
+   "impact": "Small (0.7%) but systematic; a designer exporting at a target size gets a 1px-per-edge loss.",
+   "frequency": "3/3 T08C.",
+   "evidence": [
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/result.json",
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png"
+   ],
+   "acceptance": "A 300×200 drag yields a 300×200 PNG, or the selection, live label and filename all state 298×198 before download. Assert exact dims ×3 with no tolerance."
+  },
+  {
+   "id": "FND-05",
+   "priority": "P2",
+   "product": "raval",
+   "classification": "design-inconsistency",
+   "title": "Declared brand typeface not rendered by default",
+   "impact": "Every default session renders the system fallback, so the intended type character is lost.",
+   "frequency": "All 4 VISC runs: Neue Plak faces 'unloaded'.",
+   "evidence": [
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/font-evidence.json"
+   ],
+   "acceptance": "On first toolbar paint after activation, document.fonts reports Neue Plak Text 400/600 as 'loaded' and the probe width differs from -apple-system without a forced FontFace.load()."
+  },
+  {
+   "id": "FND-06",
+   "priority": "P2",
+   "product": "redline",
+   "classification": "design-inconsistency",
+   "title": "Inspector and hover card truncate values",
+   "impact": "Colour, background and variable source values are cut ('rgb(37, 99…', 'transpare…'), forcing a copy or expand to read them.",
+   "frequency": "Every pinned inspect at 1280 width.",
+   "evidence": [
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png"
+   ],
+   "acceptance": "At 1280×800, the f/b colour rows and the first source line of each variable render in full (wrap or widen), with no ellipsis in a value cell."
+  },
+  {
+   "id": "FND-07",
+   "priority": "P2",
+   "product": "redline",
+   "classification": "design-inconsistency",
+   "title": "Modes fragmented across four screen anchors with mixed component language",
+   "impact": "Higher learning cost; guides and markup are visually unlike the main toolbar.",
+   "frequency": "Structural.",
+   "evidence": [
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png"
+   ],
+   "acceptance": "Design plan, not a code fix: one toolbar anchor reaches Pin/Area/Measure/Guides/Markup. Sub-tool bars share one component kit (icon+label, the same toggle style). Settings drops the emoji."
+  },
+  {
+   "id": "FND-08",
+   "priority": "P3",
+   "product": "raval",
+   "classification": "design-inconsistency",
+   "title": "Stale 'Click another element to measure' toast persists across modes",
+   "impact": "Misleading instruction in Guides, Annotate and Tokens.",
+   "frequency": "Every VIS frame after a measurement.",
+   "evidence": [
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/guides.png"
+   ],
+   "acceptance": "On a mode change, the hint toast is replaced or removed within 300ms."
+  },
+  {
+   "id": "FND-09",
+   "priority": "P3",
+   "product": "raval",
+   "classification": "product-defect",
+   "title": "Token panel doesn't disclose unreadable cross-origin stylesheets",
+   "impact": "The token list looks complete when it isn't.",
+   "frequency": "3/3.",
+   "evidence": [
+    "docs/evaluation/evidence/runtime/trials/raval/T10/1-1280x800/trace.json"
+   ],
+   "acceptance": "With the cross-origin fixture, the token panel shows a notice such as 'N stylesheet(s) couldn't be read'."
+  },
+  {
+   "id": "FND-10",
+   "priority": "P3",
+   "product": "raval",
+   "classification": "capability-gap",
+   "title": "Pointer required for element selection; icon-only toolbar",
+   "impact": "Keyboard-only users can't inspect or measure; first-use findability depends on hover tooltips or the ? sheet.",
+   "frequency": "Structural.",
+   "evidence": [
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-hover.png"
+   ],
+   "acceptance": "Keyboard traversal (e.g. arrow/Tab through elements, Enter to select) completes T03 with no pointer events. Each toolbar button exposes a visible tooltip on hover/focus within 500ms."
+  },
+  {
+   "id": "FND-11",
+   "priority": "P1",
+   "product": "both",
+   "classification": "harness-limitation",
+   "title": "Evidence pack's Raval icons are not the shipped icons",
+   "impact": "Any B2/B1 judgement made from evidence/brand/raval-icon-*.png rates an unshipped caliper icon.",
+   "frequency": "All three sizes.",
+   "evidence": [
+    "docs/evaluation/evidence/brand/assets.json",
+    "docs/evaluation/evidence/runtime/hash-manifests/raval-artifact.txt"
+   ],
+   "acceptance": "evidence/brand/raval-icon-{16,32,128}.png sha256 equals the loaded dist/assets/icons (bca653…, 15cd29…, 518c94…), and assets.json source points at public/assets/icons."
+  },
+  {
+   "id": "FND-12",
+   "priority": "P2",
+   "product": "both",
+   "classification": "harness-limitation",
+   "title": "T12C 'active hover' target offscreen at 1k/10k nodes; scrollMs always 0",
+   "impact": "Large-page active overhead and scroll cost are not actually measured.",
+   "frequency": "12/18 runs offscreen; 18/18 scrollMs 0.",
+   "evidence": [
+    "docs/evaluation/evidence/runtime/corrected-summary.json"
+   ],
+   "acceptance": "The hover target box lies within the viewport in every run. Scroll cost is measured across ≥2 rAF after scrollBy with a nonzero distribution."
+  },
+  {
+   "id": "FND-13",
+   "priority": "P2",
+   "product": "both",
+   "classification": "untested-claim",
+   "title": "Accessibility semantics, measured contrast, reduced motion and interaction latency are NE",
+   "impact": "The A and P categories can't qualify, so the overall score is withheld.",
+   "frequency": "n/a",
+   "evidence": [
+    "docs/evaluation/evidence/runtime/corrected-summary.json"
+   ],
+   "acceptance": "Add an axe/AX-tree snapshot per surface, computed contrast pairs for toolbar/panel/chip text in both themes, an emulated prefers-reduced-motion run, and a hover→label and click→result latency distribution ×3."
+  },
+  {
+   "id": "FND-14",
+   "priority": "P3",
+   "product": "raval",
+   "classification": "harness-limitation",
+   "title": "Ambiguous step details contradict screenshots (T11 Esc, T07 itemsStayedVisible)",
+   "impact": "Can be misread as defects.",
+   "frequency": "3/3 each.",
+   "evidence": [
+    "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+    "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/t07-back-in-annotate.png"
+   ],
+   "acceptance": "T11 asserts deactivation by page-click delivery and the panel's inactive state (as T07 does), not by overlay-root DOM removal. The T07 visibility check samples pixels at the arrow's coordinates."
+  }
+ ],
+ "unsupportedAssertions": [
+  "EVIDENCE-AUDIT C2 / corrected-summary: 'card declares 300×200 … declared geometry over-reports' is only partly true. The post-download card reads '300×200 → 298×198px' (t08c-region-card.png). The over-report holds for the pre-download label, the hint and the filename.",
+  "evidence/brand/assets.json: Raval icon source is src/assets/icons (an unshipped orange caliper set). The loaded dist icons hash-match public/assets/icons (a white parallelogram mark). This conflicts with INVENTORY's statement that the manifest references public/assets/icons.",
+  "coverageMatrix T11 Raval 'Esc did not deactivate' rests on #raval-overlay-root DOM removal (tasks.mjs ~L1166). That proxy may not equal deactivation, and T07 shows Esc restores page input.",
+  "coverageMatrix VIS 'asserted … settled states': VISC fixed only the toolbar frames. Raval's T02 details panel (t02-details.png) is also captured mid-fade and remains uncorrected.",
+  "T12C hoverTarget for 1k/10k nodes is at y=-1640, so 'active inspect-hover' on large pages may not have hovered anything. scrollMs=0 in every phase looks like a non-measurement.",
+  "RUNTIME.md 'product-defect: none' and step outcomes of 'ok' are executed-not-asserted (already superseded by the audit). Raval T04 '0px' outputs were scored ok although they disagree with the containment and overlap truth.",
+  "provenance.json 'fonts: system-ui only' describes the fixture. Raval's UI declares a webfont that stays unloaded, so the product font environment differs from the fixture note."
+ ]
+}

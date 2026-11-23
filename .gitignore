@@ -5,5 +5,6 @@ node_modules
 helper/dist
 *.log
 tests/e2e/artifacts
+.orca-scratch/
 redline-dev
 redline-extension

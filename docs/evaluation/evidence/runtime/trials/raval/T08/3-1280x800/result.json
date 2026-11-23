@@ -1,0 +1,27 @@
+{
+  "product": "raval",
+  "task": "T08",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "S captures viewport → downloaded PNG vs viewport geometry",
+      "outcome": "ok",
+      "ms": 361
+    },
+    {
+      "name": "region capture: drag rect → cropped PNG vs drag geometry",
+      "outcome": "ok",
+      "ms": 223
+    }
+  ],
+  "counts": {
+    "inputs": 3,
+    "clicks": 0,
+    "keys": 1,
+    "passed": 2,
+    "failed": 0
+  }
+}

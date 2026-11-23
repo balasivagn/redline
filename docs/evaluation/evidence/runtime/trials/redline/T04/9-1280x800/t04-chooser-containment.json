@@ -1,0 +1,8 @@
+[
+  "inset left: B.left − A.left = 24\nclosest",
+  "inset right: A.right − B.right = 76",
+  "offset x: B.centerX − A.centerX = -26",
+  "inset top: B.top − A.top = 24",
+  "inset bottom: A.bottom − B.bottom = 76",
+  "offset y: B.centerY − A.centerY = -26"
+]

@@ -1,8 +1,10 @@
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { describeElement } from '../../core/capture';
 import type { FrameworkInfo } from '../../core/schema';
+import type { Measurement } from '../../core/measure/schema';
 import { formatShortcut, type Settings } from '../../core/settings';
 import { describeDom } from './annotation';
+import { MeasurementsSection } from './measure/MeasurementsSection';
 import { positionBox } from './geometry';
 import { useViewportTick } from './hooks';
 import { commentBoxKeyAction, commentHint, focusableElements, screenshotBoxShortcut, trapTarget } from './commentKeys';
@@ -12,15 +14,31 @@ import { commentSource, formatTimer, insertAtCursor } from './text';
 import type { Draft, SaveRequest } from './types';
 import { useVoice } from './useVoice';
 import { isNotSetUp } from './voice';
+import { useHost } from './context';
 
 interface Props {
   draft: Draft;
   nextNumber: number;
   settings: Settings;
+  /** True while the user is measuring on the page: the box stays mounted (text/state kept)
+   *  but is hidden, inert, and its window key handler is suspended. */
+  suspended?: boolean;
   onCancel: () => void;
   onSave: (r: SaveRequest) => Promise<void>;
   onOpenVoiceSettings: () => void;
   onUseChromeSpeech: () => Promise<void>;
+  measurements: {
+    attached: Measurement[];
+    session: Measurement[];
+    indexOf: (id: string) => number;
+    onAttach: (m: Measurement) => void;
+    onDetach: (id: string) => void;
+    onMeasure: () => void;
+    /** Merge a patch into an attached measurement (desired value, shot result). */
+    onPatch: (id: string, patch: Partial<Measurement>) => void;
+    /** Retake the annotated screenshot for an attached measurement. */
+    onShot: (m: Measurement) => void;
+  };
 }
 
 const isMac = typeof navigator !== 'undefined' && /Mac/i.test(navigator.platform || navigator.userAgent);
@@ -44,7 +62,8 @@ function useNow(active: boolean, every = 250): number {
   return now;
 }
 
-export function CommentBox({ draft, nextNumber, settings, onCancel, onSave, onOpenVoiceSettings, onUseChromeSpeech }: Props) {
+export function CommentBox({ draft, nextNumber, settings, onCancel, onSave, onOpenVoiceSettings, onUseChromeSpeech, measurements, suspended = false }: Props) {
+  const host = useHost();
   const existing = draft.kind === 'existing' ? draft.annotation : null;
   const [text, setText] = useState(existing?.comment.text ?? '');
   const [withShot, setWithShot] = useState(settings.screenshotByDefault);
@@ -165,8 +184,30 @@ export function CommentBox({ draft, nextNumber, settings, onCancel, onSave, onOp
 
   // Keys (window capture, so they work even if focus slipped out of the box): Tab focus trap, Esc,
   // Enter / ⌘Enter, dictate and the 📷 shortcut. The pure decisions live in commentKeys.ts.
+  const suspendedCaretRef = useRef<number | null>(null);
+
+  // While measuring on the page the box is suspended: drop focus (typing can't reach the
+  // textarea through swallowed page events), restore it with the caret on return.
+  useEffect(() => {
+    const ta = taRef.current;
+    if (suspended) {
+      if (ta) suspendedCaretRef.current = ta.selectionStart;
+      const root = rootRef.current;
+      const active = (root?.getRootNode() as Document | ShadowRoot | undefined)?.activeElement;
+      if (root && active instanceof HTMLElement && root.contains(active)) active.blur();
+      return;
+    }
+    if (ta && suspendedCaretRef.current !== null) {
+      ta.focus();
+      ta.setSelectionRange(suspendedCaretRef.current, suspendedCaretRef.current);
+      suspendedCaretRef.current = null;
+    }
+  }, [suspended]);
+
   const keyRef = useRef<(e: KeyboardEvent) => void>(() => {});
   keyRef.current = (e) => {
+    if (e.key === 'Escape' && host?.hasAttribute('data-rl-measure-card-open')) return;
+    if (suspended) return; // Esc/save/etc. belong to the measure flow while suspended
     const root = rootRef.current;
     if (!root) return;
     const active = (root.getRootNode() as Document | ShadowRoot).activeElement;
@@ -240,7 +281,8 @@ export function CommentBox({ draft, nextNumber, settings, onCancel, onSave, onOp
         ref={rootRef}
         role="dialog"
         aria-label={`Comment ${number}`}
-        className="pointer-events-auto fixed w-[400px] max-w-[calc(100vw-16px)] overflow-hidden rounded-lg bg-rl-paper text-sm text-rl-paper-text shadow-2xl ring-1 ring-black/10 transition-opacity duration-150"
+        inert={suspended}
+        className={`pointer-events-auto fixed w-[400px] max-w-[calc(100vw-16px)] overflow-hidden rounded-lg bg-rl-paper text-sm text-rl-paper-text shadow-2xl ring-1 ring-black/10 transition-opacity duration-150 ${suspended ? 'invisible' : ''}`}
         style={{ left: pos.left, top: pos.top }}
       >
         <div className="flex items-center gap-1 border-b border-black/10 py-1.5 pr-1.5 pl-3">
@@ -323,6 +365,17 @@ export function CommentBox({ draft, nextNumber, settings, onCancel, onSave, onOp
             )}
           </dl>
         )}
+
+        <MeasurementsSection
+          attached={measurements.attached}
+          session={measurements.session}
+          indexOf={measurements.indexOf}
+          onAttach={measurements.onAttach}
+          onDetach={measurements.onDetach}
+          onMeasure={measurements.onMeasure}
+          onPatch={measurements.onPatch}
+          onShot={measurements.onShot}
+        />
 
         <div className="px-3 py-2">
           <div className="relative">

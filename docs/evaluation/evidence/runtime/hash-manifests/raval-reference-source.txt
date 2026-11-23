@@ -1,0 +1,198 @@
+5f7a1e5e9813b923c9abb12f1605869a4a72abb64a918db545f920811fb213be  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/.editorconfig
+7271d33714f11a7e72909f08971078ead713a763f90b85bb143255944a0347e8  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/.github/ISSUE_TEMPLATE/bug_report.yml
+d82e377730b67e81830bd3cd82f1d9cab134d8c6b28e6ce722c9c61e00a2796f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/.github/ISSUE_TEMPLATE/feature_request.yml
+b4ba7d154c244e84c2fc16831a37bc49c8c03330fc553e647b71d76040cf04e4  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/.github/pull_request_template.md
+94fe379e2a4f9bc8699f0ee16882f1bf262084fdd31391c09c2fd968daf9eb52  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/.github/workflows/ci.yml
+5c8c053d6f8f825c78d9889786ffb6775b5f364a2fe249ee4d5e0c63fb5d6998  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/.gitignore
+c9b2bfaa64b4a1f0393b77c307494c187060c10b236bd9a5f26103edf5bd65e7  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/.npmrc
+5896ee00f1b33c9682c52c3fdf67118e991f5ccd8444a1eea2af88f30935165f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/.prettierignore
+49818d1e2708872546c1397559b3272e4e7e500ce18462d99af70143ac545962  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/.prettierrc
+9722e6d4e491fef0e78239b375f865d35a2522b32897ef669764b4e6a3056752  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/CHANGELOG.md
+cc14ce49b66f03f6f9eb1dcd76c24d8dd8faa33f4734a3eda8db4bda44f649b7  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/CODE_OF_CONDUCT.md
+104b39c4868aef33ba9dfd745048d7aac778b0a1d6167524f0ef85a0f847c529  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/CONTRIBUTING.md
+0f2d9c0aa044a6e88f446c5e8e1b0ed65e5fda45122790dd6a25be5a7a7936d7  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/LICENSE
+0f96c2f42815f713b7a0a228cca9bf4c2e2b246bb4cca688d008be721dee5ba1  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/README.md
+769738caa0ba0e79ae00ef6352b6543086f133866817bf65d991e4ea85760f23  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/manifest.firefox.json
+87aad420baeedde857b7bbe1b1a7660658450bad00bb0fc4e10e3ffd3b0ce85c  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/manifest.json
+0c9b4701b026d9752dd2ddc1fcfdce5233b4a9d4621b3e82bb3c1afefa51960f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/package.json
+eea64b73a9d03d43092f66f2e1cda53bf2e57016e303c93a61b717d5a3317eab  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/fonts/Neue Plak Regular.ttf
+31b0800452e9dcf4566fb5d2c1e1601b1cc4b2e038c49325cf94732e2e50167c  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/fonts/Neue Plak Text Bold.ttf
+26ba85701d967ae5d59cb37177110bd4c5c5126b6c84a2ed1a36d23926a99d38  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/fonts/Neue Plak Text Light.ttf
+bb27e80f059723b4bc68faa7df21da2625cd68149ab000b4b4e9986c90689b79  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/fonts/Neue Plak Text SemiBold.ttf
+518c949daf4465fd59e3b47a2ae067cddd889bda05646681503f15edade82e85  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/icons/icon-128.png
+bca653ee04784b65db07fd65deaa57e277f8c2c7a295007d08feb89043e6b188  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/icons/icon-16.png
+15cd299f5309413b11cb6d73edea08dd074b239d5466e5c3d0648d72c9aec354  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/icons/icon-32.png
+ba6484987ecbd7d466a1ade4a93c4d7e58944d14b8c0169ac77219c01f273def  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/icons/icon-48.png
+836a585c0fa81dce3fdc2e6870737ff7a9f9955f36b745913472443d1fae7154  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/scripts-package.mjs
+463f0d82e6ac0511b4d64c2ba305fe611fae8464fa8c1c47638e5d96edcd2ff8  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/assets/icon-source.svg
+02997de85d4b685cef571041c588344bdf7e4897c99cbfaf0ab65c4f1ca6008b  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/assets/icons/icon-128.png
+e3d2788fd7d9731d0d593f28ca3516e3aeeb70e4507cb92e066016a01b481704  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/assets/icons/icon-16.png
+c5e144441273e8bfc78aa7214e1606fb585fe4b8972b291da817b1ab4c15074e  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/assets/icons/icon-32.png
+8b5d0c22fa7985a7780faa409b8201ba065402aa9114f152a7f17d42abeea57f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/assets/icons/icon-48.png
+7076d7a761a71bb0663ff16743577ecf92b1e2a17ae6d7ae1dd6e1da605b207e  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/assets/icons/icon.svg
+b5ae4355955b84de99072a7c7c77ce0cf6163866030095c913226426c7fc3357  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/assets/raval-logo.svg
+8d0611d7c7d56d5d36bf5431be9d3e999105ccf20bd52360706f036ef410677c  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/background/active-icon.ts
+f5eb7f575246c7442a0502a07b417ffd66dedda2f115755b6100a21c591592bf  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/background/index.ts
+9b933ff35b40f8e529ea597a47324911cf03c49e4db07b12d7186e45d1542759  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/capture-chrome.ts
+9e8ac984dff0621ec6f3dd023a40100afdc8a4b61a8b3a5c71afd3f4ebce48d4  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/cursor.ts
+8d565a76df700bbdabf7f808cd304f9d5a772d73216e32027403da210582b581  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/detector.ts
+7bd846c0ac4976c1f9c02e214e0302031cfba4ffea57323375bc87ff01bb963b  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/dev-dials.ts
+a725d9c8eb25c73c4e21b4d15596b76004bc282696b5f7cb35179eb6d0d3dbc9  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/frame.ts
+5990f0b0df00c117418c4e2d6e4a44debb1ddc0f28fd1cb3885320508a466c7d  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/index.ts
+eb3acd0139aee7d081f65e9b9231b617190040b883e9b038705abe9a670e996f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/ink.ts
+be561c36ab3c97f4eee63403b8500a63fa259aac0c6f6a35a54d5f325f761d1a  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/labels.ts
+5b7110e56ef9e27eb27685ce7deca6099739ee10bdcb2a22bcb7e590e7f5f203  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/mark-color.ts
+c4d8a21056d3a79d3d053ba2065fecb3123e1c9f422f20eb98fee9263dd42f5e  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/modes/annotate.ts
+58a757db851f69dde758d703127905e3ec7a61ff827c2a07810539f627c4da83  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/modes/guides.ts
+b16f8b2b1290785380967df33c7608fd6f928cf98012832590133d149252c758  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/modes/inspect.ts
+616862f19fe67aeda63f56038ae7b5f5a6dec88db04b97491b6f1c6205a0c164  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/modes/measure.ts
+01537c09706f46e8cd6fd9e1409cdff94a7d2d76acc07fb49292c12e8f8c4a9a  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/motion.ts
+373253d880a5b55dd4c88885b8f251e17cf7104a9c1caa1112a8d2c8595b9331  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/overlay.ts
+4bf2c086af64d0ed6d73c62128122a76db20214d9b2687e20dece7f3c17ea828  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/page-scope.ts
+6712f8a7f707ccffb9a5dfb2519070476f05edf86d3860edf1a33159792777a8  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/panel.ts
+2e074a565f8298ad20b40f8b2c97236f654d329d914c993348724f403a2ba1f3  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/persist-layer.ts
+fcce851dd9e917d1039244a45380b5908b9b34f44ea21c4a5006110313b4acad  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/pointer.ts
+dd773bd7c5a95212c6f9fa38923fa4ff6c628896b451c559f804bbfcf6f26e6e  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/region-capture.ts
+dc06dab034b46df49112e70730c1be964988b6e99ef9fc11c8cea34bfad7090b  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/renderer.ts
+b05e91f0bbae573acdb8ce6ad0ba12c50221073c85b797b1307221d3fec4b455  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/shortcuts-panel.ts
+dfa5cb49234b824b9dd0e99af75931ec091b94803e090e252f05edf8373c171b  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/spacing.ts
+bc8495bbc18bf09010d1471874cce66c106ef410fc612aa87270ab31597908a4  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/storage.ts
+b722d9eedc0224e53635eb228a9d19bc8b9bfc8e0a8330de91057ef40eefd648  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/toast.ts
+26e1d4ca65cc6183df6d5160adc3328d306c7df671062ac0e4ee5dc517581788  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/token-panel.ts
+13e8f7a35fda6487041c7d7417c57a4a1bcc93824d6924d85b086c18fa43ad1a  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/tokens.ts
+f09e76b28ee111bfb596594e87d8f6bafb1265d03a46296862fb36f79afa50c3  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/content/utils.ts
+62be12b97a4d2a2965d0ce32e9235a8ff3082ff1d762d604e15856fb9da0a07c  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/tsconfig.json
+bca640f0a479caff21919e014f515e0fe6ef6612fc3aecbe24ecc730bf2220e3  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/vite.config.firefox.ts
+405598475cf28e9cc1b5f312036dc6f37dd68190511cb274b754234752bbe7c6  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/vite.config.ts
+303b0d193216c71ca4a85f2caff0343d1c89f7954bfed0ac3358cf00fe879d82  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/alternatives/page-ruler/page.tsx
+72a3f3608027793c07ea1fd0c0943eab313c0f4ed7a26e5b37801ae81e344867  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/alternatives/pixelsnap/page.tsx
+f8432adfacfc4d9195249924738c3052543f04307cf4c951172336fdb1d5319c  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/changelog/page.tsx
+51cb29545245e3054a541f950652b8cda278b1a22def387fb8e5f8a6d79b5c28  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/docs/[...slug]/page.tsx
+9d8ca9cda0cd85359172b301f4437fb4e511f8c46737649bccdb7003f76371b1  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/docs/layout.tsx
+50cb6d973879cc6d2ebcf501ad028970fceb94a244f1665379ccf1d939e22f30  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/docs/page.tsx
+3f2bbf46f09ae00e5487f3a2fe8b6773b52e16f5cf92c7ddce09605b9ee51593  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/globals.css
+21a6ba8edfd4a508d2d1457ff065855eb3d86903b1a569291dbfcab226aba966  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/layout.tsx
+06e93f2700a0ddc3c68f398c794c7260ffefe5ca8d8481658dda4b9fc807084c  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/og/route.tsx
+833229d004630ead8904efc083fdb477dca38a76d3b9888c888e55816380fd8f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/opengraph-image.tsx
+58bcacc42474d06b06ebb7a6ff14023a19e99b2df7ed7b6f6c58d6f0c3d75019  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/page.tsx
+23282e1023954d2db5778e42f7e3856a7c7e0ea821db27b34ea650145e00807f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/privacy/page.tsx
+d59be8e8a4b2ad4430ce2e7c9dc85060805257fd4dba21f0dbfa1eba908d43df  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/record/page.tsx
+f3431018660bfa864e15953a5cc4dc326f18f0b9930a0c8928e6b275fe682d7f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/robots.ts
+eb9e3999bb3ebdeb465788dc2dd5c1675e57365044798be17bf19e2e64ba8709  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/sitemap.ts
+46e3679a04413b17d005eb4d23ddc8eee01efac00d11c779d6e544f56b5cc912  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/twitter-image.tsx
+ac2faf76ebe435dbad9b2cbfe7451c2dee1e7f3388b1caebf87d916d3a9d0176  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/use-cases/design-handoff/page.tsx
+cca0fb66829a233b8de2c79d72aaae90eae87a3ee6fbfc2fc4022d20dec4c0f6  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/use-cases/frontend-qa/page.tsx
+02482a7821d1ef335e08f2c80f4b74e1360db297ac3dffeff4ade819ca1ff7e9  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/welcome/page.tsx
+a1ec8d63bd48e8e24beef13c63120390c1a9bf98f8b70073a76c48f553c4a49b  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/agentation-widget.tsx
+4d8433372229e6d220e27156c4d5b826a6912c9a561394f421fe63c51fce5cee  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/content-page.tsx
+0cbc2fdfa6708833b45a2510cb882d4484529e1b594b958e4838e37a3a2fc5bb  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/custom-cursor.tsx
+f96922b07947d737191aacd66505769cb955a6532963d15d3efa479fcc7b52d5  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/demo-notice.tsx
+c88a5428379d85d6fbb85f3a61bc74a52fe1acb20088f270bb8ae29d6c693119  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/demo-overlay.tsx
+5e8455ebf665a22d596af0222f697c37075a77bc60212764fa3afa2997c539f5  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/demo-page-wrapper.tsx
+1cd9f5d22d2824df8b166c02608e2c2ac636f8a1b08fb43f10e9b856fe823265  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/demo-provider.tsx
+fe312c80b17f6f2b6c35acfe4cfda3f88988d150290494fbc7f930fb932f28b2  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/demo-toolbar.tsx
+8e7be4f8ba9e889d03185a215b76df3ab1868e97cea1691a59e60f0c741179ec  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/demo-trigger.tsx
+4da02924f18cb21239691221d87ad54a839c490155a808bb0f6e959ac1f314ea  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/docs-mobile-nav.tsx
+0e88443e45bab49dd849a7b5d67f1658c39c6c8876b9ff336f985822fcb42495  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/docs-sidebar.tsx
+a5a0663db08b492d081608f7b61f89058557fb00a359a1ae0c228f6ba2eb8376  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/expandable-section.tsx
+32a77739a97030314f77bf3a5afdde915cda06deea60508e50275c3a1d25530c  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/expandable-tool-list.tsx
+0c11e8def6fc68100436fd88b58893f9401c6c033e68fc94652cc92087faa6c8  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/feature-grid.tsx
+d93ed9d6870c822460fa6b1004820bcec6848dd1f8bc17563a54f98ed5824821  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/feature-tiles.tsx
+5c866aa856246768fff37f41f8196f769984ca33d7f6c4c6787f01cf36286dcb  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/footer.tsx
+009b9a14504527b32dda8b46b1689e1f04197adafd442ebf3ba33d0dc8d5d50b  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/hero-demo.tsx
+528ecd7f701167723725ca7903acf169efb456245a3581222a17316f29aa6a6c  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/hero-tuner.tsx
+239e2a3fff21397afa6ae02d68cd98bf88cb8f2241f6c8d23b5db89ac80c8596  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/hero.tsx
+bcc859d4d7ccf22ddfe36705bb44d07d0c08d07fd13bd5abff5f0c11c6bbc1b9  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/install-cta.tsx
+a3a75ab6d208747de50e13a117bc8e340536e1d6fb8353776395bbe029bd1c43  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/json-ld.tsx
+1bf19ecaf435d45be57941d6bc189695d0d12a1ff091a55c73760eae47d12254  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/keyboard-shortcuts.tsx
+1adb49bee1a5e8ef14cfdaafb178f2c99de37f0995324fa3d957f1ae3fe3ff0d  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/navbar.tsx
+2a1954618e60f280d6f2879a3c4e639fa7e1b0038a5eb511cb4b835758c53ba0  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/open-source-callout.tsx
+a5eea96181bdfeb65463e71e5fac30c4635c66cb3ec19fc309a6eaab6cc58737  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/site-header.tsx
+be9559435586617de8c8a17d592a1303241c0753403df1deb32c7832bcc455f5  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/skip-link.tsx
+cacbc504ee50a962e27ff5e6a2ac8ad769f7ca9cc18ca103a952b89b450a0cac  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/components/theme-toggle.tsx
+a40679c5aba52b774dae917e5cef7c1472f101d929119c8efa620c32dc69ac39  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/lib/demo-read.ts
+8ee261bcd230b0f561c840abeffc3fac1aa3be187fa8292444613bd713a27347  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/lib/docs.ts
+e0fcd81f294c2c134cae866ec4f8dbf03450e0d16fb09391ee55eff68db8b888  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/lib/markdown.ts
+5801d1523989f32a45ba79486bcaa7c63a9859c9cc86d1157bf5bb268838c716  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/lib/og.tsx
+e9a80190ff183c1c9c4034dc49f7663fb30ad7c9e91f5a15f1f926469e506512  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/lib/site.ts
+75de39277ee68edd0971056d827de8f18e00b0e6af87e9d6867659e27c2f43e7  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/lib/stats.ts
+1b837132667afb9b1f07d1d571a651a0051f33c95c6a8488a79db62048b98c4b  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/lib/theme.ts
+85ae5aee75f011967cf2d25cbc342f62d69314e9d925f7f4aa3456fc2cffcca6  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/next-env.d.ts
+eedd5fb01878f515b39753a62343d252ee40cf9abd4418ffa9b583c638a403ca  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/next.config.js
+93958113ee61d42d449388f3cb580170203451a4cea95b9c069f1ae5fc3522d4  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/package.json
+4cae941be9bc3bee9a6905e47ea7a51aee216d587d34a8cc4ae48f78fd6d8159  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/postcss.config.js
+2a2e4c8a954ae68aada3a606320f54e5a592adea8160b246b082dc3140f141bd  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/apple-touch-icon.png
+15cd299f5309413b11cb6d73edea08dd074b239d5466e5c3d0648d72c9aec354  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/favicon.ico
+2fd53279a153df2930a1a685a2c6801da4bc411fb92c17e9920818aa0303653d  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/favicon.svg
+223cd1224ef9354542c6187015912a51699341ade7d0d547f745f572cb0f875d  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/fonts/Ashbury-Bold.ttf
+ea43746929d53f4d9d8d2c90d2308a95d85a3c8c2979ea8d261a27bb358d292f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/fonts/Ashbury-Medium.ttf
+35c4e152f88a3e246a6b8d1cfa7215a0872eb913a00ba3af010dfa3d04683fff  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/fonts/Ashbury-Regular.ttf
+eea64b73a9d03d43092f66f2e1cda53bf2e57016e303c93a61b717d5a3317eab  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/fonts/Neue Plak Regular.ttf
+31b0800452e9dcf4566fb5d2c1e1601b1cc4b2e038c49325cf94732e2e50167c  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/fonts/Neue Plak Text Bold.ttf
+996a3501400895838e9a57693d329fe80f8203ee7caf3f9286ff1e223a9a0c69  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/fonts/Neue Plak Text Italic.ttf
+26ba85701d967ae5d59cb37177110bd4c5c5126b6c84a2ed1a36d23926a99d38  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/fonts/Neue Plak Text Light.ttf
+bb27e80f059723b4bc68faa7df21da2625cd68149ab000b4b4e9986c90689b79  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/fonts/Neue Plak Text SemiBold.ttf
+9a78e3695a356d5d62955ba5304c3cd7a2e55d9d32465e0eb20655fc74413073  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/googlec77be50f58d9a693.html
+393e9810111140e03b950f46e0e7554bd49ce29f40eef50448aab59773b39ecb  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/icons/check.svg
+7d60daeb53b8ca326de6de9e3990d124b41602c77a14e39d97fa35f9c5603f85  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/llms.txt
+b5ae4355955b84de99072a7c7c77ce0cf6163866030095c913226426c7fc3357  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/public/raval-logo.svg
+9dbdf4c4c01bcbf9770f23e4b360a01825ed6751096b3b7fcefddae8abc8fbfc  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/tailwind.config.js
+7667e1a20317d1894a4057b900460ffe8d68f7674859b2eeaa47a3c40a6ea2e9  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/tsconfig.json
+83ef96ded5d8fbfcb4309f8ab62bdaa1e7d638d470cca2e83c25c20b7e71103a  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/tsconfig.tsbuildinfo
+f21d179af0325885087cde2879e48b32ecf1b41921ef02af972476c5cb82c029  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/vercel.json
+0891b799da0ee1e80a92c870e25427b04078f310501eea4dd86d54c429cb15b8  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/docs/CHROME_WEB_STORE_LISTING.md
+89f8eaf960d9117ac5a0c3c3deb06bdc8c9d79d10f5a1b8ea1ef2b97bb8a5570  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/eslint.config.js
+1098d8e303bac36db4c8ee31060b487bf1466ae875f17cc0ab08d05a75a9fcf9  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Ashbury W01 Italic.ttf
+223cd1224ef9354542c6187015912a51699341ade7d0d547f745f572cb0f875d  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Ashbury-Bold.ttf
+ccd4c45b80039295b17b876b6583ec8683e11901dedc2006f00d258c9bb1bd89  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Ashbury-BoldItalic.ttf
+e8b57ccf3754e195608e983db5eaab4ee1f82b27c148cfa6fbf691ab5c43bc5f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Ashbury-ExtraLight.ttf
+ea43746929d53f4d9d8d2c90d2308a95d85a3c8c2979ea8d261a27bb358d292f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Ashbury-Medium.ttf
+d06a1581f2b89af6268467abae68365066dd3115692c07094f369162c15a25e4  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Ashbury-MediumItalic.ttf
+35c4e152f88a3e246a6b8d1cfa7215a0872eb913a00ba3af010dfa3d04683fff  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Ashbury-Regular.ttf
+6c2933785168078daa6bbd665913887261fa8017a7d60ae237fdec92c63d08c5  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Black.ttf
+d4e4c0b6854099624b5bee25bfb26af356bc9871548cc9cb5ab180b3fb0d408d  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Bold.ttf
+99eeb88cb7cfcd4056a2a641726161464e983baef55813ac374a12b550cfb3f7  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Condensed Black.ttf
+135e961ab72aa2e1e9cb45ccbbbc10f6f778c1f04ef05363910de0dc139f22d2  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Condensed Bold.ttf
+2a2df6c57471ffbca120afc62f15a7c2edc79870f4640ea6820c8738f2c8f1fc  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Condensed ExtraBlack.ttf
+94c75bf343db5f834fb3a2d6940e9408ce4a6bf9c05663721d84db3179dc0cb5  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Condensed Light.ttf
+a3861f398e7e326063db468a163e539e7067d16ae9291b6e8db7500662570eaf  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Condensed Regular.ttf
+8de1d03cecc29a4a8ea52f7c3cd59a9f10a91b7a8f86efa3c783abac57d06a9d  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Condensed SemiBold.ttf
+21ce8b4dc894910dabf5006296f24a8f3431c53d8f24edfac83781f1055a3d1f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Condensed Thin.ttf
+892dcc36f724f85b5163de9aba3584334f117d04df22c6ba71355e71b007636a  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Condensed UltraLight.ttf
+cf7b34bbcb52a51961667b74bebe93583c38b2a9964e7bd2fbee9d578fb94309  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Extended Black.ttf
+b9ae87c7dbf0d5148f24d645b8daa386325d3100879af73269de2b2cf64e6f18  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Extended Bold.ttf
+f30c0989d0f076f47ebb1f6bdba08056ddac432e4285c43b76b3943a125ad26b  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Extended ExtraBlack.ttf
+f1f73885b65982067dd65b05a8e1441c6f106e2bb98c57244ae5620a872d7fd9  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Extended Light.ttf
+7343b26c9a6ad5f787574dea20208bdeb02d248e5ce0122a3f5b8cfd0db5c821  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Extended Regular.ttf
+eda61a0635ebf2dcbf34f1b0576d266214a7ebe629c6bdb920448069aa495b7f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Extended SemiBold.ttf
+69bd7c499566fe62ecc772dff4bdcd03bcf17a1037f35040b9b1bbc2b5100ea2  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Extended Thin.ttf
+7f16f7096a4c383313c62d641dfc052658f79481396d3047d45a125194bb5c73  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Extended UltraLight.ttf
+4ea62611f93e47f7c1ca04dce4ab5e0a7b1ea2b10d4ebf3dbc6b801da3175920  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak ExtraBlack.ttf
+8eabb070f944f370cecc9374d31fa843658e1359d159e4ea3671899c78f4ded5  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Light.ttf
+eea64b73a9d03d43092f66f2e1cda53bf2e57016e303c93a61b717d5a3317eab  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Regular.ttf
+3f4dd81686bf543e1cc79570b6f8036880c58078a134d326bde5014809d4c592  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak SemiBold.ttf
+74f8617d7e0acfe305e4f3cc23e561b55e353bc3163a31c672dcfb73f865a98f  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Text Black Italic.ttf
+c4252906652a7adccfe40d23e9ec1a33369854916f6208fc4dac07538b1a976a  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Text Black.ttf
+6c15a79431d1543daa369d50d1bb7aab4e11716c2426cd597f9bf7997a8112cd  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Text Bold Italic.ttf
+31b0800452e9dcf4566fb5d2c1e1601b1cc4b2e038c49325cf94732e2e50167c  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Text Bold.ttf
+996a3501400895838e9a57693d329fe80f8203ee7caf3f9286ff1e223a9a0c69  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Text Italic.ttf
+29714b595117cd0ef12a32d778908e395067c084d261eb0245e2bce24ac80aa6  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Text Light Italic.ttf
+26ba85701d967ae5d59cb37177110bd4c5c5126b6c84a2ed1a36d23926a99d38  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Text Light.ttf
+21e595fb0517d1ad5f963bc3f21345c9afa661f6901d0fc0320cb6fc14ad8531  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Text SemiBold Italic.ttf
+bb27e80f059723b4bc68faa7df21da2625cd68149ab000b4b4e9986c90689b79  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Text SemiBold.ttf
+1e087ca7d3edc35997862f75ca69cf88263e7c87a0f9dd644382494c4d172a38  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Text Thin Italic.ttf
+fa97693731efbd6b897faa8ba879444a34c0c56aad8636b3d1854a564f7e88f9  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Text Thin.ttf
+d6e907ae33ecedd4336dc02a0520b67df2a086edd795ea5dac3760dd1db21bd7  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak Thin.ttf
+db6dec6cb7fac1cea09dc62a2fce1fca8b74c67e9db0a6846b734c495c4d09dd  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Neue Plak UltraLight.ttf
+1044fae630aa39caa6a3cf3b0eed34590f752206a6dbe3bd77c992b75711f418  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/fonts/Portrait Text Web-normal-400-100.ttf
+cd0f5258ed98afe9a6b226b9a0fef0c5f541d7eb2f68a291f9b84cc9821ca47b  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/package.json
+2c82da923592b746e47c12547c14404b8cf4b66194af62d92d64b30912618844  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/packages/shared/package.json
+609d5411304f98292cb19a031341da6e7e3431e6d42f864b37d8566fc4b290e6  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/packages/shared/src/index.ts
+98c0bf4976b8dbec17bcda9f88543f1b403824e673982f429809050df20f8931  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/packages/shared/src/ink.ts
+0b19b7423114a8d1c242250fd6dcd8b572e92f379a1239a78b594134930b9f85  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/packages/shared/src/messages.ts
+cce6ec4f235a834a1b6b2c8676344c601be3343b66aed1cce07a2824357dfd98  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/packages/shared/src/types.ts
+61f558ec1861ca78523107c5e56e827fcaad6e65f5c35c080d42053178e5cad3  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/packages/shared/tsconfig.json
+2a1bfc0de6599b73292f723d55621e65060a2d31f6112e445c5d0b877a482d1d  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/pnpm-lock.yaml
+08d75840c97ab0e72d1d9b5b84a17e47a2e06cb159a5fbec5ee0a6a56682dad7  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/pnpm-workspace.yaml
+4a2727ecb75493695921afec29c54c51a01a3991a1fac65e2762f88ba9f054f3  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/tsconfig.json
+4cc213545c07064cb6ad87428e9c89f1a399df7532099fb7590393b08e8cbba2  /Users/balasivagnanam/Codes/github-downloaded-projects/raval/turbo.json

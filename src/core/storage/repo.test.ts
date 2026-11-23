@@ -1,10 +1,21 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import type { Measurement } from '../measure/schema';
 import { createAnnotationRepo } from './index';
 import { createFakeStorageArea, makeAnnotation } from './test-helpers';
 
 function setup(initial: Record<string, unknown> = {}) {
   const area = createFakeStorageArea(initial);
   return { area, repo: createAnnotationRepo(area) };
+}
+
+function meas(id: string, shotId?: string): Measurement {
+  return {
+    schema: 'redline/measure/v1', id, source: 'manual', kind: 'manual-rect',
+    rect: { x: 0, y: 0, width: 10, height: 10 },
+    observed: { width: 10, height: 10 },
+    capture: { capturedAt: 'c', url: 'http://localhost:3000/pricing', viewport: { width: 1, height: 1, dpr: 1 }, scroll: { x: 0, y: 0 } },
+    ...(shotId ? { shot: { shotId, width: 1, height: 1, status: 'ok' as const } } : {}),
+  };
 }
 
 afterEach(() => vi.restoreAllMocks());
@@ -154,5 +165,74 @@ describe('annotation repo', () => {
     expect((await repo.list(k1)).map((a) => a.id)).toEqual(['x1', 'x3']);
     expect((await repo.listPages([k2, k1, 'missing'])).map((a) => a.id)).toEqual(['y1', 'x1', 'x3']);
     expect(await repo.list('missing')).toEqual([]);
+  });
+
+  it('updatedAt is strictly monotonic — same-millisecond writes still version correctly', async () => {
+    const { repo } = setup();
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date('2026-11-05T12:00:00.000Z'));
+    try {
+      const first = await repo.save(makeAnnotation({ id: 'a' }));
+      // Same wall clock ms: the second write must still land a strictly newer updatedAt,
+      // so a saveIfUnchanged holding the first version can never match.
+      const second = await repo.save({ ...first, comment: { text: 'edit', source: 'typed' } });
+      expect(second.updatedAt > first.updatedAt).toBe(true);
+      const third = await repo.save({ ...second, comment: { text: 'edit 2', source: 'typed' } });
+      expect(third.updatedAt > second.updatedAt).toBe(true);
+      // CAS regression: the stale version is rejected, the current one applies.
+      expect(await repo.saveIfUnchanged({ ...first, comment: { text: 'stale enrich', source: 'typed' } }, first.updatedAt)).toBeNull();
+      expect((await repo.list(first.pageKey))[0]!.comment.text).toBe('edit 2');
+      const enriched = { ...third, comment: { text: 'late enrich', source: 'typed' as const } };
+      expect((await repo.saveIfUnchanged(enriched, third.updatedAt))?.comment.text).toBe('late enrich');
+      // And a deleted record stays deleted.
+      await repo.delete(['a']);
+      expect(await repo.saveIfUnchanged(enriched, 'whatever')).toBeNull();
+      expect(await repo.list(first.pageKey)).toHaveLength(0);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+});
+
+describe('edit (atomic merge onto the latest record)', () => {
+  it('applies comment + attached list while preserving stored-only evidence', async () => {
+    const { repo } = setup();
+    // The stored record carries evidence that landed after the editor opened (enrichment).
+    const stored = await repo.save(
+      makeAnnotation({
+        id: 'a',
+        measurements: [meas('m1', 'm-shot'), { ...meas('m2'), note: 'flagged' }],
+        screenshot: { shotId: 'a-shot', width: 1, height: 1 },
+      }),
+    );
+    // The staged edit only knows its own copies: new text, a desired value, no shots.
+    const merged = await repo.edit(stored.pageKey, 'a', {
+      comment: { text: 'new text', source: 'typed' },
+      measurements: [{ ...meas('m1'), desired: 42 }, meas('m2')],
+    });
+    expect(merged).not.toBeNull();
+    expect(merged!.comment.text).toBe('new text');
+    expect(merged!.screenshot?.shotId).toBe('a-shot'); // stale draft copy did not wipe it
+    expect(merged!.measurements![0]!.shot?.shotId).toBe('m-shot'); // stored shot survives
+    expect(merged!.measurements![0]!.desired).toBe(42); // staged edit applied
+    expect(merged!.measurements![1]!.note).toBe('flagged'); // stored note survives
+    expect(merged!.updatedAt > stored.updatedAt).toBe(true);
+    expect(merged!.number).toBe(stored.number);
+  });
+
+  it('an empty measurements list removes the field entirely', async () => {
+    const { repo } = setup();
+    await repo.save(makeAnnotation({ id: 'a', measurements: [meas('m1')] }));
+    const merged = await repo.edit('http://localhost:3000/pricing', 'a', { comment: { text: 'x', source: 'typed' }, measurements: [] });
+    expect(merged).not.toBeNull();
+    expect(merged!.measurements).toBeUndefined();
+  });
+
+  it('returns null when the annotation is gone — a delete always wins', async () => {
+    const { repo } = setup();
+    const stored = await repo.save(makeAnnotation({ id: 'a' }));
+    await repo.delete(['a']);
+    expect(await repo.edit(stored.pageKey, 'a', { comment: { text: 'x', source: 'typed' }, measurements: [] })).toBeNull();
+    expect(await repo.list(stored.pageKey)).toHaveLength(0);
   });
 });

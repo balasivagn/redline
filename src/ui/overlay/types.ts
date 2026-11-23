@@ -19,4 +19,6 @@ export interface SaveRequest {
   source: CommentSource;
   dictated: string[];
   withShot: boolean;
+  /** Attached measurement evidence (filled by the Overlay, not the comment box). */
+  measurements?: import('../../core/measure/schema').Measurement[];
 }

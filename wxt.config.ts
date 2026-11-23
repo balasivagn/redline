@@ -17,6 +17,12 @@ export default defineConfig({
     name: 'Redline',
     description: 'Review any page: pin comments, dictate locally, copy for coding agents.',
     ...(key ? { key } : {}),
+    icons: {
+      16: 'icons/icon-16.png',
+      32: 'icons/icon-32.png',
+      48: 'icons/icon-48.png',
+      128: 'icons/icon-128.png',
+    },
     permissions: [
       'storage',
       'unlimitedStorage',
@@ -28,7 +34,15 @@ export default defineConfig({
       'webNavigation',
     ],
     host_permissions: ['<all_urls>'],
-    action: { default_title: 'Redline: toggle review mode' },
+    action: {
+      default_title: 'Redline: toggle review mode',
+      default_icon: {
+        16: 'icons/icon-16.png',
+        32: 'icons/icon-32.png',
+        48: 'icons/icon-48.png',
+        128: 'icons/icon-128.png',
+      },
+    },
     commands: {
       'toggle-redline': {
         suggested_key: { default: 'Ctrl+Shift+Period', mac: 'Command+Shift+Period' },

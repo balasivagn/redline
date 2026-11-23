@@ -1,0 +1,81 @@
+{
+  "product": "raval",
+  "task": "T12",
+  "repeat": 1,
+  "viewport": "1280x800",
+  "theme": "light",
+  "nodes": 100,
+  "startedAt": "2026-11-05T17:09:08.095Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 3415,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 3448,
+      "type": "note",
+      "detail": "mode \"inspect\" already active — no click (clicking it would toggle browse)"
+    }
+  ],
+  "steps": [
+    {
+      "name": "dormant load on 100 nodes",
+      "outcome": "ok",
+      "ms": 10,
+      "detail": {
+        "domComplete": 10.099999994039536,
+        "loadEvent": 10.099999994039536,
+        "duration": 10.099999994039536
+      }
+    },
+    {
+      "name": "dormant: scroll + click cost (longtasks counted)",
+      "outcome": "ok",
+      "ms": 2002,
+      "detail": {
+        "scrollMs": 0,
+        "framesIn2s": 121,
+        "longtasks": 0
+      }
+    },
+    {
+      "name": "activate product",
+      "outcome": "ok",
+      "ms": 43
+    },
+    {
+      "name": "active: scroll + click + interference",
+      "outcome": "ok",
+      "ms": 2219,
+      "detail": {
+        "scrollMs": 0,
+        "framesIn2s": 121,
+        "longtasks": 0,
+        "pageClickDelivered": false,
+        "clicksBefore": 0,
+        "clicksAfter": 0
+      }
+    }
+  ],
+  "console": {
+    "page": [
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type."
+    ],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "ebddpkidhbebiahgfohkibpehljicgkh",
+  "counts": {
+    "inputs": 2,
+    "clicks": 0,
+    "keys": 0,
+    "passed": 4,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T17:09:13.772Z"
+}

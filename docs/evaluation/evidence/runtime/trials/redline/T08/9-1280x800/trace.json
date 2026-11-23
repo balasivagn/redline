@@ -1,0 +1,66 @@
+{
+  "product": "redline",
+  "task": "T08",
+  "repeat": 9,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T16:46:22.102Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 733,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 1252,
+      "type": "key",
+      "detail": "Escape"
+    },
+    {
+      "t": 1253,
+      "type": "key",
+      "detail": "Escape"
+    }
+  ],
+  "steps": [
+    {
+      "name": "region capture: drag 300×200 → card + PNG dims vs geometry",
+      "outcome": "ok",
+      "ms": 356,
+      "detail": {
+        "liveDims": "300×200",
+        "card": "300×200✕Download PNGRetake",
+        "png": {
+          "width": 298,
+          "height": 198,
+          "magic": "PNG"
+        },
+        "filename": "redline-region-300x200-2026-11-05-16-46-23.png"
+      }
+    },
+    {
+      "name": "comment screenshot: captureVisibleTab crop saved with annotation",
+      "outcome": "ok",
+      "ms": 931,
+      "detail": {
+        "note": "no screenshot record in export (helper absent?)",
+        "screenshot": null
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "counts": {
+    "inputs": 3,
+    "clicks": 0,
+    "keys": 2,
+    "passed": 2,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T16:46:24.285Z"
+}

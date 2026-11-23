@@ -1,0 +1,32 @@
+{
+  "product": "redline",
+  "task": "T02",
+  "repeat": 1,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "measure-mode hover inspect shows fractional size + box model",
+      "outcome": "ok",
+      "ms": 30133
+    },
+    {
+      "name": "pinned inspect exposes computed styles + custom properties (Copy JSON)",
+      "outcome": "ok",
+      "ms": 454
+    },
+    {
+      "name": "box model: padded/bordered element inspect",
+      "outcome": "ok",
+      "ms": 455
+    }
+  ],
+  "counts": {
+    "inputs": 4,
+    "clicks": 0,
+    "keys": 1,
+    "passed": 3,
+    "failed": 0
+  }
+}

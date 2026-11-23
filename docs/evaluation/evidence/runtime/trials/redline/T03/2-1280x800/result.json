@@ -1,0 +1,37 @@
+{
+  "product": "redline",
+  "task": "T03",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "enter Measure mode",
+      "outcome": "ok",
+      "ms": 23
+    },
+    {
+      "name": "A→B: chooser rows recorded, gap x pinned (truth 59.75)",
+      "outcome": "ok",
+      "ms": 208
+    },
+    {
+      "name": "B→A reversed order: record signed output",
+      "outcome": "ok",
+      "ms": 173
+    },
+    {
+      "name": "vertical pair V1→V2: gap y + offset x recorded (truth 79.75 / 40)",
+      "outcome": "ok",
+      "ms": 196
+    }
+  ],
+  "counts": {
+    "inputs": 13,
+    "clicks": 0,
+    "keys": 6,
+    "passed": 4,
+    "failed": 0
+  }
+}

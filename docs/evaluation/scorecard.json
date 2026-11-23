@@ -1,0 +1,1815 @@
+{
+  "protocol": "v1",
+  "generatedAt": "2026-11-05T18:13:53.576Z",
+  "reviewers": [
+    "sol",
+    "opus",
+    "gemini"
+  ],
+  "items": [
+    {
+      "id": "F1",
+      "redline": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          3,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T02/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T02/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T10/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T10/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T10/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/t02-boxmodel.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/hover-inspect.png",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/INVENTORY.md",
+          "docs/evaluation/evidence/inventory.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/inspect-type-h.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T10/1-1280x800/t10-inspect-d2.json"
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T02/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T02/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T10/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T10/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T10/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/inspect-panel-text.txt",
+          "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/inspect-copied.css",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/hover-inspect.png",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/INVENTORY.md",
+          "docs/evaluation/evidence/inventory.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/1-1280x800/result.json"
+        ]
+      }
+    },
+    {
+      "id": "F2",
+      "redline": {
+        "rating": 4,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 4,
+          "gemini": 4
+        },
+        "range": [
+          3,
+          4
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/t03-chooser-ab.json",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/measurement.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/measurement.png",
+          "docs/evaluation/INVENTORY.md",
+          "docs/evaluation/evidence/inventory.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/1-1280x800/t04-overlap.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/1-1280x800/t04-containment.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/1-1280x800/t04-touching.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/1-1280x800/t04-diagonal.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T05/1-1280x800/trace.json"
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T03/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T03/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/t04-containment.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/measurement.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/measurement.png",
+          "docs/evaluation/INVENTORY.md",
+          "docs/evaluation/evidence/inventory.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/t04-overlap.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/t04-touching.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/t04-diagonal.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T05/1-1280x800/trace.json"
+        ]
+      }
+    },
+    {
+      "id": "F3",
+      "redline": {
+        "rating": null,
+        "adjudication": "Guide interactions are evidenced, but Raval rulers were not actually enabled in the compared pack; complete guides/rulers capability rating lacks paired evidence",
+        "rawRatings": {
+          "sol": 3,
+          "opus": 4,
+          "gemini": 4
+        },
+        "range": [
+          3,
+          4
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/t06-guides.json",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/guides.png",
+          "docs/evaluation/INVENTORY.md",
+          "docs/evaluation/evidence/inventory.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/result.json"
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "adjudication": "Guide interactions are evidenced, but Raval rulers were not actually enabled in the compared pack; complete guides/rulers capability rating lacks paired evidence",
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/t06-guides.json",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/t06-after-reload.png",
+          "docs/evaluation/INVENTORY.md",
+          "docs/evaluation/evidence/inventory.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/result.json"
+        ]
+      }
+    },
+    {
+      "id": "F4",
+      "redline": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-saved.png",
+          "docs/evaluation/INVENTORY.md",
+          "docs/evaluation/evidence/inventory.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-edited.png"
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/t07-back-in-annotate.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/1-1280x800/t09-note.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/INVENTORY.md",
+          "docs/evaluation/evidence/inventory.json"
+        ]
+      }
+    },
+    {
+      "id": "F5",
+      "redline": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 2,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          2
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/redline-region-300x200-2026-11-05-17-25-21.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T08/1-1280x800/t08-export.json",
+          "docs/evaluation/INVENTORY.md",
+          "docs/evaluation/evidence/inventory.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/inspect-type-h.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T10/1-1280x800/t10-inspect-d2.json"
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          3,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/raval-region.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/raval-viewport.png",
+          "docs/evaluation/INVENTORY.md",
+          "docs/evaluation/evidence/inventory.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/inspect-copied.css",
+          "docs/evaluation/evidence/runtime/trials/raval/T10/1-1280x800/trace.json"
+        ]
+      }
+    },
+    {
+      "id": "R1",
+      "redline": {
+        "rating": null,
+        "adjudication": "Reviewer penalties conflate valid zero minimum separation with missing inset/overlap detail and integer rounding with incorrect output; numeric correctness requires a declared output-contract adjudication",
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/inspect-type-h.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T10/1-1280x800/t10-inspect-d2.json"
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "adjudication": "Reviewer penalties conflate valid zero minimum separation with missing inset/overlap detail and integer rounding with incorrect output; numeric correctness requires a declared output-contract adjudication",
+        "rawRatings": {
+          "sol": 2,
+          "opus": 2,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          2
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T03/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T03/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/t04-containment.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/inspect-panel-text.txt",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/t04-overlap.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T10/1-1280x800/trace.json"
+        ]
+      }
+    },
+    {
+      "id": "R2",
+      "redline": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T05/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T05/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T05/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-saved.png",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-reloaded.png"
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 2,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          2
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T05/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T05/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T05/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/t06-after-reload.png",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/t02-details.png"
+        ]
+      }
+    },
+    {
+      "id": "R3",
+      "redline": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          3,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-undeleted.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/1-1280x800/result.json"
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/t07-back-in-annotate.png",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/t11-tokens.png"
+        ]
+      }
+    },
+    {
+      "id": "R4",
+      "redline": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          3,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n10000/trace.json"
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/t07-back-in-annotate.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/diff-raval-in-measure-a.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n10000/trace.json"
+        ]
+      }
+    },
+    {
+      "id": "R5",
+      "redline": {
+        "rating": null,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": null,
+          "opus": 3,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": true,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T10/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/redline-region-300x200-2026-11-05-17-25-21.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T10/1-1280x800/t10-inspect-d2.json"
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": null,
+          "opus": 3,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": true,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T10/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/raval-viewport.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/raval-region.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png"
+        ]
+      }
+    },
+    {
+      "id": "U1",
+      "redline": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-dark/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/hover-inspect.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/reviews.png"
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 2,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          2
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-hover.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1440x900-dark/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png"
+        ]
+      }
+    },
+    {
+      "id": "U2",
+      "redline": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          3,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/measurement.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-saved.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/hover-inspect.png"
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          3,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T03/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T03/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/measurement.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/1-1280x800/t09-note.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/t07-back-in-annotate.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/hover-inspect.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/t08c-region.png"
+        ]
+      }
+    },
+    {
+      "id": "U3",
+      "redline": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          3,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-undeleted.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json"
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 2,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          2
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/t07-back-in-annotate.png",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/1-1280x800/trace.json"
+        ]
+      }
+    },
+    {
+      "id": "U4",
+      "redline": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 2,
+          "gemini": 1
+        },
+        "range": [
+          1,
+          2
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/t02-boxmodel.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/hover-inspect.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/measurement.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-light/inspect-vars.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/1-1280x800/t04-overlap.png"
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/markup.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-dark/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1440x900-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/t11-tokens.png"
+        ]
+      }
+    },
+    {
+      "id": "U5",
+      "redline": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 2,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          2
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/measurement.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n10000/trace.json"
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/t11-tokens.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n10000/trace.json"
+        ]
+      }
+    },
+    {
+      "id": "V1",
+      "redline": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 2,
+          "gemini": 3
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/font-evidence.json",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/t02-boxmodel.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/hover-inspect.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/guides.png",
+          "src/ui/shared/styles.css",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/reviews.png"
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/font-evidence.json",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/markup.png",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-loaded-fonts.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/shortcuts.png"
+        ]
+      }
+    },
+    {
+      "id": "V2",
+      "redline": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 2,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          2
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-dark/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/hover-inspect.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/reviews.png"
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          3,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1440x900-dark/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/measurement.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png"
+        ]
+      }
+    },
+    {
+      "id": "V3",
+      "redline": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 2,
+          "gemini": 1
+        },
+        "range": [
+          1,
+          2
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/markup.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/t08c-region-card.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/t02-boxmodel.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/measurement.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-light/inspect-vars.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/1-1280x800/t04-overlap.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/1-1280x800/t04-touching.png"
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/markup.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/measurement.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/shortcuts.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/t08c-region.png"
+        ]
+      }
+    },
+    {
+      "id": "V4",
+      "redline": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          3,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-dark/measurement.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-dark/toolbar-hover.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/measurement.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/markup.png",
+          "src/ui/shared/styles.css",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-dark/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png"
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/measurement.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/guides.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-dark/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/tokens.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/t02-boxmodel.png"
+        ]
+      }
+    },
+    {
+      "id": "V5",
+      "redline": {
+        "rating": 2,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 2,
+          "opus": 2,
+          "gemini": 3
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-hover.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/reviews.png"
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-hover.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/t02-details.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T08C/c1-1280x800/t08c-region.png"
+        ]
+      }
+    },
+    {
+      "id": "B1",
+      "redline": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 4
+        },
+        "range": [
+          3,
+          4
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/brand/redline-icon-16.png",
+          "docs/evaluation/evidence/brand/redline-icon-32.png",
+          "docs/evaluation/evidence/brand/redline-icon-128.png",
+          "docs/brand/README.md",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/brand/assets/redline-mark.svg",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+          "docs/brand/assets/redline-mark-v1.png",
+          "docs/brand/assets/redline-wordmark-v1.png",
+          "docs/brand/assets/redline-brand-board-v1.png"
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/brand/raval-icon-16.png",
+          "docs/evaluation/evidence/brand/raval-icon-32.png",
+          "docs/evaluation/evidence/brand/raval-icon-128.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/inventory.json",
+          "docs/evaluation/evidence/runtime/hash-manifests/raval-artifact.txt",
+          "docs/evaluation/INVENTORY.md",
+          "docs/evaluation/evidence/brand/assets.json"
+        ]
+      }
+    },
+    {
+      "id": "B2",
+      "redline": {
+        "rating": null,
+        "adjudication": "Shipped Raval icon correction: at least two independent ratings on the same valid artifact set not yet established",
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          3,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/brand/redline-icon-16.png",
+          "docs/evaluation/evidence/brand/redline-icon-32.png",
+          "docs/evaluation/evidence/brand/redline-icon-128.png",
+          "docs/brand/assets/redline-wordmark-v1.png",
+          "docs/evaluation/evidence/brand/assets.json",
+          "docs/chrome-web-store/assets/promo-small-440x280.png",
+          "docs/chrome-web-store/assets/promo-marquee-1400x560.png"
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "adjudication": "Shipped Raval icon correction: at least two independent ratings on the same valid artifact set not yet established",
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 1
+        },
+        "range": [
+          1,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/brand/raval-icon-16.png",
+          "docs/evaluation/evidence/brand/raval-icon-32.png",
+          "docs/evaluation/evidence/brand/raval-icon-128.png",
+          "docs/evaluation/evidence/brand/assets.json",
+          "docs/evaluation/evidence/runtime/hash-manifests/raval-artifact.txt"
+        ]
+      }
+    },
+    {
+      "id": "B3",
+      "redline": {
+        "rating": null,
+        "adjudication": "Brand-coherence rationale partly relies on unused source icons; exclude until independently rescored",
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 4
+        },
+        "range": [
+          3,
+          4
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/brand/README.md",
+          "docs/evaluation/evidence/brand/redline-icon-16.png",
+          "docs/evaluation/evidence/brand/redline-icon-32.png",
+          "docs/evaluation/evidence/brand/redline-icon-128.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/reviews.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-dark/reviews.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/t09-saved.png",
+          "docs/chrome-web-store/README.md",
+          "docs/chrome-web-store/assets/promo-small-440x280.png",
+          "docs/chrome-web-store/assets/promo-marquee-1400x560.png"
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "adjudication": "Brand-coherence rationale partly relies on unused source icons; exclude until independently rescored",
+        "rawRatings": {
+          "sol": 2,
+          "opus": 2,
+          "gemini": 1
+        },
+        "range": [
+          1,
+          2
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/brand/raval-icon-16.png",
+          "docs/evaluation/evidence/brand/raval-icon-32.png",
+          "docs/evaluation/evidence/brand/raval-icon-128.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/font-evidence.json",
+          "docs/evaluation/evidence/inventory.json",
+          "docs/evaluation/evidence/runtime/hash-manifests/raval-artifact.txt",
+          "docs/evaluation/evidence/brand/assets.json",
+          "docs/evaluation/INVENTORY.md"
+        ]
+      }
+    },
+    {
+      "id": "B4",
+      "redline": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 4
+        },
+        "range": [
+          3,
+          4
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/brand/README.md",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/reviews.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-dark/reviews.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/measurement.png",
+          "README.md",
+          "docs/chrome-web-store/README.md",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png"
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": 3,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          3,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/inventory.json",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/INVENTORY.md",
+          "docs/evaluation/evidence/runtime/trials/raval/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/trace.json"
+        ]
+      }
+    },
+    {
+      "id": "A1",
+      "redline": {
+        "rating": null,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": null,
+          "opus": 3,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": true,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/result.json"
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": null,
+          "opus": 2,
+          "gemini": 2
+        },
+        "range": [
+          2,
+          2
+        ],
+        "disputedSufficiency": true,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/t11-annotate.png",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/t11-tokens.png"
+        ]
+      }
+    },
+    {
+      "id": "A2",
+      "redline": {
+        "rating": null,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": null,
+          "opus": null,
+          "gemini": null
+        },
+        "range": null,
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/METHOD.md"
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": null,
+          "opus": null,
+          "gemini": null
+        },
+        "range": null,
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/METHOD.md"
+        ]
+      }
+    },
+    {
+      "id": "A3",
+      "redline": {
+        "rating": null,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": null,
+          "opus": null,
+          "gemini": null
+        },
+        "range": null,
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/METHOD.md",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/font-evidence.json"
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": null,
+          "opus": null,
+          "gemini": null
+        },
+        "range": null,
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/METHOD.md",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/font-evidence.json"
+        ]
+      }
+    },
+    {
+      "id": "P1",
+      "redline": {
+        "rating": null,
+        "adjudication": "Active-hover workload target is offscreen in large fixtures; inadequate comparable overhead evidence",
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials/redline/T12/1-1280x800-10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n10000/result.json"
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "adjudication": "Active-hover workload target is offscreen in large fixtures; inadequate comparable overhead evidence",
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials/raval/T12/1-1280x800-10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n10000/result.json"
+        ]
+      }
+    },
+    {
+      "id": "P2",
+      "redline": {
+        "rating": null,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": null,
+          "opus": null,
+          "gemini": 3
+        },
+        "range": [
+          3,
+          3
+        ],
+        "disputedSufficiency": true,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials/summary.json",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/result.json"
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "adjudication": null,
+        "rawRatings": {
+          "sol": null,
+          "opus": null,
+          "gemini": 3
+        },
+        "range": [
+          3,
+          3
+        ],
+        "disputedSufficiency": true,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/trials/summary.json",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/result.json"
+        ]
+      }
+    },
+    {
+      "id": "P3",
+      "redline": {
+        "rating": null,
+        "adjudication": "Interference evidence is mode-specific on one fixture; broad compatibility criterion insufficiently supported",
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T05/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T05/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T05/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/inspect-type-h.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json"
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "adjudication": "Interference evidence is mode-specific on one fixture; broad compatibility criterion insufficiently supported",
+        "rawRatings": {
+          "sol": 2,
+          "opus": 3,
+          "gemini": 3
+        },
+        "range": [
+          2,
+          3
+        ],
+        "disputedSufficiency": false,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T05/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T05/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T05/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/1-1280x800/result.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/t11-annotate.png"
+        ]
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "F",
+      "weight": 15,
+      "supported": 4,
+      "total": 5,
+      "pairedCoverage": 0.8,
+      "qualifies": true,
+      "redline": {
+        "score10": 7.5,
+        "observedOnly10": 7.5
+      },
+      "raval": {
+        "score10": 6.25,
+        "observedOnly10": 6.25
+      }
+    },
+    {
+      "id": "R",
+      "weight": 25,
+      "supported": 3,
+      "total": 5,
+      "pairedCoverage": 0.6,
+      "qualifies": false,
+      "redline": {
+        "score10": null,
+        "observedOnly10": 7.5
+      },
+      "raval": {
+        "score10": null,
+        "observedOnly10": 5.833333333333334
+      }
+    },
+    {
+      "id": "U",
+      "weight": 20,
+      "supported": 5,
+      "total": 5,
+      "pairedCoverage": 1,
+      "qualifies": true,
+      "redline": {
+        "score10": 6.5,
+        "observedOnly10": 6.5
+      },
+      "raval": {
+        "score10": 6.5,
+        "observedOnly10": 6.5
+      }
+    },
+    {
+      "id": "V",
+      "weight": 20,
+      "supported": 5,
+      "total": 5,
+      "pairedCoverage": 1,
+      "qualifies": true,
+      "redline": {
+        "score10": 5.5,
+        "observedOnly10": 5.5
+      },
+      "raval": {
+        "score10": 6.5,
+        "observedOnly10": 6.5
+      }
+    },
+    {
+      "id": "B",
+      "weight": 10,
+      "supported": 2,
+      "total": 4,
+      "pairedCoverage": 0.5,
+      "qualifies": false,
+      "redline": {
+        "score10": null,
+        "observedOnly10": 7.5
+      },
+      "raval": {
+        "score10": null,
+        "observedOnly10": 7.5
+      }
+    },
+    {
+      "id": "A",
+      "weight": 5,
+      "supported": 0,
+      "total": 3,
+      "pairedCoverage": 0,
+      "qualifies": false,
+      "redline": {
+        "score10": null,
+        "observedOnly10": null
+      },
+      "raval": {
+        "score10": null,
+        "observedOnly10": null
+      }
+    },
+    {
+      "id": "P",
+      "weight": 5,
+      "supported": 0,
+      "total": 3,
+      "pairedCoverage": 0,
+      "qualifies": false,
+      "redline": {
+        "score10": null,
+        "observedOnly10": null
+      },
+      "raval": {
+        "score10": null,
+        "observedOnly10": null
+      }
+    }
+  ],
+  "overall": {
+    "allowed": false,
+    "weightedCoveragePercent": 72,
+    "reason": "Overall withheld: every category needs 80% paired support and total weighted support needs 90%; disputed evidence remains NE",
+    "redline": null,
+    "raval": null
+  },
+  "limitations": [
+    "Unblinded expert inspection, not a human usability study",
+    "Category values are ordinal rubric judgments",
+    "No unknown items imputed or weights renormalized",
+    "Read reviewer rationale and raw evidence before treating a difference as meaningful"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "product": "redline",
+  "task": "T02",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T16:59:15.488Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 590,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 843,
+      "type": "hover",
+      "detail": "#type-h"
+    },
+    {
+      "t": 30897,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 31376,
+      "type": "hover",
+      "detail": "#inner"
+    }
+  ],
+  "steps": [
+    {
+      "name": "measure-mode hover inspect shows fractional size + box model",
+      "outcome": "ok",
+      "ms": 30136,
+      "detail": {
+        "cardText": ""
+      }
+    },
+    {
+      "name": "pinned inspect exposes computed styles + custom properties (Copy JSON)",
+      "outcome": "ok",
+      "ms": 448,
+      "detail": {
+        "fontSize": true,
+        "lineHeight": true,
+        "fontWeight": true,
+        "brandVar": true
+      }
+    },
+    {
+      "name": "box model: padded/bordered element inspect",
+      "outcome": "ok",
+      "ms": 460
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "groundTruth": {
+    "typeH": {
+      "fontFamily": "system-ui",
+      "fontSize": "27.5px",
+      "fontWeight": "650",
+      "lineHeight": "33px",
+      "color": "rgb(37, 99, 235)",
+      "letterSpacing": "-0.55px"
+    }
+  },
+  "t02inspect": {
+    "found": {
+      "fontSize": true,
+      "lineHeight": true,
+      "fontWeight": true,
+      "brandVar": true
+    },
+    "keys": [
+      "schema",
+      "capturedAt",
+      "url",
+      "element",
+      "computed",
+      "box",
+      "backdrop",
+      "variables",
+      "variableSourceAccuracy",
+      "rules",
+      "stylesheetAccess"
+    ]
+  },
+  "counts": {
+    "inputs": 4,
+    "clicks": 0,
+    "keys": 1,
+    "passed": 3,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T16:59:47.293Z"
+}

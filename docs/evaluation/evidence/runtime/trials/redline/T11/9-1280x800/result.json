@@ -1,0 +1,39 @@
+{
+  "product": "redline",
+  "task": "T11",
+  "repeat": 9,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "has-failures",
+  "steps": [
+    {
+      "name": "global activation shortcut (chrome.commands) — headless limitation check",
+      "outcome": "harness",
+      "ms": 923,
+      "error": "chrome.commands shortcut has no effect in headless Chromium (same for both products); activation below uses the production Chrome-API path"
+    },
+    {
+      "name": "keyboard: M enters measure; Enter picks; Esc backs out",
+      "outcome": "product-defect",
+      "ms": 4005,
+      "error": "locator.waitFor: Timeout 4000ms exceeded."
+    },
+    {
+      "name": "keyboard: P pin mode + Esc cascade",
+      "outcome": "ok",
+      "ms": 1018
+    },
+    {
+      "name": "focus return: where does focus land after Esc",
+      "outcome": "ok",
+      "ms": 3
+    }
+  ],
+  "counts": {
+    "inputs": 7,
+    "clicks": 0,
+    "keys": 5,
+    "passed": 2,
+    "failed": 2
+  }
+}

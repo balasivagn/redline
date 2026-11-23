@@ -78,7 +78,7 @@ describe('createAnnotation (mocked capture)', () => {
     const a = await createAnnotation({ element: el, anchor, text: 'Hello', source: 'mixed' });
     expect(captureDom).toHaveBeenCalledWith(el);
     expect(a.id).toMatch(/^ann_/);
-    expect(a.pageKey).toBe(`key:${location.href}`);
+    expect(a.pageKey).toBe(`key:${page.url}`);
     expect(a.page).toBe(page);
     expect(a.dom.framework?.component).toBe('PricingCard');
     expect(a.comment.source).toBe('mixed');
@@ -91,6 +91,38 @@ describe('createAnnotation (mocked capture)', () => {
     expect(detectFramework).not.toHaveBeenCalled();
     expect(captureDom).not.toHaveBeenCalled();
     expect(a.dom.framework).toBeUndefined();
+  });
+
+  it('freezes pageKey/page/dom before the framework await — a navigation mid-probe must not move the comment', async () => {
+    const el = document.createElement('div');
+    const order: string[] = [];
+    vi.mocked(capturePage).mockImplementation(() => { order.push('capturePage'); return page; });
+    vi.mocked(captureDom).mockImplementation(() => { order.push('captureDom'); return dom; });
+    let resolveFw!: (f: FrameworkInfo | undefined) => void;
+    vi.mocked(detectFramework).mockImplementation(
+      () => new Promise<FrameworkInfo | undefined>((r) => { order.push('detectFramework'); resolveFw = r; }),
+    );
+    const p = createAnnotation({ element: el, anchor, text: 't', source: 'typed' });
+    history.pushState({}, '', '/navigated-away?x=1');
+    resolveFw(fw);
+    const a = await p;
+    expect(order.slice(0, order.indexOf('detectFramework'))).toEqual(['capturePage', 'captureDom']);
+    // pageKey is derived from the same frozen page snapshot stored on the annotation.
+    expect(a.pageKey).toBe(`key:${page.url}`);
+    expect(a.page).toBe(page);
+    history.back();
+  });
+
+  it('honours caller-frozen page/pageKey and derives the key from a frozen page', async () => {
+    const el = document.createElement('div');
+    vi.mocked(capturePage).mockClear();
+    const frozen: PageInfo = { ...page, url: 'http://localhost/before-save', path: '/before-save' };
+    const a = await createAnnotation({ element: el, anchor, text: 't', source: 'typed', page: frozen, pageKey: 'frozen-key' });
+    expect(a.page).toBe(frozen);
+    expect(a.pageKey).toBe('frozen-key');
+    const b = await createAnnotation({ element: el, anchor, text: 't', source: 'typed', page: frozen });
+    expect(b.pageKey).toBe('key:http://localhost/before-save');
+    expect(capturePage).not.toHaveBeenCalled();
   });
 });
 
@@ -141,7 +173,7 @@ describe('captureShot', () => {
     const shot = await captureShot(host, { x: -20, y: 10, width: 120, height: 50 }, { width: 1000, height: 800 });
     expect(during).toBe('hidden');
     expect(host.style.visibility).toBe('visible');
-    expect(rpc).toHaveBeenCalledWith('shot/capture', { rect: { x: 0, y: 10, width: 100, height: 50 }, dpr: window.devicePixelRatio || 1 });
+    expect(rpc).toHaveBeenCalledWith('shot/capture', { rect: { x: 0, y: 10, width: 100, height: 50 }, dpr: window.devicePixelRatio || 1, viewport: { width: 1000, height: 800 } });
     expect(shot).toEqual({ shotId: 's9', width: 200, height: 100 });
   });
 
@@ -157,6 +189,31 @@ describe('captureShot', () => {
     expect(hidden).toBe(true);
     expect(shadow.querySelector('style')).toBeNull();
     expect(shot).toEqual({ shotId: 's9', width: 200, height: 100, path: '/x/y.png' });
+  });
+
+  it('serializes captures on one host — a concurrent capture can neither see nor strand the visible/hidden state', async () => {
+    const host = document.createElement('div');
+    const seen: string[] = [];
+    let call = 0;
+    let release!: () => void;
+    const gate = new Promise<void>((r) => { release = r; });
+    vi.mocked(rpc).mockImplementation(async () => {
+      call += 1;
+      seen.push(host.style.visibility);
+      if (call === 1) await gate;
+      return { shotId: `s${call}`, width: 10, height: 10 };
+    });
+    const first = captureShot(host, { x: 0, y: 0, width: 10, height: 10 }, { width: 1000, height: 800 });
+    await vi.waitFor(() => expect(seen).toHaveLength(1));
+    // Second capture starts while the first still holds the host hidden — it must queue behind it.
+    const second = captureShot(host, { x: 0, y: 0, width: 10, height: 10 }, { width: 1000, height: 800 });
+    release();
+    const [s1, s2] = await Promise.all([first, second]);
+    expect(seen).toEqual(['hidden', 'hidden']);
+    expect(s1?.shotId).toBe('s1');
+    expect(s2?.shotId).toBe('s2');
+    // Unserialised, the second call would restore 'hidden' (the value it raced into) and strand the host.
+    expect(host.style.visibility).toBe('');
   });
 
   it('skips off-screen targets and restores visibility on failure', async () => {

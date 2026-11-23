@@ -1,0 +1,37 @@
+{
+  "product": "redline",
+  "task": "T05",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "pin A→B gap, scroll 700: pinned chrome stays document-anchored",
+      "outcome": "ok",
+      "ms": 737
+    },
+    {
+      "name": "nested scroller + measure while scrolled (live values still correct)",
+      "outcome": "ok",
+      "ms": 375
+    },
+    {
+      "name": "fixed element while scrolled: observe live vs stored semantics",
+      "outcome": "ok",
+      "ms": 50
+    },
+    {
+      "name": "layout shift: pinned measurement behavior after DOM change",
+      "outcome": "ok",
+      "ms": 440
+    }
+  ],
+  "counts": {
+    "inputs": 8,
+    "clicks": 0,
+    "keys": 5,
+    "passed": 4,
+    "failed": 0
+  }
+}

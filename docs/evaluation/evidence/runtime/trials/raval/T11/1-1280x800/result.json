@@ -1,0 +1,38 @@
+{
+  "product": "raval",
+  "task": "T11",
+  "repeat": 1,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "has-failures",
+  "steps": [
+    {
+      "name": "global activation shortcut (chrome.commands) — headless limitation check",
+      "outcome": "harness",
+      "ms": 919,
+      "error": "chrome.commands shortcut has no effect in headless Chromium (same for both products); activation below uses the production Chrome-API path"
+    },
+    {
+      "name": "keyboard: 1-4 mode keys switch tools",
+      "outcome": "ok",
+      "ms": 1446
+    },
+    {
+      "name": "keyboard: ? opens shortcuts panel; Esc closes it",
+      "outcome": "ok",
+      "ms": 1374
+    },
+    {
+      "name": "keyboard: R rulers, D tokens, Esc deactivates; focus return",
+      "outcome": "ok",
+      "ms": 1586
+    }
+  ],
+  "counts": {
+    "inputs": 14,
+    "clicks": 0,
+    "keys": 11,
+    "passed": 3,
+    "failed": 1
+  }
+}

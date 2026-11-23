@@ -1,0 +1,275 @@
+{
+  "schema": "redline/inspect/v1",
+  "capturedAt": "2026-11-05T16:59:46.528Z",
+  "url": "http://127.0.0.1:50211/fixture/t02",
+  "element": {
+    "describe": "h2#type-h",
+    "selector": "#type-h",
+    "rect": {
+      "x": 139.5,
+      "y": 366.5,
+      "width": 341,
+      "height": 66
+    }
+  },
+  "computed": {
+    "display": "block",
+    "boxSizing": "content-box",
+    "width": "341px",
+    "height": "66px",
+    "margin": "0px 0px 8px",
+    "padding": "0px",
+    "borderWidth": "0px",
+    "borderStyle": "none",
+    "borderColor": "rgb(37, 99, 235)",
+    "borderRadius": "0px",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "color": "rgb(37, 99, 235)",
+    "fontFamily": "system-ui",
+    "fontSize": "27.5px",
+    "fontWeight": "650",
+    "fontStyle": "normal",
+    "lineHeight": "33px",
+    "letterSpacing": "-0.55px"
+  },
+  "box": {
+    "content": {
+      "width": 341,
+      "height": 66
+    },
+    "padding": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "border": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "margin": {
+      "top": 0,
+      "right": 0,
+      "bottom": 8,
+      "left": 0
+    }
+  },
+  "backdrop": {
+    "describe": "section.type-card",
+    "color": "rgb(255, 255, 255)"
+  },
+  "variables": [
+    {
+      "name": "--eval-accent",
+      "resolved": "#b45309",
+      "declarations": [
+        {
+          "scope": ":root",
+          "on": "html",
+          "authored": "#b45309",
+          "important": false,
+          "source": "inline <style>",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "name": "--eval-brand",
+      "resolved": "#2563eb",
+      "declarations": [
+        {
+          "scope": ":root",
+          "on": "html",
+          "authored": "#2563eb",
+          "important": false,
+          "source": "inline <style>",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "name": "--eval-radius",
+      "resolved": "7px",
+      "declarations": [
+        {
+          "scope": ":root",
+          "on": "html",
+          "authored": "7px",
+          "important": false,
+          "source": "inline <style>",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "name": "--eval-space",
+      "resolved": "18.5px",
+      "declarations": [
+        {
+          "scope": ":root",
+          "on": "html",
+          "authored": "18.5px",
+          "important": false,
+          "source": "inline <style>",
+          "status": "candidate"
+        }
+      ]
+    }
+  ],
+  "variableSourceAccuracy": "candidate sources; layer/container/animation precedence is not fully modeled",
+  "rules": [
+    {
+      "selector": ".type-card h2",
+      "matched": ".type-card h2",
+      "conditions": [],
+      "source": "inline-style",
+      "declarations": [
+        {
+          "property": "font-style",
+          "value": "normal",
+          "important": false
+        },
+        {
+          "property": "font-variant-caps",
+          "value": "normal",
+          "important": false
+        },
+        {
+          "property": "font-variant-ligatures",
+          "value": "normal",
+          "important": false
+        },
+        {
+          "property": "font-variant-numeric",
+          "value": "normal",
+          "important": false
+        },
+        {
+          "property": "font-variant-east-asian",
+          "value": "normal",
+          "important": false
+        },
+        {
+          "property": "font-variant-alternates",
+          "value": "normal",
+          "important": false
+        },
+        {
+          "property": "font-size-adjust",
+          "value": "none",
+          "important": false
+        },
+        {
+          "property": "font-language-override",
+          "value": "normal",
+          "important": false
+        },
+        {
+          "property": "font-kerning",
+          "value": "auto",
+          "important": false
+        },
+        {
+          "property": "font-optical-sizing",
+          "value": "auto",
+          "important": false
+        },
+        {
+          "property": "font-feature-settings",
+          "value": "normal",
+          "important": false
+        },
+        {
+          "property": "font-variation-settings",
+          "value": "normal",
+          "important": false
+        },
+        {
+          "property": "font-variant-position",
+          "value": "normal",
+          "important": false
+        },
+        {
+          "property": "font-variant-emoji",
+          "value": "normal",
+          "important": false
+        },
+        {
+          "property": "font-weight",
+          "value": "650",
+          "important": false
+        },
+        {
+          "property": "font-stretch",
+          "value": "normal",
+          "important": false
+        },
+        {
+          "property": "font-size",
+          "value": "27.5px",
+          "important": false
+        },
+        {
+          "property": "line-height",
+          "value": "33px",
+          "important": false
+        },
+        {
+          "property": "font-family",
+          "value": "system-ui",
+          "important": false
+        },
+        {
+          "property": "letter-spacing",
+          "value": "-0.02em",
+          "important": false
+        },
+        {
+          "property": "margin-top",
+          "value": "0px",
+          "important": false
+        },
+        {
+          "property": "margin-right",
+          "value": "0px",
+          "important": false
+        },
+        {
+          "property": "margin-bottom",
+          "value": "8px",
+          "important": false
+        },
+        {
+          "property": "margin-left",
+          "value": "0px",
+          "important": false
+        },
+        {
+          "property": "color",
+          "value": "var(--eval-brand)",
+          "important": false
+        }
+      ]
+    },
+    {
+      "selector": "html, html *",
+      "matched": "html *",
+      "conditions": [],
+      "source": "inline-style",
+      "declarations": [
+        {
+          "property": "cursor",
+          "value": "crosshair",
+          "important": true
+        }
+      ]
+    }
+  ],
+  "stylesheetAccess": {
+    "scannedSheets": 3,
+    "inaccessibleSheets": 1,
+    "truncated": false
+  }
+}

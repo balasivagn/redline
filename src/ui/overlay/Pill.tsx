@@ -1,7 +1,9 @@
-import { useRef, useState, type ReactNode } from 'react';
+import { useCallback, useRef, useState, type ReactNode } from 'react';
+import { BrandMark } from '../shared/BrandMark';
 import { formatShortcut, type Corner, type Settings } from '../../core/settings';
-import { cornerStyle, snapCorner } from './geometry';
-import { AreaIcon, CameraIcon, CloseIcon, GearIcon, ListIcon, PinIcon } from './icons';
+import { snapCorner } from './geometry';
+import { useOverlayPanel } from './layout/OverlayLayout';
+import { AreaIcon, CameraIcon, CloseIcon, GearIcon, ListIcon, PinIcon, RulerIcon } from './icons';
 import type { Mode } from './state';
 
 const isMac = typeof navigator !== 'undefined' && /Mac/i.test(navigator.platform || navigator.userAgent);
@@ -15,7 +17,7 @@ interface Props {
   settings: Settings;
   onExpand: () => void;
   onCollapse: () => void;
-  onSetMode: (m: 'pin' | 'area') => void;
+  onSetMode: (m: 'pin' | 'area' | 'measure') => void;
   onToggleShot: () => void;
   onToggleList: () => void;
   onSettings: () => void;
@@ -35,7 +37,9 @@ export function Pill(props: Props) {
     return was;
   };
   const corner = settings.pillCorner;
-  const extraRight = drawerOpen ? DRAWER_WIDTH : 0;
+  // The toolbar/pill is the layout anchor: it packs first at its corner and every other
+  // panel routes around it. The provider already accounts for the open drawer.
+  const anchor = useOverlayPanel({ id: 'toolbar', corner, anchor: true });
   const expanded = mode !== 'collapsed';
   const activeMode = mode === 'editing' ? props.resume : mode;
   const sc = settings.shortcuts;
@@ -71,13 +75,20 @@ export function Pill(props: Props) {
     }
   };
 
-  const style = drag ? { left: drag.x, top: drag.y } : cornerStyle(corner, 16, extraRight);
+  const style = drag ? { left: drag.x, top: drag.y } : anchor.style;
+  // Stable merged ref — a fresh closure every render would detach/attach the panel
+  // registration each pass and churn the packer.
+  const setRefs = useCallback((n: HTMLDivElement | null) => {
+    ref.current = n;
+    anchor.ref(n);
+  }, [anchor.ref]);
 
   return (
     <div
-      ref={ref}
+      ref={setRefs}
+      data-rl-corner={corner}
       className="pointer-events-auto fixed select-none"
-      style={{ ...style, transition: drag ? 'none' : 'right 150ms ease, left 150ms ease' }}
+      style={{ ...style, transition: drag ? 'none' : 'left 150ms ease, top 150ms ease' }}
     >
       {!expanded ? (
         <button
@@ -97,7 +108,7 @@ export function Pill(props: Props) {
           className={`flex cursor-grab items-center gap-2 rounded-full border border-rl-line bg-rl-ink px-3 py-2 text-sm text-rl-text shadow-lg transition-colors duration-150 hover:bg-rl-ink-2 focus-visible:ring-2 focus-visible:ring-rl-accent focus-visible:outline-none ${drag ? 'cursor-grabbing' : ''}`}
           data-pill
         >
-          <span className="text-rl-accent-2">✎</span>
+          <BrandMark />
           <span className="font-medium">Redline</span>
           <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-rl-accent px-1 text-xs font-semibold text-white">{count}</span>
           <span className="text-xs text-rl-muted" aria-hidden="true">▴</span>
@@ -120,10 +131,11 @@ export function Pill(props: Props) {
             title="Collapse (Esc) · drag to move"
             aria-label="Collapse toolbar"
           >
-            <span className="text-rl-accent-2">✎</span>
+            <BrandMark size={16} />
           </button>
           <ToolButton active={activeMode === 'pin'} onClick={() => props.onSetMode('pin')} label="Pin" hint={fmt(sc.pin)} icon={<PinIcon />} />
           <ToolButton active={activeMode === 'area'} onClick={() => props.onSetMode('area')} label="Area" hint={fmt(sc.area)} icon={<AreaIcon />} />
+          <ToolButton active={activeMode === 'measure'} onClick={() => props.onSetMode('measure')} label="Measure" hint={fmt(sc.measure)} icon={<RulerIcon />} />
           <Sep />
           <ToolButton
             active={settings.screenshotByDefault}

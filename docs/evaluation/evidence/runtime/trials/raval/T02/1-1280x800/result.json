@@ -1,0 +1,42 @@
+{
+  "product": "raval",
+  "task": "T02",
+  "repeat": 1,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "inspect hover label shows element size (non-text target)",
+      "outcome": "ok",
+      "ms": 791
+    },
+    {
+      "name": "click opens details panel with typography / colors / box model",
+      "outcome": "ok",
+      "ms": 82
+    },
+    {
+      "name": "Copy CSS copies declarations to clipboard",
+      "outcome": "ok",
+      "ms": 342
+    },
+    {
+      "name": "F cycles color format",
+      "outcome": "ok",
+      "ms": 308
+    },
+    {
+      "name": "box model: padded/bordered element inspect",
+      "outcome": "ok",
+      "ms": 547
+    }
+  ],
+  "counts": {
+    "inputs": 6,
+    "clicks": 2,
+    "keys": 1,
+    "passed": 5,
+    "failed": 0
+  }
+}

@@ -1,0 +1,28 @@
+<h2>
+341 × 66
+Typography
+system-ui
+Font
+system-ui
+Size
+27.5px
+Weight
+650
+Line height
+33px / 1.2
+Letter spacing
+-0.55px / -0.02em
+Copy CSS
+Colours
+HEX
+RGB
+HSL
+Color
+#2563eb
+Box
+Margin
+0 0 8px
+Border
+0
+Padding
+0

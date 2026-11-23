@@ -4,6 +4,11 @@
  * extension pages talk to it with `rpc()`; it pushes `RedlineEvent`s back.
  */
 import type { Annotation, PageSummary, Rect } from './schema';
+import type { ShotGuide } from './measure/guides';
+import type { Measurement } from './measure/schema';
+import type { SerializedGuides } from './guides/types';
+
+export type { ShotGuide };
 import type { Settings } from './settings';
 import type { SpeechEngineStatus, SpeechState } from '../speech/types';
 import type { BinaryInfo, CatalogEntry, ModelInfo } from '../../helper/protocol';
@@ -26,9 +31,35 @@ export interface RpcMap {
   'ann/delete': { req: { ids: string[] }; res: { deleted: Annotation[] } };
   /** Undo a delete: re-insert exactly these annotations. */
   'ann/restore': { req: { annotations: Annotation[] }; res: { restored: number } };
+  /** Post-save enrichment (screenshot / framework probe / late measurement shots): applied only
+   *  when the stored record still carries `expectUpdatedAt` — atomic, so a concurrent edit or
+   *  delete always wins. Resolves to the saved annotation, or null when skipped. */
+  'ann/enrich': { req: { annotation: Annotation; expectUpdatedAt: string }; res: Annotation | null };
+  /** Edit an existing annotation's comment + attached evidence, merged atomically onto the
+   *  LATEST stored record: fields the edit doesn't own (anchor, dom/framework, page,
+   *  screenshot) survive, and a measurement's stored shot/note is kept when the staged copy
+   *  lacks it. Resolves to the merged annotation, or null when it no longer exists. */
+  'ann/edit': { req: { pageKey: string; id: string; comment: Annotation['comment']; measurements: NonNullable<Annotation['measurements']> }; res: Annotation | null };
 
-  /** Capture the visible tab and crop to `rect` (viewport CSS px). Sender tab is used. */
-  'shot/capture': { req: { rect: Rect; dpr: number }; res: { shotId: string; width: number; height: number; /** Absolute PNG path, when the helper saved the file. */ path?: string } };
+  /** Standalone measurement pins, persisted per page under `measure:<pageKey>`
+   *  (separate from the annotation PageRecord). Save replaces the whole list;
+   *  an empty list removes the record. */
+  'measure/list': { req: { pageKey: string }; res: Measurement[] };
+  'measure/save': { req: { pageKey: string; measurements: Measurement[] }; res: void };
+  /** Remove standalone measurement ids from a page's stored list — the ownership transfer
+   *  after a successful annotation save. Store-side read-filter-write: route-safe, no
+   *  content-side list needed. */
+  'measure/remove': { req: { pageKey: string; ids: string[] }; res: void };
+
+  /** Per-page alignment guides blob under `guides:<pageKey>` (workspace chrome,
+   *  never exported). `get` returns null when absent or invalid. */
+  'guides/get': { req: { pageKey: string }; res: SerializedGuides | null };
+  'guides/set': { req: { pageKey: string; state: SerializedGuides }; res: void };
+
+  /** Capture the visible tab and crop to `rect` (viewport CSS px). Sender tab is used.
+   *  `guides` are measurement lines/labels in the same viewport CSS px, drawn onto the PNG.
+   *  `viewport` lets the cropper derive the true bitmap scale instead of trusting `dpr`. */
+  'shot/capture': { req: { rect: Rect; dpr: number; transient?: boolean; guides?: ShotGuide[]; viewport?: { width: number; height: number } }; res: { shotId: string; width: number; height: number; dataUrl?: string; /** Absolute PNG path, when the helper saved the file. */ path?: string } };
   'shot/get': { req: { shotId: string }; res: { dataUrl: string } | null };
 
   'settings/get': { req: Record<string, never>; res: Settings };

@@ -1,0 +1,57 @@
+{
+  "product": "redline",
+  "task": "T01",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "goto fixture (dormant)",
+      "outcome": "ok",
+      "ms": 715
+    },
+    {
+      "name": "dormant: no product UI mounted",
+      "outcome": "ok",
+      "ms": 38
+    },
+    {
+      "name": "global keyboard shortcut attempt (chrome.commands)",
+      "outcome": "ok",
+      "ms": 906
+    },
+    {
+      "name": "activate via production Chrome-API path",
+      "outcome": "ok",
+      "ms": 182
+    },
+    {
+      "name": "locate tools",
+      "outcome": "ok",
+      "ms": 29
+    },
+    {
+      "name": "inspect an element (hover)",
+      "outcome": "ok",
+      "ms": 120
+    },
+    {
+      "name": "exit: deactivate",
+      "outcome": "ok",
+      "ms": 47
+    },
+    {
+      "name": "page input restored",
+      "outcome": "ok",
+      "ms": 58
+    }
+  ],
+  "counts": {
+    "inputs": 5,
+    "clicks": 2,
+    "keys": 1,
+    "passed": 8,
+    "failed": 0
+  }
+}

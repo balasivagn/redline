@@ -1,7 +1,7 @@
 /** Pure UI state machine for the overlay (no DOM, no React). */
 
-export type Mode = 'collapsed' | 'toolbar' | 'pin' | 'area' | 'editing' | 'repin';
-export type ResumeMode = 'collapsed' | 'toolbar' | 'pin' | 'area';
+export type Mode = 'collapsed' | 'toolbar' | 'pin' | 'area' | 'measure' | 'editing' | 'repin';
+export type ResumeMode = 'collapsed' | 'toolbar' | 'pin' | 'area' | 'measure';
 export type EditTarget = { kind: 'new' } | { kind: 'existing'; id: string };
 
 export interface UiState {
@@ -32,7 +32,7 @@ export type Action =
   | { type: 'open' }
   | { type: 'expand' }
   | { type: 'collapse' }
-  | { type: 'setMode'; mode: 'pin' | 'area' }
+  | { type: 'setMode'; mode: 'pin' | 'area' | 'measure' }
   | { type: 'toggleDrawer' }
   | { type: 'openDrawer' }
   | { type: 'closeDrawer' }
@@ -54,7 +54,7 @@ const COLLAPSED: Partial<UiState> = {
 };
 
 export function isIntercepting(mode: Mode): boolean {
-  return mode === 'pin' || mode === 'area' || mode === 'editing' || mode === 'repin';
+  return mode === 'pin' || mode === 'area' || mode === 'measure' || mode === 'editing' || mode === 'repin';
 }
 
 export function reducer(s: UiState, a: Action): UiState {
@@ -69,7 +69,7 @@ export function reducer(s: UiState, a: Action): UiState {
     case 'collapse':
       return { ...s, ...COLLAPSED } as UiState;
     case 'setMode': {
-      if (s.mode !== 'toolbar' && s.mode !== 'pin' && s.mode !== 'area') return s;
+      if (s.mode !== 'toolbar' && s.mode !== 'pin' && s.mode !== 'area' && s.mode !== 'measure') return s;
       const next = s.mode === a.mode ? 'toolbar' : a.mode;
       return { ...s, mode: next, resume: next, drawerOpen: false };
     }
@@ -105,7 +105,7 @@ export function reducer(s: UiState, a: Action): UiState {
     case 'escape':
       if (s.mode === 'editing') return reducer(s, { type: 'endEdit' });
       if (s.mode === 'repin') return reducer(s, { type: 'endRepin' });
-      if (s.mode === 'pin' || s.mode === 'area') return { ...s, mode: 'toolbar', resume: 'toolbar' };
+      if (s.mode === 'pin' || s.mode === 'area' || s.mode === 'measure') return { ...s, mode: 'toolbar', resume: 'toolbar' };
       if (s.drawerOpen) return { ...s, drawerOpen: false };
       if (s.mode === 'toolbar') return { ...s, mode: 'collapsed' };
       return s;

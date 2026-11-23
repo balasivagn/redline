@@ -1,0 +1,87 @@
+{
+  "product": "redline",
+  "task": "VIS",
+  "repeat": 1,
+  "viewport": "1280x800",
+  "theme": "dark",
+  "startedAt": "2026-11-05T17:07:36.821Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 1328,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 2250,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 2300,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 3060,
+      "type": "key",
+      "detail": "Escape"
+    },
+    {
+      "t": 3434,
+      "type": "key",
+      "detail": "Enter"
+    }
+  ],
+  "steps": [
+    {
+      "name": "dormant",
+      "outcome": "ok",
+      "ms": 731
+    },
+    {
+      "name": "toolbar/panel",
+      "outcome": "ok",
+      "ms": 28
+    },
+    {
+      "name": "hover inspect",
+      "outcome": "ok",
+      "ms": 701
+    },
+    {
+      "name": "measurement result",
+      "outcome": "ok",
+      "ms": 183
+    },
+    {
+      "name": "guides",
+      "outcome": "ok",
+      "ms": 468
+    },
+    {
+      "name": "markup/annotate",
+      "outcome": "ok",
+      "ms": 197
+    },
+    {
+      "name": "tokens + help surfaces",
+      "outcome": "ok",
+      "ms": 2888
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "counts": {
+    "inputs": 5,
+    "clicks": 0,
+    "keys": 4,
+    "passed": 7,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T17:07:42.769Z"
+}

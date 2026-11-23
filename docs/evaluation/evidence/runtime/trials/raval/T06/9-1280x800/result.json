@@ -1,0 +1,42 @@
+{
+  "product": "raval",
+  "task": "T06",
+  "repeat": 9,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "click places h+v guides at pointer with snap (default both)",
+      "outcome": "ok",
+      "ms": 651
+    },
+    {
+      "name": "drag a guide to a new position; snap recorded",
+      "outcome": "ok",
+      "ms": 918
+    },
+    {
+      "name": "click on a guide deletes it; ⌘Z restores",
+      "outcome": "ok",
+      "ms": 1017
+    },
+    {
+      "name": "mode switch: guides stay visible in inspect mode",
+      "outcome": "ok",
+      "ms": 666
+    },
+    {
+      "name": "reload: guides rehydrate after re-activation",
+      "outcome": "ok",
+      "ms": 6118
+    }
+  ],
+  "counts": {
+    "inputs": 6,
+    "clicks": 2,
+    "keys": 2,
+    "passed": 5,
+    "failed": 0
+  }
+}

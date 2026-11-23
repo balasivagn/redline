@@ -1,0 +1,42 @@
+{
+  "product": "raval",
+  "task": "T07",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "annotate mode: arrow tool draws (canvas pixel diff)",
+      "outcome": "ok",
+      "ms": 894
+    },
+    {
+      "name": "pen tool draws a stroke",
+      "outcome": "ok",
+      "ms": 930
+    },
+    {
+      "name": "⌘Z undo removes the last item",
+      "outcome": "ok",
+      "ms": 573
+    },
+    {
+      "name": "mode switch: annotate → measure → annotate (items persist)",
+      "outcome": "ok",
+      "ms": 1105
+    },
+    {
+      "name": "Esc deactivates; page input restored",
+      "outcome": "ok",
+      "ms": 528
+    }
+  ],
+  "counts": {
+    "inputs": 9,
+    "clicks": 2,
+    "keys": 6,
+    "passed": 5,
+    "failed": 0
+  }
+}

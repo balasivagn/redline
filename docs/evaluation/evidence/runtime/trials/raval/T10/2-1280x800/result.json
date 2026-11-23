@@ -1,0 +1,33 @@
+{
+  "product": "raval",
+  "task": "T10",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "has-failures",
+  "steps": [
+    {
+      "name": "D opens design token panel: tokens collected",
+      "outcome": "ok",
+      "ms": 1070
+    },
+    {
+      "name": "Export → design-tokens.json download parses; declared values present",
+      "outcome": "harness",
+      "ms": 25128,
+      "error": "export ran (toast: \"Exported tokens.json\") but the blob download is not observable in headless Chromium"
+    },
+    {
+      "name": "inaccessible stylesheet disclosure",
+      "outcome": "ok",
+      "ms": 1
+    }
+  ],
+  "counts": {
+    "inputs": 3,
+    "clicks": 0,
+    "keys": 1,
+    "passed": 2,
+    "failed": 1
+  }
+}

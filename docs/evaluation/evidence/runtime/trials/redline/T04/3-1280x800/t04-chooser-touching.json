@@ -1,0 +1,10 @@
+[
+  "gap x: B.left − A.right = 0",
+  "span x: B.right − A.left = 200",
+  "offset x: B.left − A.left = +100",
+  "offset x: B.right − A.right = +100",
+  "offset x: B.centerX − A.centerX = +100",
+  "inset top: B.top − A.top = 0\nclosest",
+  "inset bottom: A.bottom − B.bottom = 0",
+  "offset y: B.centerY − A.centerY = 0"
+]

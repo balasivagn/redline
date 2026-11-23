@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { cn } from '../../ui/shared/cn';
+import { BrandMark } from '../../ui/shared/BrandMark';
 import { useSettings } from '../../ui/list/useSettings';
 import { GeneralSection } from './GeneralSection';
 import { ShortcutsSection } from './ShortcutsSection';
@@ -37,7 +38,7 @@ export function App() {
     <div className="mx-auto flex min-h-screen max-w-[960px] gap-8 px-6 py-8">
       <nav aria-label="Settings sections" className="w-[180px] shrink-0">
         <h1 className="mb-4 flex items-center gap-2 text-lg font-semibold">
-          <span aria-hidden="true" className="text-rl-accent">✎</span> Redline
+          <BrandMark /> Redline
         </h1>
         <ul className="flex flex-col gap-1">
           {SECTIONS.map((s) => (

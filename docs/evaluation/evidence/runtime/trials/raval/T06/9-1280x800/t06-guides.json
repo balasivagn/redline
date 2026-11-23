@@ -1,0 +1,15 @@
+[
+  "raval_guides:http://127.0.0.1:65348/fixture/t06",
+  [
+    {
+      "axis": "horizontal",
+      "id": "raval-vs4o8d2",
+      "position": 700.5
+    },
+    {
+      "axis": "vertical",
+      "id": "raval-3roosul",
+      "position": 650
+    }
+  ]
+]

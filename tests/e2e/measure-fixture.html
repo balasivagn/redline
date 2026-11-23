@@ -1,0 +1,20 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Measure fixture</title>
+<style>
+  html, body { margin: 0; }
+  body { font: 14px system-ui; height: 2400px; background: #fafafa; }
+  /* Fractional CSS-px positions on purpose: capture must preserve sub-pixel values. */
+  .box { position: absolute; background: #dbeafe; color: #1e3a8a; padding: 4px; box-sizing: border-box; }
+  #box-a { left: 120.5px;  top: 140.25px;  width: 200.5px;  height: 80.25px; }  /* right=321  bottom=220.5 */
+  #box-b { left: 380.75px; top: 190.5px;   width: 160.25px; height: 100.5px; }  /* gap x = 380.75-321 = 59.75 · offset top = 190.5-140.25 = 50.25 */
+  #pin-target { position: absolute; left: 700px; top: 320px; width: 140px; height: 60px; background: #dcfce7; padding: 8px; }
+  #box-c { left: 90.25px;  top: 1500.5px;  width: 140.75px; height: 70.5px; }   /* right=231 */
+  #box-d { left: 300.5px;  top: 1560.25px; width: 120.5px;  height: 90.75px; }  /* gap x = 300.5-231 = 69.5 */
+</style></head>
+<body>
+  <div id="box-a" class="box" onclick="window.__clicks=(window.__clicks||0)+1">Alpha</div>
+  <div id="box-b" class="box" onclick="window.__clicks=(window.__clicks||0)+1">Beta</div>
+  <div id="pin-target" onclick="window.__clicks=(window.__clicks||0)+1">Comment me</div>
+  <div id="box-c" class="box" onclick="window.__clicks=(window.__clicks||0)+1">Gamma</div>
+  <div id="box-d" class="box" onclick="window.__clicks=(window.__clicks||0)+1">Delta</div>
+</body></html>

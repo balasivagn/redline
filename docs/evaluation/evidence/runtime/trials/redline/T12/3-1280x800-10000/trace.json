@@ -1,0 +1,76 @@
+{
+  "product": "redline",
+  "task": "T12",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "nodes": 10000,
+  "startedAt": "2026-11-05T17:09:02.642Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 2735,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    }
+  ],
+  "steps": [
+    {
+      "name": "dormant load on 10000 nodes",
+      "outcome": "ok",
+      "ms": 31,
+      "detail": {
+        "domComplete": 16.900000005960464,
+        "loadEvent": 16.900000005960464,
+        "duration": 16.900000005960464
+      }
+    },
+    {
+      "name": "dormant: scroll + click cost (longtasks counted)",
+      "outcome": "ok",
+      "ms": 2006,
+      "detail": {
+        "scrollMs": 0,
+        "framesIn2s": 121,
+        "longtasks": 0
+      }
+    },
+    {
+      "name": "activate product",
+      "outcome": "ok",
+      "ms": 168
+    },
+    {
+      "name": "active: scroll + click + interference",
+      "outcome": "ok",
+      "ms": 2232,
+      "detail": {
+        "scrollMs": 0,
+        "framesIn2s": 121,
+        "longtasks": 0,
+        "pageClickDelivered": true,
+        "clicksBefore": 0,
+        "clicksAfter": 1
+      }
+    }
+  ],
+  "console": {
+    "page": [
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type."
+    ],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "counts": {
+    "inputs": 1,
+    "clicks": 0,
+    "keys": 0,
+    "passed": 4,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T17:09:07.777Z"
+}

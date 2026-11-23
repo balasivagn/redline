@@ -32,6 +32,12 @@ export const AreaIcon = (p: P) => (
     <rect x="3.5" y="3.5" width="17" height="17" rx="2" strokeDasharray="3.5 3" />
   </Svg>
 );
+export const RulerIcon = (p: P) => (
+  <Svg {...p}>
+    <path d="M2 15.5 15.5 2l6.5 6.5L8.5 22 2 15.5z" />
+    <path d="m8 12.5 1.5 1.5M11 9.5l1.5 1.5M14 6.5l1.5 1.5" />
+  </Svg>
+);
 export const CameraIcon = (p: P) => (
   <Svg {...p}>
     <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />

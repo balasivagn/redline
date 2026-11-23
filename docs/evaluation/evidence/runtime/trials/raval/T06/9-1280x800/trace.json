@@ -1,0 +1,130 @@
+{
+  "product": "raval",
+  "task": "T06",
+  "repeat": 9,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T16:47:41.924Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 706,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 735,
+      "type": "click",
+      "detail": "panel [data-mode=\"guides\"]"
+    },
+    {
+      "t": 1153,
+      "type": "click",
+      "detail": "page (650,700)"
+    },
+    {
+      "t": 3230,
+      "type": "key",
+      "detail": "Meta+z"
+    },
+    {
+      "t": 3740,
+      "type": "key",
+      "detail": "Digit1"
+    },
+    {
+      "t": 8635,
+      "type": "api",
+      "detail": "reload recovery: ✕ then TOGGLE_PANEL + mode click"
+    }
+  ],
+  "steps": [
+    {
+      "name": "click places h+v guides at pointer with snap (default both)",
+      "outcome": "ok",
+      "ms": 651,
+      "detail": {
+        "stored": [
+          "raval_guides:http://127.0.0.1:65348/fixture/t06",
+          [
+            {
+              "axis": "horizontal",
+              "id": "raval-vs4o8d2",
+              "position": 700.5
+            },
+            {
+              "axis": "vertical",
+              "id": "raval-3roosul",
+              "position": 650
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "drag a guide to a new position; snap recorded",
+      "outcome": "ok",
+      "ms": 918,
+      "detail": {
+        "stored": [
+          "raval_guides:http://127.0.0.1:65348/fixture/t06",
+          [
+            {
+              "axis": "horizontal",
+              "id": "raval-vs4o8d2",
+              "position": 140.25
+            },
+            {
+              "axis": "vertical",
+              "id": "raval-3roosul",
+              "position": 650
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "click on a guide deletes it; ⌘Z restores",
+      "outcome": "ok",
+      "ms": 1017,
+      "detail": {
+        "before": 2,
+        "mid": 1,
+        "after": 2
+      }
+    },
+    {
+      "name": "mode switch: guides stay visible in inspect mode",
+      "outcome": "ok",
+      "ms": 666,
+      "detail": {
+        "overlayAlive": true
+      }
+    },
+    {
+      "name": "reload: guides rehydrate after re-activation",
+      "outcome": "ok",
+      "ms": 6118,
+      "detail": {
+        "autoReactivated": false,
+        "recovery": "power-off-then-on: panel showed mode as active while content was dormant",
+        "persistedGuides": 2,
+        "guidesAfterReload": 2
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "ebddpkidhbebiahgfohkibpehljicgkh",
+  "counts": {
+    "inputs": 6,
+    "clicks": 2,
+    "keys": 2,
+    "passed": 5,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T16:47:52.447Z"
+}

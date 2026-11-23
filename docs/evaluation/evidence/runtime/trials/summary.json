@@ -1,0 +1,3131 @@
+{
+  "generatedAt": "2026-11-05T17:15:50.462Z",
+  "products": {
+    "raval": {
+      "tasks": {
+        "T01": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "goto fixture (dormant)",
+                "outcome": "ok",
+                "ms": 723
+              },
+              {
+                "name": "dormant: no product UI mounted",
+                "outcome": "ok",
+                "ms": 30
+              },
+              {
+                "name": "global keyboard shortcut attempt (chrome.commands)",
+                "outcome": "ok",
+                "ms": 904
+              },
+              {
+                "name": "activate via production Chrome-API path",
+                "outcome": "ok",
+                "ms": 50
+              },
+              {
+                "name": "locate tools",
+                "outcome": "ok",
+                "ms": 31
+              },
+              {
+                "name": "inspect an element (hover)",
+                "outcome": "ok",
+                "ms": 782
+              },
+              {
+                "name": "exit: deactivate",
+                "outcome": "ok",
+                "ms": 3
+              },
+              {
+                "name": "page input restored",
+                "outcome": "ok",
+                "ms": 57
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "goto fixture (dormant)",
+                "outcome": "ok",
+                "ms": 717
+              },
+              {
+                "name": "dormant: no product UI mounted",
+                "outcome": "ok",
+                "ms": 36
+              },
+              {
+                "name": "global keyboard shortcut attempt (chrome.commands)",
+                "outcome": "ok",
+                "ms": 907
+              },
+              {
+                "name": "activate via production Chrome-API path",
+                "outcome": "ok",
+                "ms": 63
+              },
+              {
+                "name": "locate tools",
+                "outcome": "ok",
+                "ms": 30
+              },
+              {
+                "name": "inspect an element (hover)",
+                "outcome": "ok",
+                "ms": 801
+              },
+              {
+                "name": "exit: deactivate",
+                "outcome": "ok",
+                "ms": 3
+              },
+              {
+                "name": "page input restored",
+                "outcome": "ok",
+                "ms": 55
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "goto fixture (dormant)",
+                "outcome": "ok",
+                "ms": 716
+              },
+              {
+                "name": "dormant: no product UI mounted",
+                "outcome": "ok",
+                "ms": 39
+              },
+              {
+                "name": "global keyboard shortcut attempt (chrome.commands)",
+                "outcome": "ok",
+                "ms": 906
+              },
+              {
+                "name": "activate via production Chrome-API path",
+                "outcome": "ok",
+                "ms": 64
+              },
+              {
+                "name": "locate tools",
+                "outcome": "ok",
+                "ms": 30
+              },
+              {
+                "name": "inspect an element (hover)",
+                "outcome": "ok",
+                "ms": 784
+              },
+              {
+                "name": "exit: deactivate",
+                "outcome": "ok",
+                "ms": 3
+              },
+              {
+                "name": "page input restored",
+                "outcome": "ok",
+                "ms": 56
+              }
+            ]
+          }
+        ],
+        "T02": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "inspect hover label shows element size (non-text target)",
+                "outcome": "ok",
+                "ms": 791
+              },
+              {
+                "name": "click opens details panel with typography / colors / box model",
+                "outcome": "ok",
+                "ms": 82
+              },
+              {
+                "name": "Copy CSS copies declarations to clipboard",
+                "outcome": "ok",
+                "ms": 342
+              },
+              {
+                "name": "F cycles color format",
+                "outcome": "ok",
+                "ms": 308
+              },
+              {
+                "name": "box model: padded/bordered element inspect",
+                "outcome": "ok",
+                "ms": 547
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "inspect hover label shows element size (non-text target)",
+                "outcome": "ok",
+                "ms": 808
+              },
+              {
+                "name": "click opens details panel with typography / colors / box model",
+                "outcome": "ok",
+                "ms": 82
+              },
+              {
+                "name": "Copy CSS copies declarations to clipboard",
+                "outcome": "ok",
+                "ms": 342
+              },
+              {
+                "name": "F cycles color format",
+                "outcome": "ok",
+                "ms": 306
+              },
+              {
+                "name": "box model: padded/bordered element inspect",
+                "outcome": "ok",
+                "ms": 551
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "inspect hover label shows element size (non-text target)",
+                "outcome": "ok",
+                "ms": 804
+              },
+              {
+                "name": "click opens details panel with typography / colors / box model",
+                "outcome": "ok",
+                "ms": 69
+              },
+              {
+                "name": "Copy CSS copies declarations to clipboard",
+                "outcome": "ok",
+                "ms": 341
+              },
+              {
+                "name": "F cycles color format",
+                "outcome": "ok",
+                "ms": 304
+              },
+              {
+                "name": "box model: padded/bordered element inspect",
+                "outcome": "ok",
+                "ms": 551
+              }
+            ]
+          }
+        ],
+        "T03": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "A→B: distance label vs DOM truth 59.75",
+                "outcome": "ok",
+                "ms": 1791
+              },
+              {
+                "name": "B→A reversed order: distance identical/symmetric",
+                "outcome": "ok",
+                "ms": 2251
+              },
+              {
+                "name": "vertical pair V1→V2: distance label vs truth 79.75",
+                "outcome": "ok",
+                "ms": 2146
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "A→B: distance label vs DOM truth 59.75",
+                "outcome": "ok",
+                "ms": 1789
+              },
+              {
+                "name": "B→A reversed order: distance identical/symmetric",
+                "outcome": "ok",
+                "ms": 2247
+              },
+              {
+                "name": "vertical pair V1→V2: distance label vs truth 79.75",
+                "outcome": "ok",
+                "ms": 2171
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "A→B: distance label vs DOM truth 59.75",
+                "outcome": "ok",
+                "ms": 1793
+              },
+              {
+                "name": "B→A reversed order: distance identical/symmetric",
+                "outcome": "ok",
+                "ms": 2246
+              },
+              {
+                "name": "vertical pair V1→V2: distance label vs truth 79.75",
+                "outcome": "ok",
+                "ms": 2153
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "A→B: distance label vs DOM truth 59.75",
+                "outcome": "ok",
+                "ms": 1788
+              },
+              {
+                "name": "B→A reversed order: distance identical/symmetric",
+                "outcome": "ok",
+                "ms": 2264
+              },
+              {
+                "name": "vertical pair V1→V2: distance label vs truth 79.75",
+                "outcome": "ok",
+                "ms": 2151
+              }
+            ]
+          }
+        ],
+        "T04": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "overlap: #ov-a → #ov-b displayed output",
+                "outcome": "ok",
+                "ms": 2357
+              },
+              {
+                "name": "containment: #outer → #inner displayed output",
+                "outcome": "ok",
+                "ms": 2348
+              },
+              {
+                "name": "touching: #t1 → #t2 displayed output",
+                "outcome": "ok",
+                "ms": 2364
+              },
+              {
+                "name": "diagonal: #d1 → #d2 displayed output",
+                "outcome": "ok",
+                "ms": 2406
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "overlap: #ov-a → #ov-b displayed output",
+                "outcome": "ok",
+                "ms": 2374
+              },
+              {
+                "name": "containment: #outer → #inner displayed output",
+                "outcome": "ok",
+                "ms": 2348
+              },
+              {
+                "name": "touching: #t1 → #t2 displayed output",
+                "outcome": "ok",
+                "ms": 2348
+              },
+              {
+                "name": "diagonal: #d1 → #d2 displayed output",
+                "outcome": "ok",
+                "ms": 2350
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "overlap: #ov-a → #ov-b displayed output",
+                "outcome": "ok",
+                "ms": 2355
+              },
+              {
+                "name": "containment: #outer → #inner displayed output",
+                "outcome": "ok",
+                "ms": 2347
+              },
+              {
+                "name": "touching: #t1 → #t2 displayed output",
+                "outcome": "ok",
+                "ms": 2352
+              },
+              {
+                "name": "diagonal: #d1 → #d2 displayed output",
+                "outcome": "ok",
+                "ms": 2348
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "overlap: #ov-a → #ov-b displayed output",
+                "outcome": "ok",
+                "ms": 2365
+              },
+              {
+                "name": "containment: #outer → #inner displayed output",
+                "outcome": "ok",
+                "ms": 2360
+              },
+              {
+                "name": "touching: #t1 → #t2 displayed output",
+                "outcome": "ok",
+                "ms": 2352
+              },
+              {
+                "name": "diagonal: #d1 → #d2 displayed output",
+                "outcome": "ok",
+                "ms": 2384
+              }
+            ]
+          }
+        ],
+        "T05": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "pin A→B, scroll 700: labels/highlights behavior recorded",
+                "outcome": "ok",
+                "ms": 62355
+              },
+              {
+                "name": "nested scroller: measure deep target while scrolled",
+                "outcome": "ok",
+                "ms": 357
+              },
+              {
+                "name": "fixed element pin while scrolled",
+                "outcome": "ok",
+                "ms": 372
+              },
+              {
+                "name": "layout shift: pinned measurement after DOM change",
+                "outcome": "ok",
+                "ms": 549
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "pin A→B, scroll 700: labels/highlights behavior recorded",
+                "outcome": "ok",
+                "ms": 62310
+              },
+              {
+                "name": "nested scroller: measure deep target while scrolled",
+                "outcome": "ok",
+                "ms": 370
+              },
+              {
+                "name": "fixed element pin while scrolled",
+                "outcome": "ok",
+                "ms": 373
+              },
+              {
+                "name": "layout shift: pinned measurement after DOM change",
+                "outcome": "ok",
+                "ms": 549
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "pin A→B, scroll 700: labels/highlights behavior recorded",
+                "outcome": "ok",
+                "ms": 62324
+              },
+              {
+                "name": "nested scroller: measure deep target while scrolled",
+                "outcome": "ok",
+                "ms": 368
+              },
+              {
+                "name": "fixed element pin while scrolled",
+                "outcome": "ok",
+                "ms": 378
+              },
+              {
+                "name": "layout shift: pinned measurement after DOM change",
+                "outcome": "ok",
+                "ms": 545
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "pin A→B, scroll 700: labels/highlights behavior recorded",
+                "outcome": "ok",
+                "ms": 62320
+              },
+              {
+                "name": "nested scroller: measure deep target while scrolled",
+                "outcome": "ok",
+                "ms": 373
+              },
+              {
+                "name": "fixed element pin while scrolled",
+                "outcome": "ok",
+                "ms": 372
+              },
+              {
+                "name": "layout shift: pinned measurement after DOM change",
+                "outcome": "ok",
+                "ms": 550
+              }
+            ]
+          }
+        ],
+        "T06": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "click places h+v guides at pointer with snap (default both)",
+                "outcome": "ok",
+                "ms": 662
+              },
+              {
+                "name": "drag a guide to a new position; snap recorded",
+                "outcome": "ok",
+                "ms": 935
+              },
+              {
+                "name": "click on a guide deletes it; ⌘Z restores",
+                "outcome": "ok",
+                "ms": 1015
+              },
+              {
+                "name": "mode switch: guides stay visible in inspect mode",
+                "outcome": "ok",
+                "ms": 644
+              },
+              {
+                "name": "reload: guides rehydrate after re-activation",
+                "outcome": "ok",
+                "ms": 5967
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "click places h+v guides at pointer with snap (default both)",
+                "outcome": "ok",
+                "ms": 648
+              },
+              {
+                "name": "drag a guide to a new position; snap recorded",
+                "outcome": "ok",
+                "ms": 916
+              },
+              {
+                "name": "click on a guide deletes it; ⌘Z restores",
+                "outcome": "ok",
+                "ms": 1009
+              },
+              {
+                "name": "mode switch: guides stay visible in inspect mode",
+                "outcome": "ok",
+                "ms": 639
+              },
+              {
+                "name": "reload: guides rehydrate after re-activation",
+                "outcome": "ok",
+                "ms": 5953
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "click places h+v guides at pointer with snap (default both)",
+                "outcome": "ok",
+                "ms": 670
+              },
+              {
+                "name": "drag a guide to a new position; snap recorded",
+                "outcome": "ok",
+                "ms": 955
+              },
+              {
+                "name": "click on a guide deletes it; ⌘Z restores",
+                "outcome": "ok",
+                "ms": 1013
+              },
+              {
+                "name": "mode switch: guides stay visible in inspect mode",
+                "outcome": "ok",
+                "ms": 661
+              },
+              {
+                "name": "reload: guides rehydrate after re-activation",
+                "outcome": "ok",
+                "ms": 6065
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "click places h+v guides at pointer with snap (default both)",
+                "outcome": "ok",
+                "ms": 651
+              },
+              {
+                "name": "drag a guide to a new position; snap recorded",
+                "outcome": "ok",
+                "ms": 918
+              },
+              {
+                "name": "click on a guide deletes it; ⌘Z restores",
+                "outcome": "ok",
+                "ms": 1017
+              },
+              {
+                "name": "mode switch: guides stay visible in inspect mode",
+                "outcome": "ok",
+                "ms": 666
+              },
+              {
+                "name": "reload: guides rehydrate after re-activation",
+                "outcome": "ok",
+                "ms": 6118
+              }
+            ]
+          }
+        ],
+        "T07": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "annotate mode: arrow tool draws (canvas pixel diff)",
+                "outcome": "ok",
+                "ms": 864
+              },
+              {
+                "name": "pen tool draws a stroke",
+                "outcome": "ok",
+                "ms": 930
+              },
+              {
+                "name": "⌘Z undo removes the last item",
+                "outcome": "ok",
+                "ms": 561
+              },
+              {
+                "name": "mode switch: annotate → measure → annotate (items persist)",
+                "outcome": "ok",
+                "ms": 1104
+              },
+              {
+                "name": "Esc deactivates; page input restored",
+                "outcome": "ok",
+                "ms": 528
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "annotate mode: arrow tool draws (canvas pixel diff)",
+                "outcome": "ok",
+                "ms": 884
+              },
+              {
+                "name": "pen tool draws a stroke",
+                "outcome": "ok",
+                "ms": 915
+              },
+              {
+                "name": "⌘Z undo removes the last item",
+                "outcome": "ok",
+                "ms": 560
+              },
+              {
+                "name": "mode switch: annotate → measure → annotate (items persist)",
+                "outcome": "ok",
+                "ms": 1105
+              },
+              {
+                "name": "Esc deactivates; page input restored",
+                "outcome": "ok",
+                "ms": 524
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "annotate mode: arrow tool draws (canvas pixel diff)",
+                "outcome": "ok",
+                "ms": 894
+              },
+              {
+                "name": "pen tool draws a stroke",
+                "outcome": "ok",
+                "ms": 930
+              },
+              {
+                "name": "⌘Z undo removes the last item",
+                "outcome": "ok",
+                "ms": 573
+              },
+              {
+                "name": "mode switch: annotate → measure → annotate (items persist)",
+                "outcome": "ok",
+                "ms": 1105
+              },
+              {
+                "name": "Esc deactivates; page input restored",
+                "outcome": "ok",
+                "ms": 528
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "annotate mode: arrow tool draws (canvas pixel diff)",
+                "outcome": "ok",
+                "ms": 883
+              },
+              {
+                "name": "pen tool draws a stroke",
+                "outcome": "ok",
+                "ms": 916
+              },
+              {
+                "name": "⌘Z undo removes the last item",
+                "outcome": "ok",
+                "ms": 575
+              },
+              {
+                "name": "mode switch: annotate → measure → annotate (items persist)",
+                "outcome": "ok",
+                "ms": 1109
+              },
+              {
+                "name": "Esc deactivates; page input restored",
+                "outcome": "ok",
+                "ms": 527
+              }
+            ]
+          }
+        ],
+        "T08": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "S captures viewport → downloaded PNG vs viewport geometry",
+                "outcome": "ok",
+                "ms": 346
+              },
+              {
+                "name": "region capture: drag rect → cropped PNG vs drag geometry",
+                "outcome": "ok",
+                "ms": 225
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "S captures viewport → downloaded PNG vs viewport geometry",
+                "outcome": "ok",
+                "ms": 350
+              },
+              {
+                "name": "region capture: drag rect → cropped PNG vs drag geometry",
+                "outcome": "ok",
+                "ms": 212
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "S captures viewport → downloaded PNG vs viewport geometry",
+                "outcome": "ok",
+                "ms": 361
+              },
+              {
+                "name": "region capture: drag rect → cropped PNG vs drag geometry",
+                "outcome": "ok",
+                "ms": 223
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "S captures viewport → downloaded PNG vs viewport geometry",
+                "outcome": "ok",
+                "ms": 362
+              },
+              {
+                "name": "region capture: drag rect → cropped PNG vs drag geometry",
+                "outcome": "ok",
+                "ms": 393
+              }
+            ]
+          }
+        ],
+        "T09": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "annotate: note tool → click → type → commit",
+                "outcome": "ok",
+                "ms": 988
+              },
+              {
+                "name": "note survives Esc-to-browse but is session-scoped (no reload persistence)",
+                "outcome": "ok",
+                "ms": 1883
+              },
+              {
+                "name": "edit/delete via click on note (record behavior)",
+                "outcome": "ok",
+                "ms": 853
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "annotate: note tool → click → type → commit",
+                "outcome": "ok",
+                "ms": 967
+              },
+              {
+                "name": "note survives Esc-to-browse but is session-scoped (no reload persistence)",
+                "outcome": "ok",
+                "ms": 1867
+              },
+              {
+                "name": "edit/delete via click on note (record behavior)",
+                "outcome": "ok",
+                "ms": 1043
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "annotate: note tool → click → type → commit",
+                "outcome": "ok",
+                "ms": 997
+              },
+              {
+                "name": "note survives Esc-to-browse but is session-scoped (no reload persistence)",
+                "outcome": "ok",
+                "ms": 1870
+              },
+              {
+                "name": "edit/delete via click on note (record behavior)",
+                "outcome": "ok",
+                "ms": 834
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "annotate: note tool → click → type → commit",
+                "outcome": "ok",
+                "ms": 995
+              },
+              {
+                "name": "note survives Esc-to-browse but is session-scoped (no reload persistence)",
+                "outcome": "ok",
+                "ms": 1864
+              },
+              {
+                "name": "edit/delete via click on note (record behavior)",
+                "outcome": "ok",
+                "ms": 851
+              }
+            ]
+          }
+        ],
+        "T10": [
+          {
+            "run": "1-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "D opens design token panel: tokens collected",
+                "outcome": "ok",
+                "ms": 1075
+              },
+              {
+                "name": "Export → design-tokens.json download parses; declared values present",
+                "outcome": "harness",
+                "ms": 25120,
+                "error": "export ran (toast: \"Exported tokens.json\") but the blob download is not observable in headless Chromium"
+              },
+              {
+                "name": "inaccessible stylesheet disclosure",
+                "outcome": "ok",
+                "ms": 4
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "D opens design token panel: tokens collected",
+                "outcome": "ok",
+                "ms": 1070
+              },
+              {
+                "name": "Export → design-tokens.json download parses; declared values present",
+                "outcome": "harness",
+                "ms": 25128,
+                "error": "export ran (toast: \"Exported tokens.json\") but the blob download is not observable in headless Chromium"
+              },
+              {
+                "name": "inaccessible stylesheet disclosure",
+                "outcome": "ok",
+                "ms": 1
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "D opens design token panel: tokens collected",
+                "outcome": "ok",
+                "ms": 1057
+              },
+              {
+                "name": "Export → design-tokens.json download parses; declared values present",
+                "outcome": "harness",
+                "ms": 25136,
+                "error": "export ran (toast: \"Exported tokens.json\") but the blob download is not observable in headless Chromium"
+              },
+              {
+                "name": "inaccessible stylesheet disclosure",
+                "outcome": "ok",
+                "ms": 4
+              }
+            ]
+          }
+        ],
+        "T11": [
+          {
+            "run": "1-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "global activation shortcut (chrome.commands) — headless limitation check",
+                "outcome": "harness",
+                "ms": 919,
+                "error": "chrome.commands shortcut has no effect in headless Chromium (same for both products); activation below uses the production Chrome-API path"
+              },
+              {
+                "name": "keyboard: 1-4 mode keys switch tools",
+                "outcome": "ok",
+                "ms": 1446
+              },
+              {
+                "name": "keyboard: ? opens shortcuts panel; Esc closes it",
+                "outcome": "ok",
+                "ms": 1374
+              },
+              {
+                "name": "keyboard: R rulers, D tokens, Esc deactivates; focus return",
+                "outcome": "ok",
+                "ms": 1586
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "global activation shortcut (chrome.commands) — headless limitation check",
+                "outcome": "harness",
+                "ms": 914,
+                "error": "chrome.commands shortcut has no effect in headless Chromium (same for both products); activation below uses the production Chrome-API path"
+              },
+              {
+                "name": "keyboard: 1-4 mode keys switch tools",
+                "outcome": "ok",
+                "ms": 1440
+              },
+              {
+                "name": "keyboard: ? opens shortcuts panel; Esc closes it",
+                "outcome": "ok",
+                "ms": 1388
+              },
+              {
+                "name": "keyboard: R rulers, D tokens, Esc deactivates; focus return",
+                "outcome": "ok",
+                "ms": 1549
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "global activation shortcut (chrome.commands) — headless limitation check",
+                "outcome": "harness",
+                "ms": 917,
+                "error": "chrome.commands shortcut has no effect in headless Chromium (same for both products); activation below uses the production Chrome-API path"
+              },
+              {
+                "name": "keyboard: 1-4 mode keys switch tools",
+                "outcome": "ok",
+                "ms": 1445
+              },
+              {
+                "name": "keyboard: ? opens shortcuts panel; Esc closes it",
+                "outcome": "ok",
+                "ms": 1389
+              },
+              {
+                "name": "keyboard: R rulers, D tokens, Esc deactivates; focus return",
+                "outcome": "ok",
+                "ms": 1573
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "global activation shortcut (chrome.commands) — headless limitation check",
+                "outcome": "harness",
+                "ms": 921,
+                "error": "chrome.commands shortcut has no effect in headless Chromium (same for both products); activation below uses the production Chrome-API path"
+              },
+              {
+                "name": "keyboard: 1-4 mode keys switch tools",
+                "outcome": "ok",
+                "ms": 1453
+              },
+              {
+                "name": "keyboard: ? opens shortcuts panel; Esc closes it",
+                "outcome": "ok",
+                "ms": 1397
+              },
+              {
+                "name": "keyboard: R rulers, D tokens, Esc deactivates; focus return",
+                "outcome": "ok",
+                "ms": 1595
+              }
+            ]
+          }
+        ],
+        "T12": [
+          {
+            "run": "1-1280x800-100",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 100 nodes",
+                "outcome": "ok",
+                "ms": 10
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2002
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 43
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2219
+              }
+            ]
+          },
+          {
+            "run": "1-1280x800-1000",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 1000 nodes",
+                "outcome": "ok",
+                "ms": 9
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2011
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 26
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2223
+              }
+            ]
+          },
+          {
+            "run": "1-1280x800-10000",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 10000 nodes",
+                "outcome": "ok",
+                "ms": 3
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2014
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 87
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2239
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800-100",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 100 nodes",
+                "outcome": "ok",
+                "ms": 5
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2005
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 21
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2223
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800-1000",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 1000 nodes",
+                "outcome": "ok",
+                "ms": 2
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2008
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 21
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2226
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800-10000",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 10000 nodes",
+                "outcome": "ok",
+                "ms": 2
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2014
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 98
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2229
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800-100",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 100 nodes",
+                "outcome": "ok",
+                "ms": 12
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2011
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 23
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2228
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800-1000",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 1000 nodes",
+                "outcome": "ok",
+                "ms": 3
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2006
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 26
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2226
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800-10000",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 10000 nodes",
+                "outcome": "ok",
+                "ms": 8
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2007
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 64
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2222
+              }
+            ]
+          }
+        ],
+        "VIS": [
+          {
+            "run": "1-1280x800-dark",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant",
+                "outcome": "ok",
+                "ms": 730
+              },
+              {
+                "name": "toolbar/panel",
+                "outcome": "ok",
+                "ms": 28
+              },
+              {
+                "name": "hover inspect",
+                "outcome": "ok",
+                "ms": 702
+              },
+              {
+                "name": "measurement result",
+                "outcome": "ok",
+                "ms": 1697
+              },
+              {
+                "name": "guides",
+                "outcome": "ok",
+                "ms": 639
+              },
+              {
+                "name": "markup/annotate",
+                "outcome": "ok",
+                "ms": 544
+              },
+              {
+                "name": "tokens + help surfaces",
+                "outcome": "ok",
+                "ms": 1570
+              }
+            ]
+          },
+          {
+            "run": "1-1280x800-light",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant",
+                "outcome": "ok",
+                "ms": 719
+              },
+              {
+                "name": "toolbar/panel",
+                "outcome": "ok",
+                "ms": 28
+              },
+              {
+                "name": "hover inspect",
+                "outcome": "ok",
+                "ms": 701
+              },
+              {
+                "name": "measurement result",
+                "outcome": "ok",
+                "ms": 1697
+              },
+              {
+                "name": "guides",
+                "outcome": "ok",
+                "ms": 633
+              },
+              {
+                "name": "markup/annotate",
+                "outcome": "ok",
+                "ms": 533
+              },
+              {
+                "name": "tokens + help surfaces",
+                "outcome": "ok",
+                "ms": 1573
+              }
+            ]
+          },
+          {
+            "run": "1-1440x900-dark",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant",
+                "outcome": "ok",
+                "ms": 725
+              },
+              {
+                "name": "toolbar/panel",
+                "outcome": "ok",
+                "ms": 31
+              },
+              {
+                "name": "hover inspect",
+                "outcome": "ok",
+                "ms": 703
+              },
+              {
+                "name": "measurement result",
+                "outcome": "ok",
+                "ms": 1696
+              },
+              {
+                "name": "guides",
+                "outcome": "ok",
+                "ms": 639
+              },
+              {
+                "name": "markup/annotate",
+                "outcome": "ok",
+                "ms": 546
+              },
+              {
+                "name": "tokens + help surfaces",
+                "outcome": "ok",
+                "ms": 1570
+              }
+            ]
+          },
+          {
+            "run": "1-1440x900-light",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant",
+                "outcome": "ok",
+                "ms": 735
+              },
+              {
+                "name": "toolbar/panel",
+                "outcome": "ok",
+                "ms": 30
+              },
+              {
+                "name": "hover inspect",
+                "outcome": "ok",
+                "ms": 715
+              },
+              {
+                "name": "measurement result",
+                "outcome": "ok",
+                "ms": 1684
+              },
+              {
+                "name": "guides",
+                "outcome": "ok",
+                "ms": 635
+              },
+              {
+                "name": "markup/annotate",
+                "outcome": "ok",
+                "ms": 551
+              },
+              {
+                "name": "tokens + help surfaces",
+                "outcome": "ok",
+                "ms": 1572
+              }
+            ]
+          }
+        ]
+      },
+      "totals": {
+        "steps": 232,
+        "ok": 225,
+        "productDefect": 0,
+        "harness": 7,
+        "capabilityAbsent": 0,
+        "ne": 0
+      }
+    },
+    "redline": {
+      "tasks": {
+        "T01": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "goto fixture (dormant)",
+                "outcome": "ok",
+                "ms": 722
+              },
+              {
+                "name": "dormant: no product UI mounted",
+                "outcome": "ok",
+                "ms": 45
+              },
+              {
+                "name": "global keyboard shortcut attempt (chrome.commands)",
+                "outcome": "ok",
+                "ms": 906
+              },
+              {
+                "name": "activate via production Chrome-API path",
+                "outcome": "ok",
+                "ms": 180
+              },
+              {
+                "name": "locate tools",
+                "outcome": "ok",
+                "ms": 30
+              },
+              {
+                "name": "inspect an element (hover)",
+                "outcome": "ok",
+                "ms": 123
+              },
+              {
+                "name": "exit: deactivate",
+                "outcome": "ok",
+                "ms": 44
+              },
+              {
+                "name": "page input restored",
+                "outcome": "ok",
+                "ms": 59
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "goto fixture (dormant)",
+                "outcome": "ok",
+                "ms": 716
+              },
+              {
+                "name": "dormant: no product UI mounted",
+                "outcome": "ok",
+                "ms": 33
+              },
+              {
+                "name": "global keyboard shortcut attempt (chrome.commands)",
+                "outcome": "ok",
+                "ms": 906
+              },
+              {
+                "name": "activate via production Chrome-API path",
+                "outcome": "ok",
+                "ms": 180
+              },
+              {
+                "name": "locate tools",
+                "outcome": "ok",
+                "ms": 31
+              },
+              {
+                "name": "inspect an element (hover)",
+                "outcome": "ok",
+                "ms": 124
+              },
+              {
+                "name": "exit: deactivate",
+                "outcome": "ok",
+                "ms": 43
+              },
+              {
+                "name": "page input restored",
+                "outcome": "ok",
+                "ms": 59
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "goto fixture (dormant)",
+                "outcome": "ok",
+                "ms": 715
+              },
+              {
+                "name": "dormant: no product UI mounted",
+                "outcome": "ok",
+                "ms": 38
+              },
+              {
+                "name": "global keyboard shortcut attempt (chrome.commands)",
+                "outcome": "ok",
+                "ms": 906
+              },
+              {
+                "name": "activate via production Chrome-API path",
+                "outcome": "ok",
+                "ms": 182
+              },
+              {
+                "name": "locate tools",
+                "outcome": "ok",
+                "ms": 29
+              },
+              {
+                "name": "inspect an element (hover)",
+                "outcome": "ok",
+                "ms": 120
+              },
+              {
+                "name": "exit: deactivate",
+                "outcome": "ok",
+                "ms": 47
+              },
+              {
+                "name": "page input restored",
+                "outcome": "ok",
+                "ms": 58
+              }
+            ]
+          }
+        ],
+        "T02": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "measure-mode hover inspect shows fractional size + box model",
+                "outcome": "ok",
+                "ms": 30133
+              },
+              {
+                "name": "pinned inspect exposes computed styles + custom properties (Copy JSON)",
+                "outcome": "ok",
+                "ms": 454
+              },
+              {
+                "name": "box model: padded/bordered element inspect",
+                "outcome": "ok",
+                "ms": 455
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "measure-mode hover inspect shows fractional size + box model",
+                "outcome": "ok",
+                "ms": 30136
+              },
+              {
+                "name": "pinned inspect exposes computed styles + custom properties (Copy JSON)",
+                "outcome": "ok",
+                "ms": 452
+              },
+              {
+                "name": "box model: padded/bordered element inspect",
+                "outcome": "ok",
+                "ms": 477
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "measure-mode hover inspect shows fractional size + box model",
+                "outcome": "ok",
+                "ms": 30136
+              },
+              {
+                "name": "pinned inspect exposes computed styles + custom properties (Copy JSON)",
+                "outcome": "ok",
+                "ms": 448
+              },
+              {
+                "name": "box model: padded/bordered element inspect",
+                "outcome": "ok",
+                "ms": 460
+              }
+            ]
+          }
+        ],
+        "T03": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "enter Measure mode",
+                "outcome": "ok",
+                "ms": 26
+              },
+              {
+                "name": "A→B: chooser rows recorded, gap x pinned (truth 59.75)",
+                "outcome": "ok",
+                "ms": 210
+              },
+              {
+                "name": "B→A reversed order: record signed output",
+                "outcome": "ok",
+                "ms": 174
+              },
+              {
+                "name": "vertical pair V1→V2: gap y + offset x recorded (truth 79.75 / 40)",
+                "outcome": "ok",
+                "ms": 191
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "enter Measure mode",
+                "outcome": "ok",
+                "ms": 23
+              },
+              {
+                "name": "A→B: chooser rows recorded, gap x pinned (truth 59.75)",
+                "outcome": "ok",
+                "ms": 208
+              },
+              {
+                "name": "B→A reversed order: record signed output",
+                "outcome": "ok",
+                "ms": 173
+              },
+              {
+                "name": "vertical pair V1→V2: gap y + offset x recorded (truth 79.75 / 40)",
+                "outcome": "ok",
+                "ms": 196
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "enter Measure mode",
+                "outcome": "ok",
+                "ms": 34
+              },
+              {
+                "name": "A→B: chooser rows recorded, gap x pinned (truth 59.75)",
+                "outcome": "ok",
+                "ms": 210
+              },
+              {
+                "name": "B→A reversed order: record signed output",
+                "outcome": "ok",
+                "ms": 172
+              },
+              {
+                "name": "vertical pair V1→V2: gap y + offset x recorded (truth 79.75 / 40)",
+                "outcome": "ok",
+                "ms": 193
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "enter Measure mode",
+                "outcome": "ok",
+                "ms": 22
+              },
+              {
+                "name": "A→B: chooser rows recorded, gap x pinned (truth 59.75)",
+                "outcome": "ok",
+                "ms": 206
+              },
+              {
+                "name": "B→A reversed order: record signed output",
+                "outcome": "ok",
+                "ms": 174
+              },
+              {
+                "name": "vertical pair V1→V2: gap y + offset x recorded (truth 79.75 / 40)",
+                "outcome": "ok",
+                "ms": 194
+              }
+            ]
+          }
+        ],
+        "T04": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "enter Measure mode",
+                "outcome": "ok",
+                "ms": 28
+              },
+              {
+                "name": "overlap: #ov-a → #ov-b chooser semantics",
+                "outcome": "ok",
+                "ms": 596
+              },
+              {
+                "name": "containment: #outer → #inner chooser semantics",
+                "outcome": "ok",
+                "ms": 614
+              },
+              {
+                "name": "touching: #t1 → #t2 chooser semantics",
+                "outcome": "ok",
+                "ms": 597
+              },
+              {
+                "name": "diagonal: #d1 → #d2 chooser semantics",
+                "outcome": "ok",
+                "ms": 586
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "enter Measure mode",
+                "outcome": "ok",
+                "ms": 26
+              },
+              {
+                "name": "overlap: #ov-a → #ov-b chooser semantics",
+                "outcome": "ok",
+                "ms": 594
+              },
+              {
+                "name": "containment: #outer → #inner chooser semantics",
+                "outcome": "ok",
+                "ms": 601
+              },
+              {
+                "name": "touching: #t1 → #t2 chooser semantics",
+                "outcome": "ok",
+                "ms": 617
+              },
+              {
+                "name": "diagonal: #d1 → #d2 chooser semantics",
+                "outcome": "ok",
+                "ms": 599
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "enter Measure mode",
+                "outcome": "ok",
+                "ms": 26
+              },
+              {
+                "name": "overlap: #ov-a → #ov-b chooser semantics",
+                "outcome": "ok",
+                "ms": 590
+              },
+              {
+                "name": "containment: #outer → #inner chooser semantics",
+                "outcome": "ok",
+                "ms": 582
+              },
+              {
+                "name": "touching: #t1 → #t2 chooser semantics",
+                "outcome": "ok",
+                "ms": 582
+              },
+              {
+                "name": "diagonal: #d1 → #d2 chooser semantics",
+                "outcome": "ok",
+                "ms": 587
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "enter Measure mode",
+                "outcome": "ok",
+                "ms": 42
+              },
+              {
+                "name": "overlap: #ov-a → #ov-b chooser semantics",
+                "outcome": "ok",
+                "ms": 594
+              },
+              {
+                "name": "containment: #outer → #inner chooser semantics",
+                "outcome": "ok",
+                "ms": 595
+              },
+              {
+                "name": "touching: #t1 → #t2 chooser semantics",
+                "outcome": "ok",
+                "ms": 586
+              },
+              {
+                "name": "diagonal: #d1 → #d2 chooser semantics",
+                "outcome": "ok",
+                "ms": 597
+              }
+            ]
+          }
+        ],
+        "T05": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "pin A→B gap, scroll 700: pinned chrome stays document-anchored",
+                "outcome": "ok",
+                "ms": 748
+              },
+              {
+                "name": "nested scroller + measure while scrolled (live values still correct)",
+                "outcome": "ok",
+                "ms": 375
+              },
+              {
+                "name": "fixed element while scrolled: observe live vs stored semantics",
+                "outcome": "ok",
+                "ms": 65
+              },
+              {
+                "name": "layout shift: pinned measurement behavior after DOM change",
+                "outcome": "ok",
+                "ms": 439
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "pin A→B gap, scroll 700: pinned chrome stays document-anchored",
+                "outcome": "ok",
+                "ms": 751
+              },
+              {
+                "name": "nested scroller + measure while scrolled (live values still correct)",
+                "outcome": "ok",
+                "ms": 382
+              },
+              {
+                "name": "fixed element while scrolled: observe live vs stored semantics",
+                "outcome": "ok",
+                "ms": 60
+              },
+              {
+                "name": "layout shift: pinned measurement behavior after DOM change",
+                "outcome": "ok",
+                "ms": 437
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "pin A→B gap, scroll 700: pinned chrome stays document-anchored",
+                "outcome": "ok",
+                "ms": 737
+              },
+              {
+                "name": "nested scroller + measure while scrolled (live values still correct)",
+                "outcome": "ok",
+                "ms": 375
+              },
+              {
+                "name": "fixed element while scrolled: observe live vs stored semantics",
+                "outcome": "ok",
+                "ms": 50
+              },
+              {
+                "name": "layout shift: pinned measurement behavior after DOM change",
+                "outcome": "ok",
+                "ms": 440
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "pin A→B gap, scroll 700: pinned chrome stays document-anchored",
+                "outcome": "ok",
+                "ms": 898
+              },
+              {
+                "name": "nested scroller + measure while scrolled (live values still correct)",
+                "outcome": "ok",
+                "ms": 373
+              },
+              {
+                "name": "fixed element while scrolled: observe live vs stored semantics",
+                "outcome": "ok",
+                "ms": 63
+              },
+              {
+                "name": "layout shift: pinned measurement behavior after DOM change",
+                "outcome": "ok",
+                "ms": 439
+              }
+            ]
+          }
+        ],
+        "T06": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "open guides workspace, place with real mouse click (h700+v650)",
+                "outcome": "ok",
+                "ms": 133
+              },
+              {
+                "name": "numeric placement via panel + undo/redo buttons",
+                "outcome": "ok",
+                "ms": 30108
+              },
+              {
+                "name": "drag guide to snap at box-a top edge (140.25)",
+                "outcome": "ok",
+                "ms": 184
+              },
+              {
+                "name": "right-click deletes a guide; ⌘Z restores it",
+                "outcome": "ok",
+                "ms": 310
+              },
+              {
+                "name": "mode switch: guides persist when opening markup",
+                "outcome": "ok",
+                "ms": 103
+              },
+              {
+                "name": "reload: guides persist at document positions",
+                "outcome": "ok",
+                "ms": 709
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "open guides workspace, place with real mouse click (h700+v650)",
+                "outcome": "ok",
+                "ms": 125
+              },
+              {
+                "name": "numeric placement via panel + undo/redo buttons",
+                "outcome": "ok",
+                "ms": 30106
+              },
+              {
+                "name": "drag guide to snap at box-a top edge (140.25)",
+                "outcome": "ok",
+                "ms": 186
+              },
+              {
+                "name": "right-click deletes a guide; ⌘Z restores it",
+                "outcome": "ok",
+                "ms": 309
+              },
+              {
+                "name": "mode switch: guides persist when opening markup",
+                "outcome": "ok",
+                "ms": 105
+              },
+              {
+                "name": "reload: guides persist at document positions",
+                "outcome": "ok",
+                "ms": 712
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "open guides workspace, place with real mouse click (h700+v650)",
+                "outcome": "ok",
+                "ms": 125
+              },
+              {
+                "name": "numeric placement via panel + undo/redo buttons",
+                "outcome": "ok",
+                "ms": 30106
+              },
+              {
+                "name": "drag guide to snap at box-a top edge (140.25)",
+                "outcome": "ok",
+                "ms": 182
+              },
+              {
+                "name": "right-click deletes a guide; ⌘Z restores it",
+                "outcome": "ok",
+                "ms": 316
+              },
+              {
+                "name": "mode switch: guides persist when opening markup",
+                "outcome": "ok",
+                "ms": 101
+              },
+              {
+                "name": "reload: guides persist at document positions",
+                "outcome": "ok",
+                "ms": 710
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "open guides workspace, place with real mouse click (h700+v650)",
+                "outcome": "ok",
+                "ms": 126
+              },
+              {
+                "name": "numeric placement via panel + undo/redo buttons",
+                "outcome": "ok",
+                "ms": 30105
+              },
+              {
+                "name": "drag guide to snap at box-a top edge (140.25)",
+                "outcome": "ok",
+                "ms": 187
+              },
+              {
+                "name": "right-click deletes a guide; ⌘Z restores it",
+                "outcome": "ok",
+                "ms": 313
+              },
+              {
+                "name": "mode switch: guides persist when opening markup",
+                "outcome": "ok",
+                "ms": 115
+              },
+              {
+                "name": "reload: guides persist at document positions",
+                "outcome": "ok",
+                "ms": 710
+              }
+            ]
+          }
+        ],
+        "T07": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "open markup tools; pen draws a stroke; page input swallowed",
+                "outcome": "ok",
+                "ms": 286
+              },
+              {
+                "name": "arrow tool draws shaft+head",
+                "outcome": "ok",
+                "ms": 201
+              },
+              {
+                "name": "undo / redo via panel chips",
+                "outcome": "ok",
+                "ms": 57
+              },
+              {
+                "name": "tool switch both directions: markup → measure → markup",
+                "outcome": "ok",
+                "ms": 735
+              },
+              {
+                "name": "Esc cancels panel; strokes remain visible; page input restored",
+                "outcome": "ok",
+                "ms": 635
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "open markup tools; pen draws a stroke; page input swallowed",
+                "outcome": "ok",
+                "ms": 291
+              },
+              {
+                "name": "arrow tool draws shaft+head",
+                "outcome": "ok",
+                "ms": 199
+              },
+              {
+                "name": "undo / redo via panel chips",
+                "outcome": "ok",
+                "ms": 58
+              },
+              {
+                "name": "tool switch both directions: markup → measure → markup",
+                "outcome": "ok",
+                "ms": 735
+              },
+              {
+                "name": "Esc cancels panel; strokes remain visible; page input restored",
+                "outcome": "ok",
+                "ms": 634
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "open markup tools; pen draws a stroke; page input swallowed",
+                "outcome": "ok",
+                "ms": 293
+              },
+              {
+                "name": "arrow tool draws shaft+head",
+                "outcome": "ok",
+                "ms": 202
+              },
+              {
+                "name": "undo / redo via panel chips",
+                "outcome": "ok",
+                "ms": 57
+              },
+              {
+                "name": "tool switch both directions: markup → measure → markup",
+                "outcome": "ok",
+                "ms": 773
+              },
+              {
+                "name": "Esc cancels panel; strokes remain visible; page input restored",
+                "outcome": "ok",
+                "ms": 624
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "open markup tools; pen draws a stroke; page input swallowed",
+                "outcome": "ok",
+                "ms": 284
+              },
+              {
+                "name": "arrow tool draws shaft+head",
+                "outcome": "ok",
+                "ms": 203
+              },
+              {
+                "name": "undo / redo via panel chips",
+                "outcome": "ok",
+                "ms": 73
+              },
+              {
+                "name": "tool switch both directions: markup → measure → markup",
+                "outcome": "ok",
+                "ms": 738
+              },
+              {
+                "name": "Esc cancels panel; strokes remain visible; page input restored",
+                "outcome": "ok",
+                "ms": 628
+              }
+            ]
+          }
+        ],
+        "T08": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "region capture: drag 300×200 → card + PNG dims vs geometry",
+                "outcome": "ok",
+                "ms": 354
+              },
+              {
+                "name": "comment screenshot: captureVisibleTab crop saved with annotation",
+                "outcome": "ok",
+                "ms": 927
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "region capture: drag 300×200 → card + PNG dims vs geometry",
+                "outcome": "ok",
+                "ms": 369
+              },
+              {
+                "name": "comment screenshot: captureVisibleTab crop saved with annotation",
+                "outcome": "ok",
+                "ms": 923
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "region capture: drag 300×200 → card + PNG dims vs geometry",
+                "outcome": "ok",
+                "ms": 377
+              },
+              {
+                "name": "comment screenshot: captureVisibleTab crop saved with annotation",
+                "outcome": "ok",
+                "ms": 929
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "region capture: drag 300×200 → card + PNG dims vs geometry",
+                "outcome": "ok",
+                "ms": 356
+              },
+              {
+                "name": "comment screenshot: captureVisibleTab crop saved with annotation",
+                "outcome": "ok",
+                "ms": 931
+              }
+            ]
+          }
+        ],
+        "T09": [
+          {
+            "run": "1-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "pin comment on #type-h, save with ⌘↵",
+                "outcome": "ok",
+                "ms": 189
+              },
+              {
+                "name": "reload: comment persists + re-anchors",
+                "outcome": "ok",
+                "ms": 62
+              },
+              {
+                "name": "drawer: edit inline → persists",
+                "outcome": "ok",
+                "ms": 873
+              },
+              {
+                "name": "single delete → 5s undo restores",
+                "outcome": "ok",
+                "ms": 978
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "pin comment on #type-h, save with ⌘↵",
+                "outcome": "ok",
+                "ms": 194
+              },
+              {
+                "name": "reload: comment persists + re-anchors",
+                "outcome": "ok",
+                "ms": 78
+              },
+              {
+                "name": "drawer: edit inline → persists",
+                "outcome": "ok",
+                "ms": 873
+              },
+              {
+                "name": "single delete → 5s undo restores",
+                "outcome": "ok",
+                "ms": 981
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "pin comment on #type-h, save with ⌘↵",
+                "outcome": "ok",
+                "ms": 198
+              },
+              {
+                "name": "reload: comment persists + re-anchors",
+                "outcome": "ok",
+                "ms": 77
+              },
+              {
+                "name": "drawer: edit inline → persists",
+                "outcome": "ok",
+                "ms": 869
+              },
+              {
+                "name": "single delete → 5s undo restores",
+                "outcome": "ok",
+                "ms": 968
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "pin comment on #type-h, save with ⌘↵",
+                "outcome": "ok",
+                "ms": 202
+              },
+              {
+                "name": "reload: comment persists + re-anchors",
+                "outcome": "ok",
+                "ms": 75
+              },
+              {
+                "name": "drawer: edit inline → persists",
+                "outcome": "ok",
+                "ms": 887
+              },
+              {
+                "name": "single delete → 5s undo restores",
+                "outcome": "ok",
+                "ms": 965
+              }
+            ]
+          }
+        ],
+        "T10": [
+          {
+            "run": "1-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "inspect element with cross-origin stylesheet: vars + disclosure",
+                "outcome": "ok",
+                "ms": 801
+              },
+              {
+                "name": "global token browser (shared?)",
+                "outcome": "capability-absent",
+                "ms": 0,
+                "error": "Redline has no global token browser — per-element CSS variables only (unique-Raval surface)"
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "inspect element with cross-origin stylesheet: vars + disclosure",
+                "outcome": "ok",
+                "ms": 805
+              },
+              {
+                "name": "global token browser (shared?)",
+                "outcome": "capability-absent",
+                "ms": 0,
+                "error": "Redline has no global token browser — per-element CSS variables only (unique-Raval surface)"
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "inspect element with cross-origin stylesheet: vars + disclosure",
+                "outcome": "ok",
+                "ms": 795
+              },
+              {
+                "name": "global token browser (shared?)",
+                "outcome": "capability-absent",
+                "ms": 0,
+                "error": "Redline has no global token browser — per-element CSS variables only (unique-Raval surface)"
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "inspect element with cross-origin stylesheet: vars + disclosure",
+                "outcome": "ok",
+                "ms": 814
+              },
+              {
+                "name": "global token browser (shared?)",
+                "outcome": "capability-absent",
+                "ms": 0,
+                "error": "Redline has no global token browser — per-element CSS variables only (unique-Raval surface)"
+              }
+            ]
+          }
+        ],
+        "T11": [
+          {
+            "run": "1-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "global activation shortcut (chrome.commands) — headless limitation check",
+                "outcome": "harness",
+                "ms": 919,
+                "error": "chrome.commands shortcut has no effect in headless Chromium (same for both products); activation below uses the production Chrome-API path"
+              },
+              {
+                "name": "keyboard scope: shortcut ignored while a text field is focused",
+                "outcome": "ok",
+                "ms": 4
+              },
+              {
+                "name": "keyboard: M enters measure; Enter picks; Esc backs out",
+                "outcome": "ok",
+                "ms": 58
+              },
+              {
+                "name": "keyboard: P pin mode + Esc cascade",
+                "outcome": "ok",
+                "ms": 1016
+              },
+              {
+                "name": "focus return: where does focus land after Esc",
+                "outcome": "ok",
+                "ms": 2
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "global activation shortcut (chrome.commands) — headless limitation check",
+                "outcome": "harness",
+                "ms": 921,
+                "error": "chrome.commands shortcut has no effect in headless Chromium (same for both products); activation below uses the production Chrome-API path"
+              },
+              {
+                "name": "keyboard scope: shortcut ignored while a text field is focused",
+                "outcome": "ok",
+                "ms": 7
+              },
+              {
+                "name": "keyboard: M enters measure; Enter picks; Esc backs out",
+                "outcome": "ok",
+                "ms": 87
+              },
+              {
+                "name": "keyboard: P pin mode + Esc cascade",
+                "outcome": "ok",
+                "ms": 1021
+              },
+              {
+                "name": "focus return: where does focus land after Esc",
+                "outcome": "ok",
+                "ms": 2
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "global activation shortcut (chrome.commands) — headless limitation check",
+                "outcome": "harness",
+                "ms": 919,
+                "error": "chrome.commands shortcut has no effect in headless Chromium (same for both products); activation below uses the production Chrome-API path"
+              },
+              {
+                "name": "keyboard scope: shortcut ignored while a text field is focused",
+                "outcome": "ok",
+                "ms": 3
+              },
+              {
+                "name": "keyboard: M enters measure; Enter picks; Esc backs out",
+                "outcome": "ok",
+                "ms": 52
+              },
+              {
+                "name": "keyboard: P pin mode + Esc cascade",
+                "outcome": "ok",
+                "ms": 1016
+              },
+              {
+                "name": "focus return: where does focus land after Esc",
+                "outcome": "ok",
+                "ms": 2
+              }
+            ]
+          },
+          {
+            "run": "9-1280x800",
+            "outcome": "has-failures",
+            "steps": [
+              {
+                "name": "global activation shortcut (chrome.commands) — headless limitation check",
+                "outcome": "harness",
+                "ms": 923,
+                "error": "chrome.commands shortcut has no effect in headless Chromium (same for both products); activation below uses the production Chrome-API path"
+              },
+              {
+                "name": "keyboard: M enters measure; Enter picks; Esc backs out",
+                "outcome": "product-defect",
+                "ms": 4005,
+                "error": "locator.waitFor: Timeout 4000ms exceeded."
+              },
+              {
+                "name": "keyboard: P pin mode + Esc cascade",
+                "outcome": "ok",
+                "ms": 1018
+              },
+              {
+                "name": "focus return: where does focus land after Esc",
+                "outcome": "ok",
+                "ms": 3
+              }
+            ]
+          }
+        ],
+        "T12": [
+          {
+            "run": "1-1280x800-100",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 100 nodes",
+                "outcome": "ok",
+                "ms": 4
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2006
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 163
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2214
+              }
+            ]
+          },
+          {
+            "run": "1-1280x800-1000",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 1000 nodes",
+                "outcome": "ok",
+                "ms": 7
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2019
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 162
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2207
+              }
+            ]
+          },
+          {
+            "run": "1-1280x800-10000",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 10000 nodes",
+                "outcome": "ok",
+                "ms": 28
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2018
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 170
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2219
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800-100",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 100 nodes",
+                "outcome": "ok",
+                "ms": 4
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2007
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 160
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2213
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800-1000",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 1000 nodes",
+                "outcome": "ok",
+                "ms": 6
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2005
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 158
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2213
+              }
+            ]
+          },
+          {
+            "run": "2-1280x800-10000",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 10000 nodes",
+                "outcome": "ok",
+                "ms": 29
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2012
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 171
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2222
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800-100",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 100 nodes",
+                "outcome": "ok",
+                "ms": 5
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2010
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 72
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2216
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800-1000",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 1000 nodes",
+                "outcome": "ok",
+                "ms": 6
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2005
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 153
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2224
+              }
+            ]
+          },
+          {
+            "run": "3-1280x800-10000",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant load on 10000 nodes",
+                "outcome": "ok",
+                "ms": 31
+              },
+              {
+                "name": "dormant: scroll + click cost (longtasks counted)",
+                "outcome": "ok",
+                "ms": 2006
+              },
+              {
+                "name": "activate product",
+                "outcome": "ok",
+                "ms": 168
+              },
+              {
+                "name": "active: scroll + click + interference",
+                "outcome": "ok",
+                "ms": 2232
+              }
+            ]
+          }
+        ],
+        "VIS": [
+          {
+            "run": "1-1280x800-dark",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant",
+                "outcome": "ok",
+                "ms": 731
+              },
+              {
+                "name": "toolbar/panel",
+                "outcome": "ok",
+                "ms": 28
+              },
+              {
+                "name": "hover inspect",
+                "outcome": "ok",
+                "ms": 701
+              },
+              {
+                "name": "measurement result",
+                "outcome": "ok",
+                "ms": 183
+              },
+              {
+                "name": "guides",
+                "outcome": "ok",
+                "ms": 468
+              },
+              {
+                "name": "markup/annotate",
+                "outcome": "ok",
+                "ms": 197
+              },
+              {
+                "name": "tokens + help surfaces",
+                "outcome": "ok",
+                "ms": 2888
+              }
+            ]
+          },
+          {
+            "run": "1-1280x800-light",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant",
+                "outcome": "ok",
+                "ms": 730
+              },
+              {
+                "name": "toolbar/panel",
+                "outcome": "ok",
+                "ms": 31
+              },
+              {
+                "name": "hover inspect",
+                "outcome": "ok",
+                "ms": 699
+              },
+              {
+                "name": "measurement result",
+                "outcome": "ok",
+                "ms": 185
+              },
+              {
+                "name": "guides",
+                "outcome": "ok",
+                "ms": 468
+              },
+              {
+                "name": "markup/annotate",
+                "outcome": "ok",
+                "ms": 213
+              },
+              {
+                "name": "tokens + help surfaces",
+                "outcome": "ok",
+                "ms": 2904
+              }
+            ]
+          },
+          {
+            "run": "1-1440x900-dark",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant",
+                "outcome": "ok",
+                "ms": 739
+              },
+              {
+                "name": "toolbar/panel",
+                "outcome": "ok",
+                "ms": 21
+              },
+              {
+                "name": "hover inspect",
+                "outcome": "ok",
+                "ms": 703
+              },
+              {
+                "name": "measurement result",
+                "outcome": "ok",
+                "ms": 200
+              },
+              {
+                "name": "guides",
+                "outcome": "ok",
+                "ms": 468
+              },
+              {
+                "name": "markup/annotate",
+                "outcome": "ok",
+                "ms": 214
+              },
+              {
+                "name": "tokens + help surfaces",
+                "outcome": "ok",
+                "ms": 2890
+              }
+            ]
+          },
+          {
+            "run": "1-1440x900-light",
+            "outcome": "all-steps-ok",
+            "steps": [
+              {
+                "name": "dormant",
+                "outcome": "ok",
+                "ms": 741
+              },
+              {
+                "name": "toolbar/panel",
+                "outcome": "ok",
+                "ms": 42
+              },
+              {
+                "name": "hover inspect",
+                "outcome": "ok",
+                "ms": 718
+              },
+              {
+                "name": "measurement result",
+                "outcome": "ok",
+                "ms": 214
+              },
+              {
+                "name": "guides",
+                "outcome": "ok",
+                "ms": 482
+              },
+              {
+                "name": "markup/annotate",
+                "outcome": "ok",
+                "ms": 200
+              },
+              {
+                "name": "tokens + help surfaces",
+                "outcome": "ok",
+                "ms": 2868
+              }
+            ]
+          }
+        ]
+      },
+      "totals": {
+        "steps": 244,
+        "ok": 235,
+        "productDefect": 1,
+        "harness": 4,
+        "capabilityAbsent": 4,
+        "ne": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "product": "redline",
+  "task": "T04",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "enter Measure mode",
+      "outcome": "ok",
+      "ms": 26
+    },
+    {
+      "name": "overlap: #ov-a → #ov-b chooser semantics",
+      "outcome": "ok",
+      "ms": 590
+    },
+    {
+      "name": "containment: #outer → #inner chooser semantics",
+      "outcome": "ok",
+      "ms": 582
+    },
+    {
+      "name": "touching: #t1 → #t2 chooser semantics",
+      "outcome": "ok",
+      "ms": 582
+    },
+    {
+      "name": "diagonal: #d1 → #d2 chooser semantics",
+      "outcome": "ok",
+      "ms": 587
+    }
+  ],
+  "counts": {
+    "inputs": 17,
+    "clicks": 0,
+    "keys": 8,
+    "passed": 5,
+    "failed": 0
+  }
+}

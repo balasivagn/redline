@@ -1,0 +1,93 @@
+{
+  "product": "redline",
+  "task": "T07",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T16:58:52.827Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 757,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 1469,
+      "type": "key",
+      "detail": "KeyM"
+    },
+    {
+      "t": 2204,
+      "type": "key",
+      "detail": "Escape"
+    },
+    {
+      "t": 2508,
+      "type": "key",
+      "detail": "Escape"
+    },
+    {
+      "t": 2813,
+      "type": "click",
+      "detail": "sel:#click-btn"
+    }
+  ],
+  "steps": [
+    {
+      "name": "open markup tools; pen draws a stroke; page input swallowed",
+      "outcome": "ok",
+      "ms": 291
+    },
+    {
+      "name": "arrow tool draws shaft+head",
+      "outcome": "ok",
+      "ms": 199,
+      "detail": {
+        "strokes": 2
+      }
+    },
+    {
+      "name": "undo / redo via panel chips",
+      "outcome": "ok",
+      "ms": 58,
+      "detail": {
+        "mid": 1,
+        "after": 2
+      }
+    },
+    {
+      "name": "tool switch both directions: markup → measure → markup",
+      "outcome": "ok",
+      "ms": 735,
+      "detail": {
+        "measureUp": true,
+        "markupStayedOpenOverMeasure": false,
+        "strokesPreserved": 2
+      }
+    },
+    {
+      "name": "Esc cancels panel; strokes remain visible; page input restored",
+      "outcome": "ok",
+      "ms": 634,
+      "detail": {
+        "strokes": 2,
+        "pageClicks": 1
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "counts": {
+    "inputs": 5,
+    "clicks": 1,
+    "keys": 3,
+    "passed": 5,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T16:58:55.665Z"
+}

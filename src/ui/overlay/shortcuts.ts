@@ -1,7 +1,7 @@
 import { matchesShortcut, type Shortcuts } from '../../core/settings';
 import type { Mode } from './state';
 
-export type ShortcutAction = 'pin' | 'area' | 'screenshot' | 'list' | 'dictate' | 'escape';
+export type ShortcutAction = 'pin' | 'area' | 'measure' | 'screenshot' | 'list' | 'dictate' | 'escape';
 
 /** The innermost target of an event, piercing open shadow roots. */
 export function deepTarget(e: Event): EventTarget | null {
@@ -37,9 +37,10 @@ export function resolveShortcut(e: KeyboardEvent, shortcuts: Shortcuts, ctx: Sho
     return ctx.inCommentBox && ctx.mode === 'editing' && matchesShortcut(e, shortcuts.dictate) ? 'dictate' : null;
   }
   if (ctx.mode === 'editing' && ctx.inCommentBox && matchesShortcut(e, shortcuts.dictate)) return 'dictate';
-  if (ctx.mode !== 'toolbar' && ctx.mode !== 'pin' && ctx.mode !== 'area') return null;
+  if (ctx.mode !== 'toolbar' && ctx.mode !== 'pin' && ctx.mode !== 'area' && ctx.mode !== 'measure') return null;
   if (matchesShortcut(e, shortcuts.pin)) return 'pin';
   if (matchesShortcut(e, shortcuts.area)) return 'area';
+  if (matchesShortcut(e, shortcuts.measure)) return 'measure';
   if (matchesShortcut(e, shortcuts.screenshot)) return 'screenshot';
   if (matchesShortcut(e, shortcuts.list)) return 'list';
   return null;

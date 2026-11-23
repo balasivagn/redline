@@ -1,0 +1,12 @@
+[
+  "gap x: B.left − A.right = 59.75\nclosest",
+  "span x: B.right − A.left = 420.5",
+  "offset x: B.left − A.left = +260.25",
+  "offset x: B.right − A.right = +220",
+  "offset x: B.centerX − A.centerX = +240.13",
+  "overlap y: A.bottom − B.top = 30",
+  "span y: B.bottom − A.top = 150.75",
+  "offset y: B.top − A.top = +50.25",
+  "offset y: B.bottom − A.bottom = +70.5",
+  "offset y: B.centerY − A.centerY = +60.38"
+]

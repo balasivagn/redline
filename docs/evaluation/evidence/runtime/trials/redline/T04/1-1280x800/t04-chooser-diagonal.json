@@ -1,0 +1,12 @@
+[
+  "gap x: B.left − A.right = 120\nclosest",
+  "span x: B.right − A.left = 321",
+  "offset x: B.left − A.left = +220.5",
+  "offset x: B.right − A.right = +220.5",
+  "offset x: B.centerX − A.centerX = +220.5",
+  "gap y: B.top − A.bottom = 60.5",
+  "span y: B.bottom − A.top = 180.5",
+  "offset y: B.top − A.top = +120.5",
+  "offset y: B.bottom − A.bottom = +120.5",
+  "offset y: B.centerY − A.centerY = +120.5"
+]

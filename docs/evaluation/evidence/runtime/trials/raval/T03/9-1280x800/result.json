@@ -1,0 +1,32 @@
+{
+  "product": "raval",
+  "task": "T03",
+  "repeat": 9,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "A→B: distance label vs DOM truth 59.75",
+      "outcome": "ok",
+      "ms": 1788
+    },
+    {
+      "name": "B→A reversed order: distance identical/symmetric",
+      "outcome": "ok",
+      "ms": 2264
+    },
+    {
+      "name": "vertical pair V1→V2: distance label vs truth 79.75",
+      "outcome": "ok",
+      "ms": 2151
+    }
+  ],
+  "counts": {
+    "inputs": 12,
+    "clicks": 11,
+    "keys": 0,
+    "passed": 3,
+    "failed": 0
+  }
+}

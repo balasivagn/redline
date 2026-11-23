@@ -1,0 +1,37 @@
+{
+  "product": "redline",
+  "task": "T09",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "pin comment on #type-h, save with ⌘↵",
+      "outcome": "ok",
+      "ms": 198
+    },
+    {
+      "name": "reload: comment persists + re-anchors",
+      "outcome": "ok",
+      "ms": 77
+    },
+    {
+      "name": "drawer: edit inline → persists",
+      "outcome": "ok",
+      "ms": 869
+    },
+    {
+      "name": "single delete → 5s undo restores",
+      "outcome": "ok",
+      "ms": 968
+    }
+  ],
+  "counts": {
+    "inputs": 2,
+    "clicks": 1,
+    "keys": 0,
+    "passed": 4,
+    "failed": 0
+  }
+}

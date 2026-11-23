@@ -1,0 +1,201 @@
+{
+  "product": "raval",
+  "task": "T03",
+  "repeat": 1,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T17:00:45.712Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 585,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 913,
+      "type": "click",
+      "detail": "panel [data-mode=\"measure\"]"
+    },
+    {
+      "t": 1323,
+      "type": "click",
+      "detail": "sel:#box-a"
+    },
+    {
+      "t": 1856,
+      "type": "click",
+      "detail": "sel:#box-b"
+    },
+    {
+      "t": 3113,
+      "type": "click",
+      "detail": "sel:#box-a"
+    },
+    {
+      "t": 3437,
+      "type": "click",
+      "detail": "sel:#box-b"
+    },
+    {
+      "t": 3775,
+      "type": "click",
+      "detail": "sel:#box-b"
+    },
+    {
+      "t": 4107,
+      "type": "click",
+      "detail": "sel:#box-a"
+    },
+    {
+      "t": 5364,
+      "type": "click",
+      "detail": "sel:#box-b"
+    },
+    {
+      "t": 5637,
+      "type": "click",
+      "detail": "sel:#box-a"
+    },
+    {
+      "t": 5927,
+      "type": "click",
+      "detail": "sel:#box-v1"
+    },
+    {
+      "t": 6257,
+      "type": "click",
+      "detail": "sel:#box-v2"
+    }
+  ],
+  "steps": [
+    {
+      "name": "A→B: distance label vs DOM truth 59.75",
+      "outcome": "ok",
+      "ms": 1791,
+      "detail": {
+        "displayed": "60px",
+        "truth": 59.75,
+        "displayDelta": 0.25
+      }
+    },
+    {
+      "name": "B→A reversed order: distance identical/symmetric",
+      "outcome": "ok",
+      "ms": 2251,
+      "detail": {
+        "displayed": "60px",
+        "truth": 59.75
+      }
+    },
+    {
+      "name": "vertical pair V1→V2: distance label vs truth 79.75",
+      "outcome": "ok",
+      "ms": 2146,
+      "detail": {
+        "displayed": "80px",
+        "truth": 79.75
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "ebddpkidhbebiahgfohkibpehljicgkh",
+  "groundTruth": {
+    "ab": {
+      "a": {
+        "left": 120.5,
+        "top": 140.25,
+        "right": 321,
+        "bottom": 220.5,
+        "width": 200.5,
+        "height": 80.25,
+        "docLeft": 120.5,
+        "docTop": 140.25,
+        "docRight": 321,
+        "docBottom": 220.5
+      },
+      "b": {
+        "left": 380.75,
+        "top": 190.5,
+        "right": 541,
+        "bottom": 291,
+        "width": 160.25,
+        "height": 100.5,
+        "docLeft": 380.75,
+        "docTop": 190.5,
+        "docRight": 541,
+        "docBottom": 291
+      },
+      "gapX": 59.75,
+      "gapY": 0,
+      "overlapX": 0,
+      "overlapY": 30,
+      "offsetX": 260.25,
+      "offsetY": 50.25
+    },
+    "v": {
+      "a": {
+        "left": 600,
+        "top": 120,
+        "right": 720.5,
+        "bottom": 180.25,
+        "width": 120.5,
+        "height": 60.25,
+        "docLeft": 600,
+        "docTop": 120,
+        "docRight": 720.5,
+        "docBottom": 180.25
+      },
+      "b": {
+        "left": 640,
+        "top": 260,
+        "right": 760.5,
+        "bottom": 320.25,
+        "width": 120.5,
+        "height": 60.25,
+        "docLeft": 640,
+        "docTop": 260,
+        "docRight": 760.5,
+        "docBottom": 320.25
+      },
+      "gapX": 0,
+      "gapY": 79.75,
+      "overlapX": 80.5,
+      "overlapY": 0,
+      "offsetX": 40,
+      "offsetY": 140
+    }
+  },
+  "t03ab": {
+    "labels": [
+      "160 × 101",
+      "60px"
+    ],
+    "truthGapX": 59.75
+  },
+  "t03ba": {
+    "labels": [
+      "201 × 80",
+      "60px"
+    ]
+  },
+  "t03v": {
+    "labels": [
+      "121 × 60",
+      "80px"
+    ],
+    "truthGapY": 79.75
+  },
+  "counts": {
+    "inputs": 12,
+    "clicks": 11,
+    "keys": 0,
+    "passed": 3,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T17:00:53.222Z"
+}

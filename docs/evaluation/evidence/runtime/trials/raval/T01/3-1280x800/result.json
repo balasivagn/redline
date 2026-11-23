@@ -1,0 +1,57 @@
+{
+  "product": "raval",
+  "task": "T01",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "goto fixture (dormant)",
+      "outcome": "ok",
+      "ms": 716
+    },
+    {
+      "name": "dormant: no product UI mounted",
+      "outcome": "ok",
+      "ms": 39
+    },
+    {
+      "name": "global keyboard shortcut attempt (chrome.commands)",
+      "outcome": "ok",
+      "ms": 906
+    },
+    {
+      "name": "activate via production Chrome-API path",
+      "outcome": "ok",
+      "ms": 64
+    },
+    {
+      "name": "locate tools",
+      "outcome": "ok",
+      "ms": 30
+    },
+    {
+      "name": "inspect an element (hover)",
+      "outcome": "ok",
+      "ms": 784
+    },
+    {
+      "name": "exit: deactivate",
+      "outcome": "ok",
+      "ms": 3
+    },
+    {
+      "name": "page input restored",
+      "outcome": "ok",
+      "ms": 56
+    }
+  ],
+  "counts": {
+    "inputs": 6,
+    "clicks": 1,
+    "keys": 2,
+    "passed": 8,
+    "failed": 0
+  }
+}

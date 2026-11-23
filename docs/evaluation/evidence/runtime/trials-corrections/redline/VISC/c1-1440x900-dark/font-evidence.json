@@ -1,0 +1,26 @@
+{
+  "fontsReadyStatus": "loaded",
+  "declaredFaces": [],
+  "checks": {
+    "Neue Plak Text 13px": true,
+    "Neue Plak 13px": true,
+    "JetBrains Mono 12px": true,
+    "system-ui 13px": true
+  },
+  "surfaceSelector": "redline-ui [role=toolbar]",
+  "surfaceFontFamily": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+  "surfaceFontSize": "13px",
+  "fontResources": [],
+  "runningAnimations": 0,
+  "forcedLoad": {
+    "tried": [],
+    "settled": [],
+    "after": []
+  },
+  "renderedProbe": {
+    "neuePlakTextWidth": 154.146484375,
+    "appleSystemWidth": 154.146484375,
+    "distinctFace": false,
+    "checkNow": true
+  }
+}

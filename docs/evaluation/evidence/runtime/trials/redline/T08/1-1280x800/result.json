@@ -1,0 +1,27 @@
+{
+  "product": "redline",
+  "task": "T08",
+  "repeat": 1,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "region capture: drag 300×200 → card + PNG dims vs geometry",
+      "outcome": "ok",
+      "ms": 354
+    },
+    {
+      "name": "comment screenshot: captureVisibleTab crop saved with annotation",
+      "outcome": "ok",
+      "ms": 927
+    }
+  ],
+  "counts": {
+    "inputs": 3,
+    "clicks": 0,
+    "keys": 2,
+    "passed": 2,
+    "failed": 0
+  }
+}

@@ -110,14 +110,19 @@ export function usePins(pageKey: string, host: HTMLElement | null, enabled: bool
   const listRef = useRef<Annotation[]>([]);
   const pageKeyRef = useRef(pageKey);
   pageKeyRef.current = pageKey;
+  // Only the newest ann/list may write: an older in-flight read still holds its pre-request
+  // snapshot and the page key can round-trip A→B→A while it's pending, so matching the key
+  // alone isn't enough to know its data is current.
+  const reqSeq = useRef(0);
 
   const recompute = useCallback(() => setResolved(resolveAll(listRef.current)), []);
 
   const reload = useCallback(async () => {
     const key = pageKeyRef.current;
+    const seq = ++reqSeq.current;
     try {
       const list = await rpc('ann/list', { pageKey: key });
-      if (pageKeyRef.current !== key) return;
+      if (seq !== reqSeq.current || pageKeyRef.current !== key) return;
       listRef.current = list;
       setAnnotations(list);
       setResolved(resolveAll(list));

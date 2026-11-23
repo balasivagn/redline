@@ -1,0 +1,52 @@
+{
+  "product": "redline",
+  "task": "VIS",
+  "repeat": 1,
+  "viewport": "1280x800",
+  "theme": "dark",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "dormant",
+      "outcome": "ok",
+      "ms": 731
+    },
+    {
+      "name": "toolbar/panel",
+      "outcome": "ok",
+      "ms": 28
+    },
+    {
+      "name": "hover inspect",
+      "outcome": "ok",
+      "ms": 701
+    },
+    {
+      "name": "measurement result",
+      "outcome": "ok",
+      "ms": 183
+    },
+    {
+      "name": "guides",
+      "outcome": "ok",
+      "ms": 468
+    },
+    {
+      "name": "markup/annotate",
+      "outcome": "ok",
+      "ms": 197
+    },
+    {
+      "name": "tokens + help surfaces",
+      "outcome": "ok",
+      "ms": 2888
+    }
+  ],
+  "counts": {
+    "inputs": 5,
+    "clicks": 0,
+    "keys": 4,
+    "passed": 7,
+    "failed": 0
+  }
+}

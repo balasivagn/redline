@@ -1,0 +1,37 @@
+{
+  "product": "raval",
+  "task": "T05",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "pin A→B, scroll 700: labels/highlights behavior recorded",
+      "outcome": "ok",
+      "ms": 62310
+    },
+    {
+      "name": "nested scroller: measure deep target while scrolled",
+      "outcome": "ok",
+      "ms": 370
+    },
+    {
+      "name": "fixed element pin while scrolled",
+      "outcome": "ok",
+      "ms": 373
+    },
+    {
+      "name": "layout shift: pinned measurement after DOM change",
+      "outcome": "ok",
+      "ms": 549
+    }
+  ],
+  "counts": {
+    "inputs": 6,
+    "clicks": 4,
+    "keys": 0,
+    "passed": 4,
+    "failed": 0
+  }
+}

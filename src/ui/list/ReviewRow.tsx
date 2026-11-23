@@ -85,6 +85,11 @@ export function ReviewRow(p: ReviewRowProps) {
                 📷
               </span>
             )}
+            {a.measurements && a.measurements.length > 0 && (
+              <span role="img" aria-label={`${a.measurements.length} measurement${a.measurements.length === 1 ? '' : 's'} attached`} title={`${a.measurements.length} measurement${a.measurements.length === 1 ? '' : 's'} attached`} className="shrink-0 text-xs">
+                📏{a.measurements.length}
+              </span>
+            )}
             {a.comment.source !== 'typed' && (
               <span role="img" aria-label="Dictated" title="Dictated" className="shrink-0 text-xs">
                 🎤

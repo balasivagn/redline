@@ -7,6 +7,7 @@ import { Button, Card, Field, focusRing } from './ui';
 const LABELS: Record<ShortcutName, { label: string; hint: string }> = {
   pin: { label: 'Pin mode', hint: 'Click an element to comment on it' },
   area: { label: 'Area mode', hint: 'Drag a box to comment on a region' },
+  measure: { label: 'Measure mode', hint: 'Measure gaps, offsets and regions as evidence' },
   screenshot: { label: '📷 Screenshot', hint: 'Turn screenshots on or off' },
   list: { label: 'List', hint: 'Open the comments drawer' },
   dictate: { label: 'Dictate 🎤', hint: 'Start/stop voice, also inside the comment box' },

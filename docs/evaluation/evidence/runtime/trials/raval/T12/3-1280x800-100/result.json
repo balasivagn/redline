@@ -1,0 +1,37 @@
+{
+  "product": "raval",
+  "task": "T12",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "dormant load on 100 nodes",
+      "outcome": "ok",
+      "ms": 12
+    },
+    {
+      "name": "dormant: scroll + click cost (longtasks counted)",
+      "outcome": "ok",
+      "ms": 2011
+    },
+    {
+      "name": "activate product",
+      "outcome": "ok",
+      "ms": 23
+    },
+    {
+      "name": "active: scroll + click + interference",
+      "outcome": "ok",
+      "ms": 2228
+    }
+  ],
+  "counts": {
+    "inputs": 2,
+    "clicks": 0,
+    "keys": 0,
+    "passed": 4,
+    "failed": 0
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "product": "redline",
+  "task": "T03",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T16:58:13.131Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 746,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 988,
+      "type": "hover",
+      "detail": "#box-a"
+    },
+    {
+      "t": 988,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 1038,
+      "type": "hover",
+      "detail": "#box-b"
+    },
+    {
+      "t": 1038,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 1203,
+      "type": "hover",
+      "detail": "#box-b"
+    },
+    {
+      "t": 1203,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 1254,
+      "type": "hover",
+      "detail": "#box-a"
+    },
+    {
+      "t": 1254,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 1370,
+      "type": "hover",
+      "detail": "#box-v1"
+    },
+    {
+      "t": 1370,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 1421,
+      "type": "hover",
+      "detail": "#box-v2"
+    },
+    {
+      "t": 1421,
+      "type": "key",
+      "detail": "Enter"
+    }
+  ],
+  "steps": [
+    {
+      "name": "enter Measure mode",
+      "outcome": "ok",
+      "ms": 23
+    },
+    {
+      "name": "A→B: chooser rows recorded, gap x pinned (truth 59.75)",
+      "outcome": "ok",
+      "ms": 208,
+      "detail": {
+        "options": [
+          "gap x: B.left − A.right = 59.75\nclosest",
+          "span x: B.right − A.left = 420.5",
+          "offset x: B.left − A.left = +260.25",
+          "offset x: B.right − A.right = +220",
+          "offset x: B.centerX − A.centerX = +240.13",
+          "overlap y: A.bottom − B.top = 30",
+          "span y: B.bottom − A.top = 150.75",
+          "offset y: B.top − A.top = +50.25",
+          "offset y: B.bottom − A.bottom = +70.5",
+          "offset y: B.centerY − A.centerY = +60.38"
+        ],
+        "pinned": "M1"
+      }
+    },
+    {
+      "name": "B→A reversed order: record signed output",
+      "outcome": "ok",
+      "ms": 173,
+      "detail": {
+        "options": [
+          "span x: A.right − B.left = 420.5",
+          "gap x: A.left − B.right = 59.75\nclosest",
+          "offset x: B.left − A.left = -260.25",
+          "offset x: B.right − A.right = -220",
+          "offset x: B.centerX − A.centerX = -240.13",
+          "span y: A.bottom − B.top = 150.75",
+          "overlap y: B.bottom − A.top = 30",
+          "offset y: B.top − A.top = -50.25",
+          "offset y: B.bottom − A.bottom = -70.5",
+          "offset y: B.centerY − A.centerY = -60.38"
+        ],
+        "gapLabel": "M1",
+        "pinned": "M2"
+      }
+    },
+    {
+      "name": "vertical pair V1→V2: gap y + offset x recorded (truth 79.75 / 40)",
+      "outcome": "ok",
+      "ms": 196,
+      "detail": {
+        "options": [
+          "overlap x: A.right − B.left = 80.5",
+          "span x: B.right − A.left = 160.5",
+          "offset x: B.left − A.left = +40",
+          "offset x: B.right − A.right = +40",
+          "offset x: B.centerX − A.centerX = +40",
+          "gap y: B.top − A.bottom = 79.75\nclosest",
+          "span y: B.bottom − A.top = 200.25",
+          "offset y: B.top − A.top = +140",
+          "offset y: B.bottom − A.bottom = +140",
+          "offset y: B.centerY − A.centerY = +140"
+        ],
+        "gapYPinned": true
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "groundTruth": {
+    "ab": {
+      "a": {
+        "left": 120.5,
+        "top": 140.25,
+        "right": 321,
+        "bottom": 220.5,
+        "width": 200.5,
+        "height": 80.25,
+        "docLeft": 120.5,
+        "docTop": 140.25,
+        "docRight": 321,
+        "docBottom": 220.5
+      },
+      "b": {
+        "left": 380.75,
+        "top": 190.5,
+        "right": 541,
+        "bottom": 291,
+        "width": 160.25,
+        "height": 100.5,
+        "docLeft": 380.75,
+        "docTop": 190.5,
+        "docRight": 541,
+        "docBottom": 291
+      },
+      "gapX": 59.75,
+      "gapY": 0,
+      "overlapX": 0,
+      "overlapY": 30,
+      "offsetX": 260.25,
+      "offsetY": 50.25
+    },
+    "v": {
+      "a": {
+        "left": 600,
+        "top": 120,
+        "right": 720.5,
+        "bottom": 180.25,
+        "width": 120.5,
+        "height": 60.25,
+        "docLeft": 600,
+        "docTop": 120,
+        "docRight": 720.5,
+        "docBottom": 180.25
+      },
+      "b": {
+        "left": 640,
+        "top": 260,
+        "right": 760.5,
+        "bottom": 320.25,
+        "width": 120.5,
+        "height": 60.25,
+        "docLeft": 640,
+        "docTop": 260,
+        "docRight": 760.5,
+        "docBottom": 320.25
+      },
+      "gapX": 0,
+      "gapY": 79.75,
+      "overlapX": 80.5,
+      "overlapY": 0,
+      "offsetX": 40,
+      "offsetY": 140
+    }
+  },
+  "counts": {
+    "inputs": 13,
+    "clicks": 0,
+    "keys": 6,
+    "passed": 4,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T16:58:14.652Z"
+}

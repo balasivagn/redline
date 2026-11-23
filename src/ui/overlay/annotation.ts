@@ -1,4 +1,5 @@
 import { SCHEMA, newId, type Anchor, type Annotation, type DomSnapshot, type FrameworkInfo, type PageInfo, type Rect } from '../../core/schema';
+import type { ShotGuide } from '../../core/measure/guides';
 import { captureDom, capturePage, detectFramework } from '../../core/capture';
 import { pageKeyFor } from '../../core/page-key';
 import { rpc } from '../../core/rpc';
@@ -16,6 +17,7 @@ export interface BuildArgs {
   text: string;
   source: CommentSource;
   screenshot?: Annotation['screenshot'];
+  measurements?: Annotation['measurements'];
 }
 
 /** Assemble a brand-new annotation (number 0: the background assigns the next number). */
@@ -34,6 +36,7 @@ export function buildAnnotation(a: BuildArgs): Annotation {
     meta: {},
     anchor: a.anchor,
     dom,
+    ...(a.measurements?.length ? { measurements: a.measurements } : {}),
     ...(a.screenshot ? { screenshot: a.screenshot } : {}),
   };
 }
@@ -46,23 +49,34 @@ export interface CreateArgs {
   /** Already-captured DOM facts and framework info, if the comment box has them. */
   dom?: DomSnapshot;
   framework?: FrameworkInfo | Promise<FrameworkInfo | undefined>;
+  /** Frozen page facts, captured before any async work (e.g. before a screenshot await). */
+  page?: PageInfo;
+  /** Frozen page key matching `page`; used verbatim. Derived from `page.url` when only `page` is given. */
+  pageKey?: string;
   screenshot?: Annotation['screenshot'];
+  measurements?: Annotation['measurements'];
 }
 
 /** Capture page/DOM/framework facts and build the annotation for a new comment. */
 export async function createAnnotation(args: CreateArgs): Promise<Annotation> {
+  // Page identity and DOM facts are read before the first await: an SPA navigation while the
+  // framework probe is pending must not re-stamp the comment under the new URL (it looks lost).
+  const page = args.page ?? capturePage();
+  const pageKey = args.pageKey ?? pageKeyFor(page.url);
+  const dom = args.dom ?? captureDom(args.element);
   const framework = await (args.framework ?? detectFramework(args.element));
   return buildAnnotation({
     id: newId(),
     now: new Date().toISOString(),
-    pageKey: pageKeyFor(location.href),
-    page: capturePage(),
+    pageKey,
+    page,
     anchor: args.anchor,
-    dom: args.dom ?? captureDom(args.element),
+    dom,
     framework,
     text: args.text,
     source: args.source,
     screenshot: args.screenshot,
+    measurements: args.measurements,
   });
 }
 
@@ -73,6 +87,14 @@ export function withEditedText(prev: Annotation, text: string, dictated: string[
   else if (dictated.length === 0) source = prev.comment.source === 'typed' ? 'typed' : 'mixed';
   else source = 'mixed';
   return { ...prev, comment: { text, source }, updatedAt: now };
+}
+
+/** Replace an annotation's attached measurement evidence (frozen snapshots stay untouched). */
+export function withMeasurements(prev: Annotation, measurements: Annotation['measurements'], now = new Date().toISOString()): Annotation {
+  const next = { ...prev, updatedAt: now };
+  if (measurements?.length) next.measurements = measurements;
+  else delete next.measurements;
+  return next;
 }
 
 /** Re-point an existing comment at a new element (keeps id, number, text, screenshot). */
@@ -118,14 +140,38 @@ export function withTimeout<T>(p: Promise<T>, ms: number, message: string): Prom
 }
 
 /**
+ * One capture transaction per host at a time. Concurrent captures would otherwise interleave
+ * hide → shoot → restore: the second capture could read the already-hidden state as its
+ * "previous" visibility (leaving the host hidden forever) or the first restore could unhide
+ * the host mid-capture (photographing our own UI).
+ */
+const shotChains = new WeakMap<HTMLElement, Promise<unknown>>();
+
+/**
  * Screenshot of `rect` (viewport CSS px) with our own UI hidden. Returns undefined when the rect
  * is not visible. Always restores the host's visibility.
  */
-export async function captureShot(
+export function captureShot(
   host: HTMLElement,
   rect: Rect,
   viewport = { width: window.innerWidth, height: window.innerHeight },
-): Promise<Annotation['screenshot'] | undefined> {
+  guides?: ShotGuide[],
+  transient = false,
+): Promise<(NonNullable<Annotation['screenshot']> & { dataUrl?: string }) | undefined> {
+  const run = (shotChains.get(host) ?? Promise.resolve())
+    .catch(() => undefined)
+    .then(() => captureShotOnce(host, rect, viewport, guides, transient));
+  shotChains.set(host, run);
+  return run;
+}
+
+async function captureShotOnce(
+  host: HTMLElement,
+  rect: Rect,
+  viewport: { width: number; height: number },
+  guides?: ShotGuide[],
+  transient = false,
+): Promise<(NonNullable<Annotation['screenshot']> & { dataUrl?: string }) | undefined> {
   const clipped = clampRectToViewport(rect, viewport);
   if (!clipped) return undefined;
   const prev = host.style.visibility;
@@ -145,11 +191,11 @@ export async function captureShot(
     // Give the compositor time to present the hidden state before the tab is captured.
     await new Promise<void>((r) => setTimeout(r, 60));
     const res = await withTimeout(
-      rpc('shot/capture', { rect: clipped, dpr: window.devicePixelRatio || 1 }),
+      rpc('shot/capture', { rect: clipped, dpr: window.devicePixelRatio || 1, ...(transient ? { transient: true } : {}), ...(guides?.length ? { guides } : {}), viewport }),
       SHOT_TIMEOUT_MS,
       'the screenshot took too long',
     );
-    return { shotId: res.shotId, width: res.width, height: res.height, ...(res.path ? { path: res.path } : {}) };
+    return { shotId: res.shotId, width: res.width, height: res.height, ...(res.path ? { path: res.path } : {}), ...(res.dataUrl ? { dataUrl: res.dataUrl } : {}) };
   } finally {
     host.style.visibility = prev;
     hide?.remove();

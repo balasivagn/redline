@@ -53,3 +53,71 @@
   /* WXT's shadow root contains its own <html>/<body>; set the stack there too. */
   html, body, :host > div { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 14px; line-height: 20px; }
 }
+
+/*
+ * Opt-in panel primitives (design-pass type/component rules). These are plain classes, not
+ * utilities: they apply only where an element opts in, compose with Tailwind utilities, and
+ * never restyle host-page content. px values on purpose — rem follows the page inside shadow
+ * roots. Sentence case: no uppercase transforms on labels.
+ */
+@layer components {
+  /* Bounded floating panel: dark surface, hairline, 10 px radius, consistent shadow. */
+  .rl-panel {
+    background: var(--color-rl-ink);
+    border: 1px solid var(--color-rl-line);
+    border-radius: 10px;
+    box-shadow: 0 12px 32px rgb(0 0 0 / 0.45), 0 2px 8px rgb(0 0 0 / 0.3);
+    color: var(--color-rl-text);
+    font-size: 13px;
+    line-height: 18px;
+  }
+  /* Panel heading: 14/20 semibold. */
+  .rl-panel-title {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+  }
+  /* Standard control: 28 px minimum target, 6 px radius, explicit focus ring. */
+  .rl-control {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-height: 28px;
+    padding: 0 8px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--color-rl-text);
+    font: inherit;
+    cursor: pointer;
+  }
+  .rl-control:hover:not(:disabled) { background: var(--color-rl-ink-2); }
+  .rl-control:focus-visible {
+    outline: 2px solid var(--color-rl-accent);
+    outline-offset: 1px;
+  }
+  .rl-control:disabled { cursor: not-allowed; opacity: 0.45; }
+  /* Secondary metadata: 11/16 muted. */
+  .rl-meta {
+    color: var(--color-rl-muted);
+    font-size: 11px;
+    line-height: 16px;
+  }
+  /* Technical values: 12/18 monospace, tabular numerals. */
+  .rl-data {
+    color: var(--color-rl-text);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    line-height: 18px;
+  }
+  /* Disclosure/section label: quiet semibold caption, sentence case. Defined after
+   * .rl-control so `rl-control rl-section-label` keeps control metrics but label type. */
+  .rl-section-label {
+    color: var(--color-rl-muted);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 16px;
+  }
+}

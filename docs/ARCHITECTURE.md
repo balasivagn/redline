@@ -37,7 +37,21 @@ edited/deleted/selected, copied as agent-ready Markdown or JSON with DOM context
 
 ## Storage
 - `chrome.storage.local` (+unlimitedStorage): `settings`, `page:<pageKey>` → PageRecord.
+- Standalone measurements use `measure:<pageKey>` and alignment guides use `guides:<pageKey>`;
+  content calls additive `measure/list|save` and `guides/get|set` RPCs. The background remains
+  the only storage writer. These records are separate from annotation PageRecords.
 - IndexedDB `redline/shots`: PNG blobs keyed by shotId (service worker side).
+- Standalone region PNG downloads request transient captures: pixels return directly without
+  creating an IndexedDB blob or helper file. Pen/arrow markup is session-scoped per page;
+  download composites those strokes onto the captured region. Reload clears unsaved strokes.
+- Inspector JSON (`redline/inspect/v1`) includes browser-computed styles/custom-property values,
+  readable matched rules and stylesheet-access disclosure. Declaration source ranking is
+  approximate and labeled as candidate sources (layers/containers/animation are not fully modeled).
+
+Saving persists comment text and frozen page identity before awaiting screenshots/framework
+probes. Optional enrichment uses `ann/enrich` and the repository's conditional
+`saveIfUnchanged` operation so a later edit or deletion wins. List reads reject stale responses
+with request generations, including A→B→A navigation.
 
 ## Page key
 origin + pathname (trailing slash trimmed); query/hash ignored except hash routes (`#/…`, `#!/…`).

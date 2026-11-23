@@ -1,0 +1,120 @@
+{
+  "product": "raval",
+  "task": "T08C",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "pass": "corrections",
+  "startedAt": "2026-11-05T17:25:30.254Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 602,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 945,
+      "type": "note",
+      "detail": "mode \"inspect\" already active — no click (clicking it would toggle browse)"
+    },
+    {
+      "t": 947,
+      "type": "key",
+      "detail": "KeyS"
+    }
+  ],
+  "steps": [
+    {
+      "name": "viewport capture (S): NEW completed download, exact 1280×800 PNG",
+      "outcome": "ok",
+      "ms": 291,
+      "detail": {
+        "downloadId": 1,
+        "file": "28c0e454-8a9b-4d18-9ff5-99be1b1ffb3d",
+        "png": {
+          "width": 1280,
+          "height": 800,
+          "magic": "PNG"
+        },
+        "requested": {
+          "width": 1280,
+          "height": 800
+        },
+        "exactMatch": true
+      }
+    },
+    {
+      "name": "region capture: drag 300×200 → NEW completed download, exact crop dims",
+      "outcome": "ok",
+      "ms": 482,
+      "detail": {
+        "downloadId": 2,
+        "file": "bc90b4c8-53e1-4212-98bc-f8cffd28bf30",
+        "mime": "image/png",
+        "png": {
+          "width": 300,
+          "height": 200,
+          "magic": "PNG"
+        },
+        "requested": {
+          "w": 300,
+          "h": 200
+        },
+        "exactMatch": true,
+        "delta": {
+          "w": 0,
+          "h": 0
+        }
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "ebddpkidhbebiahgfohkibpehljicgkh",
+  "t08c": {
+    "baselineIds": [],
+    "afterViewport": [
+      {
+        "id": 1,
+        "state": "complete",
+        "filename": "/var/folders/5x/126by2_90p7370883pbxkprh0000gn/T/playwright-artifacts-DCMs2v/28c0e454-8a9b-4d18-9ff5-99be1b1ffb3d",
+        "mime": "image/png",
+        "exists": true,
+        "startTime": "2026-11-05T17:25:31.256Z"
+      }
+    ],
+    "regionBaselineIds": [
+      1
+    ],
+    "afterRegion": [
+      {
+        "id": 2,
+        "state": "complete",
+        "filename": "/var/folders/5x/126by2_90p7370883pbxkprh0000gn/T/playwright-artifacts-DCMs2v/bc90b4c8-53e1-4212-98bc-f8cffd28bf30",
+        "mime": "image/png",
+        "exists": true,
+        "startTime": "2026-11-05T17:25:31.725Z"
+      },
+      {
+        "id": 1,
+        "state": "complete",
+        "filename": "/var/folders/5x/126by2_90p7370883pbxkprh0000gn/T/playwright-artifacts-DCMs2v/28c0e454-8a9b-4d18-9ff5-99be1b1ffb3d",
+        "mime": "image/png",
+        "exists": true,
+        "startTime": "2026-11-05T17:25:31.256Z"
+      }
+    ]
+  },
+  "counts": {
+    "inputs": 3,
+    "clicks": 0,
+    "keys": 1,
+    "passed": 2,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T17:25:31.973Z"
+}

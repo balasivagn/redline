@@ -1,4 +1,5 @@
 import type { Annotation, SourceLocation } from '../schema';
+import { measurementLines } from '../measure/format';
 import type { ExportOptions } from './types';
 
 export interface PageGroup {
@@ -20,6 +21,9 @@ export function groupByPage(annotations: Annotation[]): PageGroup[] {
 }
 
 export const shotPath = (a: Annotation): string => `shots/${a.number}-${a.id}.png`;
+
+/** Path of measurement i's annotated screenshot inside the export bundle. */
+export const measureShotPath = (a: Annotation, i: number): string => `shots/${a.number}-${a.id}-m${i}.png`;
 
 const INTRO =
   '> Review comments to implement. Each comment says what to change and where: ' +
@@ -216,6 +220,21 @@ function renderItem(a: Annotation, level: string, opts: { includeDom: boolean; d
     else if (a.screenshot.path) lines.push(`- screenshot: ${a.screenshot.path}`);
     else if (missing) lines.push(`- screenshot: not available (${rel})`);
     else lines.push(`- screenshot: ${rel} (in the exported .zip)`);
+  }
+  if (a.measurements?.length) {
+    const inBundle = availableShots !== undefined;
+    lines.push('- measurements:');
+    a.measurements.forEach((m, i) => {
+      let ref: string | undefined;
+      if (m.shot) {
+        const rel = measureShotPath(a, i);
+        if (inBundle) ref = availableShots.has(m.shot.shotId) ? rel : `not available (${rel})`;
+        else ref = m.shot.path ?? `${rel} (in the exported .zip)`;
+      }
+      const ml = measurementLines(m, ref);
+      lines.push(`    - ${ml[0]}`);
+      for (const l of ml.slice(1)) lines.push(`      ${l}`);
+    });
   }
   if (a.page.url.includes('?')) lines.push(`- url: ${a.page.url}`);
   if (a.tags.length > 0) lines.push(`- tags: ${a.tags.join(', ')}`);

@@ -1,0 +1,163 @@
+{
+  "product": "redline",
+  "task": "T05",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T16:59:52.150Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 606,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 840,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 890,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 967,
+      "type": "scroll",
+      "detail": "window 0→700"
+    },
+    {
+      "t": 1883,
+      "type": "hover",
+      "detail": "#fixed-chip"
+    },
+    {
+      "t": 1883,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 1923,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 1926,
+      "type": "key",
+      "detail": "Escape"
+    }
+  ],
+  "steps": [
+    {
+      "name": "pin A→B gap, scroll 700: pinned chrome stays document-anchored",
+      "outcome": "ok",
+      "ms": 737,
+      "detail": {
+        "dy": -700,
+        "historicalDocAnchored": true
+      }
+    },
+    {
+      "name": "nested scroller + measure while scrolled (live values still correct)",
+      "outcome": "ok",
+      "ms": 375,
+      "detail": {
+        "nestedScrolled": true,
+        "targetVisible": true,
+        "rect": {
+          "left": 609,
+          "top": 520.5,
+          "right": 749,
+          "bottom": 580.5,
+          "width": 140,
+          "height": 60,
+          "docLeft": 609,
+          "docTop": 671.5,
+          "docRight": 749,
+          "docBottom": 731.5
+        }
+      }
+    },
+    {
+      "name": "fixed element while scrolled: observe live vs stored semantics",
+      "outcome": "ok",
+      "ms": 50,
+      "detail": {
+        "fixedBefore": {
+          "left": 1177.625,
+          "top": 16,
+          "right": 1264,
+          "bottom": 50.5,
+          "width": 86.375,
+          "height": 34.5,
+          "docLeft": 1177.625,
+          "docTop": 167,
+          "docRight": 1264,
+          "docBottom": 201.5
+        },
+        "fixedAfter": {
+          "left": 1177.625,
+          "top": 16,
+          "right": 1264,
+          "bottom": 50.5,
+          "width": 86.375,
+          "height": 34.5,
+          "docLeft": 1177.625,
+          "docTop": 167,
+          "docRight": 1264,
+          "docBottom": 201.5
+        },
+        "chooserOptions": [
+          "span x: A.right − B.left = 801",
+          "gap x: A.left − B.right = 380.5\nclosest",
+          "offset x: B.left − A.left = -481",
+          "offset x: B.right − A.right = -700.5",
+          "offset x: B.centerX − A.centerX = -590.75",
+          "inset top: B.top − A.top = 419",
+          "inset bottom: A.bottom − B.bottom = 737",
+          "offset y: B.centerY − A.centerY = -159"
+        ]
+      }
+    },
+    {
+      "name": "layout shift: pinned measurement behavior after DOM change",
+      "outcome": "ok",
+      "ms": 440,
+      "detail": {
+        "boxAMovedTo": {
+          "left": 120.5,
+          "top": -10.75,
+          "right": 321,
+          "bottom": 69.5,
+          "width": 200.5,
+          "height": 80.25,
+          "docLeft": 120.5,
+          "docTop": 140.25,
+          "docRight": 321,
+          "docBottom": 220.5
+        },
+        "chipAfter": {
+          "x": 309.96875,
+          "y": 39.5,
+          "width": 22.0625,
+          "height": 20
+        }
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "counts": {
+    "inputs": 8,
+    "clicks": 0,
+    "keys": 5,
+    "passed": 4,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T16:59:54.519Z"
+}

@@ -1,0 +1,347 @@
+{
+  "schema": "redline/inspect/v1",
+  "capturedAt": "2026-11-05T16:46:29.106Z",
+  "url": "http://127.0.0.1:65215/fixture/t10",
+  "element": {
+    "describe": "div#d2",
+    "selector": "#d2",
+    "rect": {
+      "x": 340.5,
+      "y": 700.5,
+      "width": 100.5,
+      "height": 60
+    }
+  },
+  "computed": {
+    "display": "block",
+    "boxSizing": "border-box",
+    "width": "100.5px",
+    "height": "60px",
+    "margin": "0px",
+    "padding": "4px",
+    "borderWidth": "2px",
+    "borderStyle": "dashed",
+    "borderColor": "rgb(245, 158, 11)",
+    "borderRadius": "0px",
+    "backgroundColor": "rgb(219, 234, 254)",
+    "color": "rgb(30, 58, 138)",
+    "fontFamily": "system-ui, -apple-system, sans-serif",
+    "fontSize": "15px",
+    "fontWeight": "400",
+    "fontStyle": "normal",
+    "lineHeight": "22.5px",
+    "letterSpacing": "normal"
+  },
+  "box": {
+    "content": {
+      "width": 88.5,
+      "height": 48
+    },
+    "padding": {
+      "top": 4,
+      "right": 4,
+      "bottom": 4,
+      "left": 4
+    },
+    "border": {
+      "top": 2,
+      "right": 2,
+      "bottom": 2,
+      "left": 2
+    },
+    "margin": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    }
+  },
+  "variables": [
+    {
+      "name": "--eval-accent",
+      "resolved": "#b45309",
+      "declarations": [
+        {
+          "scope": ":root",
+          "on": "html",
+          "authored": "#b45309",
+          "important": false,
+          "source": "inline <style>",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "name": "--eval-brand",
+      "resolved": "#2563eb",
+      "declarations": [
+        {
+          "scope": ":root",
+          "on": "html",
+          "authored": "#2563eb",
+          "important": false,
+          "source": "inline <style>",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "name": "--eval-radius",
+      "resolved": "7px",
+      "declarations": [
+        {
+          "scope": ":root",
+          "on": "html",
+          "authored": "7px",
+          "important": false,
+          "source": "inline <style>",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "name": "--eval-space",
+      "resolved": "18.5px",
+      "declarations": [
+        {
+          "scope": ":root",
+          "on": "html",
+          "authored": "18.5px",
+          "important": false,
+          "source": "inline <style>",
+          "status": "candidate"
+        }
+      ]
+    }
+  ],
+  "variableSourceAccuracy": "candidate sources; layer/container/animation precedence is not fully modeled",
+  "rules": [
+    {
+      "selector": ".box",
+      "matched": ".box",
+      "conditions": [],
+      "source": "inline-style",
+      "declarations": [
+        {
+          "property": "position",
+          "value": "absolute",
+          "important": false
+        },
+        {
+          "property": "background-image",
+          "value": "initial",
+          "important": false
+        },
+        {
+          "property": "background-position-x",
+          "value": "initial",
+          "important": false
+        },
+        {
+          "property": "background-position-y",
+          "value": "initial",
+          "important": false
+        },
+        {
+          "property": "background-size",
+          "value": "initial",
+          "important": false
+        },
+        {
+          "property": "background-repeat",
+          "value": "initial",
+          "important": false
+        },
+        {
+          "property": "background-attachment",
+          "value": "initial",
+          "important": false
+        },
+        {
+          "property": "background-origin",
+          "value": "initial",
+          "important": false
+        },
+        {
+          "property": "background-clip",
+          "value": "initial",
+          "important": false
+        },
+        {
+          "property": "background-color",
+          "value": "rgb(219, 234, 254)",
+          "important": false
+        },
+        {
+          "property": "color",
+          "value": "rgb(30, 58, 138)",
+          "important": false
+        },
+        {
+          "property": "padding-top",
+          "value": "4px",
+          "important": false
+        },
+        {
+          "property": "padding-right",
+          "value": "4px",
+          "important": false
+        },
+        {
+          "property": "padding-bottom",
+          "value": "4px",
+          "important": false
+        },
+        {
+          "property": "padding-left",
+          "value": "4px",
+          "important": false
+        },
+        {
+          "property": "box-sizing",
+          "value": "border-box",
+          "important": false
+        }
+      ]
+    },
+    {
+      "selector": "#d2",
+      "matched": "#d2",
+      "conditions": [],
+      "source": "inline-style",
+      "declarations": [
+        {
+          "property": "left",
+          "value": "340.5px",
+          "important": false
+        },
+        {
+          "property": "top",
+          "value": "700.5px",
+          "important": false
+        },
+        {
+          "property": "width",
+          "value": "100.5px",
+          "important": false
+        },
+        {
+          "property": "height",
+          "value": "60px",
+          "important": false
+        }
+      ]
+    },
+    {
+      "selector": ".cross-origin-styled",
+      "matched": ".cross-origin-styled",
+      "conditions": [],
+      "source": "inline-style",
+      "declarations": [
+        {
+          "property": "border-top-width",
+          "value": "2px",
+          "important": false
+        },
+        {
+          "property": "border-right-width",
+          "value": "2px",
+          "important": false
+        },
+        {
+          "property": "border-bottom-width",
+          "value": "2px",
+          "important": false
+        },
+        {
+          "property": "border-left-width",
+          "value": "2px",
+          "important": false
+        },
+        {
+          "property": "border-top-style",
+          "value": "dashed",
+          "important": false
+        },
+        {
+          "property": "border-right-style",
+          "value": "dashed",
+          "important": false
+        },
+        {
+          "property": "border-bottom-style",
+          "value": "dashed",
+          "important": false
+        },
+        {
+          "property": "border-left-style",
+          "value": "dashed",
+          "important": false
+        },
+        {
+          "property": "border-top-color",
+          "value": "rgb(245, 158, 11)",
+          "important": false
+        },
+        {
+          "property": "border-right-color",
+          "value": "rgb(245, 158, 11)",
+          "important": false
+        },
+        {
+          "property": "border-bottom-color",
+          "value": "rgb(245, 158, 11)",
+          "important": false
+        },
+        {
+          "property": "border-left-color",
+          "value": "rgb(245, 158, 11)",
+          "important": false
+        },
+        {
+          "property": "border-image-source",
+          "value": "none",
+          "important": false
+        },
+        {
+          "property": "border-image-slice",
+          "value": "100%",
+          "important": false
+        },
+        {
+          "property": "border-image-width",
+          "value": "1",
+          "important": false
+        },
+        {
+          "property": "border-image-outset",
+          "value": "0",
+          "important": false
+        },
+        {
+          "property": "border-image-repeat",
+          "value": "stretch",
+          "important": false
+        }
+      ]
+    },
+    {
+      "selector": "html, html *",
+      "matched": "html *",
+      "conditions": [],
+      "source": "inline-style",
+      "declarations": [
+        {
+          "property": "cursor",
+          "value": "crosshair",
+          "important": true
+        }
+      ]
+    }
+  ],
+  "stylesheetAccess": {
+    "scannedSheets": 3,
+    "inaccessibleSheets": 1,
+    "truncated": false
+  }
+}

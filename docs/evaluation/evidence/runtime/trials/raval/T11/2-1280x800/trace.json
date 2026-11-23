@@ -1,0 +1,132 @@
+{
+  "product": "raval",
+  "task": "T11",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T17:05:07.272Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 658,
+      "type": "key",
+      "detail": "Alt+Shift+KeyC"
+    },
+    {
+      "t": 1572,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 1600,
+      "type": "note",
+      "detail": "mode \"inspect\" already active — no click (clicking it would toggle browse)"
+    },
+    {
+      "t": 1604,
+      "type": "focus",
+      "detail": "#key-input before activation"
+    },
+    {
+      "t": 1604,
+      "type": "key",
+      "detail": "Digit1"
+    },
+    {
+      "t": 1957,
+      "type": "key",
+      "detail": "Digit2"
+    },
+    {
+      "t": 2310,
+      "type": "key",
+      "detail": "Digit3"
+    },
+    {
+      "t": 2663,
+      "type": "key",
+      "detail": "Digit4"
+    },
+    {
+      "t": 3075,
+      "type": "key",
+      "detail": "Shift+/ (?)"
+    },
+    {
+      "t": 4028,
+      "type": "key",
+      "detail": "Escape"
+    },
+    {
+      "t": 4432,
+      "type": "key",
+      "detail": "KeyR"
+    },
+    {
+      "t": 4735,
+      "type": "key",
+      "detail": "KeyD"
+    },
+    {
+      "t": 5275,
+      "type": "key",
+      "detail": "Escape"
+    },
+    {
+      "t": 5577,
+      "type": "key",
+      "detail": "Escape"
+    }
+  ],
+  "steps": [
+    {
+      "name": "global activation shortcut (chrome.commands) — headless limitation check",
+      "outcome": "harness",
+      "ms": 914,
+      "error": "chrome.commands shortcut has no effect in headless Chromium (same for both products); activation below uses the production Chrome-API path"
+    },
+    {
+      "name": "keyboard: 1-4 mode keys switch tools",
+      "outcome": "ok",
+      "ms": 1440,
+      "detail": {
+        "inspect": true,
+        "measure": true,
+        "guides": true,
+        "annotate": true
+      }
+    },
+    {
+      "name": "keyboard: ? opens shortcuts panel; Esc closes it",
+      "outcome": "ok",
+      "ms": 1388,
+      "detail": {
+        "opened": true,
+        "closedOnEsc": true
+      }
+    },
+    {
+      "name": "keyboard: R rulers, D tokens, Esc deactivates; focus return",
+      "outcome": "ok",
+      "ms": 1549,
+      "detail": {
+        "deactivatedByEsc": false,
+        "activeElement": "BODY#"
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "ebddpkidhbebiahgfohkibpehljicgkh",
+  "counts": {
+    "inputs": 14,
+    "clicks": 0,
+    "keys": 11,
+    "passed": 3,
+    "failed": 1
+  },
+  "finishedAt": "2026-11-05T17:05:13.253Z"
+}

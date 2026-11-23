@@ -1,0 +1,72 @@
+{
+  "product": "raval",
+  "task": "T10",
+  "repeat": 1,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T17:14:16.758Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 806,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 1131,
+      "type": "note",
+      "detail": "mode \"inspect\" already active — no click (clicking it would toggle browse)"
+    },
+    {
+      "t": 1139,
+      "type": "key",
+      "detail": "KeyD"
+    }
+  ],
+  "steps": [
+    {
+      "name": "D opens design token panel: tokens collected",
+      "outcome": "ok",
+      "ms": 1075,
+      "detail": {
+        "evalBrandFound": true
+      }
+    },
+    {
+      "name": "Export → design-tokens.json download parses; declared values present",
+      "outcome": "harness",
+      "ms": 25120,
+      "error": "export ran (toast: \"Exported tokens.json\") but the blob download is not observable in headless Chromium"
+    },
+    {
+      "name": "inaccessible stylesheet disclosure",
+      "outcome": "ok",
+      "ms": 4,
+      "detail": {
+        "discloses": false,
+        "snippet": "←\nDesign Tokens\n4\nExport\nAll\nColor\nSpace\nFont\nOther\n--eval-accent\n#b45309\n--eval-brand\n#2563eb\n--eval-radius\n7px\n--eval-space\n18.5px"
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "ebddpkidhbebiahgfohkibpehljicgkh",
+  "groundTruth": {
+    "tokens": {
+      "brand": "#2563eb",
+      "space": "18.5px",
+      "d2outline": "dotted"
+    }
+  },
+  "counts": {
+    "inputs": 3,
+    "clicks": 0,
+    "keys": 1,
+    "passed": 2,
+    "failed": 1
+  },
+  "finishedAt": "2026-11-05T17:14:44.096Z"
+}

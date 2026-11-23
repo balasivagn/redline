@@ -1,0 +1,89 @@
+{
+  "product": "raval",
+  "task": "T09",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T17:04:43.036Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 604,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 944,
+      "type": "click",
+      "detail": "panel [data-mode=\"annotate\"]"
+    },
+    {
+      "t": 1199,
+      "type": "key",
+      "detail": "KeyN"
+    },
+    {
+      "t": 2167,
+      "type": "key",
+      "detail": "Escape"
+    },
+    {
+      "t": 3380,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 3408,
+      "type": "note",
+      "detail": "mode \"annotate\" already active — no click (clicking it would toggle browse)"
+    },
+    {
+      "t": 4033,
+      "type": "key",
+      "detail": "KeyN"
+    },
+    {
+      "t": 4507,
+      "type": "key",
+      "detail": "Meta+z"
+    }
+  ],
+  "steps": [
+    {
+      "name": "annotate: note tool → click → type → commit",
+      "outcome": "ok",
+      "ms": 967
+    },
+    {
+      "name": "note survives Esc-to-browse but is session-scoped (no reload persistence)",
+      "outcome": "ok",
+      "ms": 1867,
+      "detail": {
+        "annotationStorageKeys": [],
+        "note": "annotations are session-scoped (nothing persisted under raval_* except guides/settings/color/panel pos)"
+      }
+    },
+    {
+      "name": "edit/delete via click on note (record behavior)",
+      "outcome": "ok",
+      "ms": 1043,
+      "detail": {
+        "note": "undo pressed; canvas state in screenshot"
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "ebddpkidhbebiahgfohkibpehljicgkh",
+  "counts": {
+    "inputs": 8,
+    "clicks": 1,
+    "keys": 4,
+    "passed": 3,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T17:04:48.112Z"
+}

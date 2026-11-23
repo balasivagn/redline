@@ -1,0 +1,102 @@
+{
+  "product": "raval",
+  "task": "VIS",
+  "repeat": 1,
+  "viewport": "1440x900",
+  "theme": "light",
+  "startedAt": "2026-11-05T17:08:08.310Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 1328,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 1363,
+      "type": "note",
+      "detail": "mode \"inspect\" already active — no click (clicking it would toggle browse)"
+    },
+    {
+      "t": 2109,
+      "type": "key",
+      "detail": "Digit2"
+    },
+    {
+      "t": 3793,
+      "type": "key",
+      "detail": "Digit3"
+    },
+    {
+      "t": 4428,
+      "type": "key",
+      "detail": "Digit4"
+    },
+    {
+      "t": 4429,
+      "type": "key",
+      "detail": "KeyA"
+    },
+    {
+      "t": 4979,
+      "type": "key",
+      "detail": "KeyD"
+    },
+    {
+      "t": 5809,
+      "type": "key",
+      "detail": "Escape"
+    }
+  ],
+  "steps": [
+    {
+      "name": "dormant",
+      "outcome": "ok",
+      "ms": 735
+    },
+    {
+      "name": "toolbar/panel",
+      "outcome": "ok",
+      "ms": 30
+    },
+    {
+      "name": "hover inspect",
+      "outcome": "ok",
+      "ms": 715
+    },
+    {
+      "name": "measurement result",
+      "outcome": "ok",
+      "ms": 1684
+    },
+    {
+      "name": "guides",
+      "outcome": "ok",
+      "ms": 635
+    },
+    {
+      "name": "markup/annotate",
+      "outcome": "ok",
+      "ms": 551
+    },
+    {
+      "name": "tokens + help surfaces",
+      "outcome": "ok",
+      "ms": 1572
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "ebddpkidhbebiahgfohkibpehljicgkh",
+  "counts": {
+    "inputs": 8,
+    "clicks": 0,
+    "keys": 6,
+    "passed": 7,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T17:08:14.861Z"
+}

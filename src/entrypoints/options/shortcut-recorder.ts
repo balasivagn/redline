@@ -47,7 +47,7 @@ export function normalizeShortcut(shortcut: string): string {
 }
 
 export type ShortcutName = keyof Shortcuts;
-export const SHORTCUT_NAMES: ShortcutName[] = ['pin', 'area', 'screenshot', 'list', 'dictate'];
+export const SHORTCUT_NAMES: ShortcutName[] = ['pin', 'area', 'measure', 'screenshot', 'list', 'dictate'];
 
 /** For each shortcut, the other shortcuts that use the same combination. */
 export function findConflicts(shortcuts: Shortcuts): Partial<Record<ShortcutName, ShortcutName[]>> {

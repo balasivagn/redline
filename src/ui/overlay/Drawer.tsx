@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { Annotation } from '../../core/schema';
+import { rpc } from '../../core/rpc';
 import { ReviewList } from '../list/ReviewList';
 import { CloseIcon } from './icons';
 import { DRAWER_WIDTH } from './Pill';
@@ -19,9 +20,16 @@ interface Props {
 export function Drawer({ open, pageKey, count, detachedIds, onClose, onFocus, onRepin, onEditInPage }: Props) {
   // Mount the list on first open and keep it so reopening is instant.
   const [everOpened, setEverOpened] = useState(open);
+  const [pageCount, setPageCount] = useState(0);
   useEffect(() => {
     if (open) setEverOpened(true);
   }, [open]);
+  useEffect(() => {
+    if (!open) return;
+    rpc('ann/listAll', {})
+      .then((s) => setPageCount(s.length))
+      .catch(() => {});
+  }, [open, count]);
 
   return (
     <aside
@@ -66,6 +74,15 @@ export function Drawer({ open, pageKey, count, detachedIds, onClose, onFocus, on
           />
         )}
       </div>
+      {pageCount > 0 && (
+        <button
+          type="button"
+          onClick={() => rpc('open/reviews', {}).catch(() => {})}
+          className="border-t border-rl-line px-4 py-2.5 text-left text-xs font-medium text-rl-muted transition-colors hover:bg-rl-ink-2 hover:text-rl-text focus-visible:outline-2 focus-visible:outline-rl-accent-2"
+        >
+          All pages ({pageCount}) →
+        </button>
+      )}
     </aside>
   );
 }

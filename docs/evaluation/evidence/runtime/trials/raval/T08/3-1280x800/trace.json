@@ -1,0 +1,76 @@
+{
+  "product": "raval",
+  "task": "T08",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T17:07:00.738Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 600,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 929,
+      "type": "note",
+      "detail": "mode \"inspect\" already active — no click (clicking it would toggle browse)"
+    },
+    {
+      "t": 937,
+      "type": "key",
+      "detail": "KeyS"
+    }
+  ],
+  "steps": [
+    {
+      "name": "S captures viewport → downloaded PNG vs viewport geometry",
+      "outcome": "ok",
+      "ms": 361,
+      "detail": {
+        "png": {
+          "width": 1280,
+          "height": 800,
+          "magic": "PNG"
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "fidelity": true
+      }
+    },
+    {
+      "name": "region capture: drag rect → cropped PNG vs drag geometry",
+      "outcome": "ok",
+      "ms": 223,
+      "detail": {
+        "file": "raval-region.png",
+        "png": {
+          "width": 1280,
+          "height": 800,
+          "magic": "PNG"
+        },
+        "region": {
+          "w": 300,
+          "h": 200
+        }
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "ebddpkidhbebiahgfohkibpehljicgkh",
+  "counts": {
+    "inputs": 3,
+    "clicks": 0,
+    "keys": 1,
+    "passed": 2,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T17:07:02.259Z"
+}

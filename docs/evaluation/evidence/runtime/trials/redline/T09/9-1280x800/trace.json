@@ -1,0 +1,57 @@
+{
+  "product": "redline",
+  "task": "T09",
+  "repeat": 9,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T16:46:24.594Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 626,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 1069,
+      "type": "click",
+      "detail": "pill"
+    }
+  ],
+  "steps": [
+    {
+      "name": "pin comment on #type-h, save with ⌘↵",
+      "outcome": "ok",
+      "ms": 202
+    },
+    {
+      "name": "reload: comment persists + re-anchors",
+      "outcome": "ok",
+      "ms": 75
+    },
+    {
+      "name": "drawer: edit inline → persists",
+      "outcome": "ok",
+      "ms": 887
+    },
+    {
+      "name": "single delete → 5s undo restores",
+      "outcome": "ok",
+      "ms": 965
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "counts": {
+    "inputs": 2,
+    "clicks": 1,
+    "keys": 0,
+    "passed": 4,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T16:46:27.514Z"
+}

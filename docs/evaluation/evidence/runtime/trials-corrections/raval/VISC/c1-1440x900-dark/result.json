@@ -1,0 +1,126 @@
+{
+  "product": "raval",
+  "task": "VISC",
+  "repeat": 1,
+  "viewport": "1440x900",
+  "theme": "dark",
+  "pass": "corrections",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "dormant (fonts.ready + settled)",
+      "outcome": "ok",
+      "ms": 741
+    },
+    {
+      "name": "toolbar/panel — REST state (pointer parked at neutral, settled)",
+      "outcome": "ok",
+      "ms": 1243,
+      "detail": {
+        "opacity": "1",
+        "filter": "none",
+        "animations": [
+          "finished"
+        ]
+      }
+    },
+    {
+      "name": "toolbar/panel — HOVER state (pointer over surface)",
+      "outcome": "ok",
+      "ms": 664,
+      "detail": {
+        "opacity": "1",
+        "filter": "none",
+        "animations": [
+          "finished"
+        ]
+      }
+    },
+    {
+      "name": "runtime font evidence",
+      "outcome": "ok",
+      "ms": 336,
+      "detail": {
+        "facesDeclared": [
+          {
+            "family": "Neue Plak Text",
+            "status": "unloaded",
+            "weight": "300"
+          },
+          {
+            "family": "Neue Plak Text",
+            "status": "unloaded",
+            "weight": "400"
+          },
+          {
+            "family": "Neue Plak Text",
+            "status": "unloaded",
+            "weight": "600"
+          },
+          {
+            "family": "Neue Plak Text",
+            "status": "unloaded",
+            "weight": "700"
+          }
+        ],
+        "facesLoadedAtCapture": [],
+        "forcedLoad": {
+          "tried": [
+            "Neue Plak Text/300",
+            "Neue Plak Text/400",
+            "Neue Plak Text/600",
+            "Neue Plak Text/700"
+          ],
+          "settled": [
+            "Neue Plak Text/300:ok",
+            "Neue Plak Text/400:ok",
+            "Neue Plak Text/600:ok",
+            "Neue Plak Text/700:ok"
+          ],
+          "after": [
+            {
+              "family": "Neue Plak Text",
+              "weight": "300",
+              "status": "loaded"
+            },
+            {
+              "family": "Neue Plak Text",
+              "weight": "400",
+              "status": "loaded"
+            },
+            {
+              "family": "Neue Plak Text",
+              "weight": "600",
+              "status": "loaded"
+            },
+            {
+              "family": "Neue Plak Text",
+              "weight": "700",
+              "status": "loaded"
+            }
+          ]
+        },
+        "renderedProbe": {
+          "neuePlakTextWidth": 165.1387939453125,
+          "appleSystemWidth": 154.146484375,
+          "distinctFace": true,
+          "checkNow": true
+        },
+        "surfaceFont": "\"Neue Plak Text\", -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "fontResourcesSeen": 0
+      }
+    },
+    {
+      "name": "hover inspect (unchanged VIS surface, for pairing)",
+      "outcome": "ok",
+      "ms": 666
+    }
+  ],
+  "counts": {
+    "inputs": 5,
+    "clicks": 0,
+    "keys": 0,
+    "passed": 5,
+    "failed": 0
+  }
+}

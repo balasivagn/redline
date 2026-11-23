@@ -1,0 +1,319 @@
+{
+  "product": "redline",
+  "task": "T04",
+  "repeat": 9,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T16:37:55.234Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 609,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 887,
+      "type": "hover",
+      "detail": "#ov-a"
+    },
+    {
+      "t": 887,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 937,
+      "type": "hover",
+      "detail": "#ov-b"
+    },
+    {
+      "t": 937,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 1486,
+      "type": "hover",
+      "detail": "#outer"
+    },
+    {
+      "t": 1486,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 1538,
+      "type": "hover",
+      "detail": "#inner"
+    },
+    {
+      "t": 1538,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 2069,
+      "type": "hover",
+      "detail": "#t1"
+    },
+    {
+      "t": 2069,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 2122,
+      "type": "hover",
+      "detail": "#t2"
+    },
+    {
+      "t": 2122,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 2670,
+      "type": "hover",
+      "detail": "#d1"
+    },
+    {
+      "t": 2670,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 2720,
+      "type": "hover",
+      "detail": "#d2"
+    },
+    {
+      "t": 2720,
+      "type": "key",
+      "detail": "Enter"
+    }
+  ],
+  "steps": [
+    {
+      "name": "enter Measure mode",
+      "outcome": "ok",
+      "ms": 42
+    },
+    {
+      "name": "overlap: #ov-a → #ov-b chooser semantics",
+      "outcome": "ok",
+      "ms": 594,
+      "detail": {
+        "options": [
+          "overlap x: A.right − B.left = 60.5",
+          "span x: B.right − A.left = 220.5",
+          "offset x: B.left − A.left = +80",
+          "offset x: B.right − A.right = +80",
+          "offset x: B.centerX − A.centerX = +80",
+          "overlap y: A.bottom − B.top = 60",
+          "span y: B.bottom − A.top = 140",
+          "offset y: B.top − A.top = +40\nclosest",
+          "offset y: B.bottom − A.bottom = +40",
+          "offset y: B.centerY − A.centerY = +40"
+        ]
+      }
+    },
+    {
+      "name": "containment: #outer → #inner chooser semantics",
+      "outcome": "ok",
+      "ms": 595,
+      "detail": {
+        "options": [
+          "inset left: B.left − A.left = 24\nclosest",
+          "inset right: A.right − B.right = 76",
+          "offset x: B.centerX − A.centerX = -26",
+          "inset top: B.top − A.top = 24",
+          "inset bottom: A.bottom − B.bottom = 76",
+          "offset y: B.centerY − A.centerY = -26"
+        ]
+      }
+    },
+    {
+      "name": "touching: #t1 → #t2 chooser semantics",
+      "outcome": "ok",
+      "ms": 586,
+      "detail": {
+        "options": [
+          "gap x: B.left − A.right = 0",
+          "span x: B.right − A.left = 200",
+          "offset x: B.left − A.left = +100",
+          "offset x: B.right − A.right = +100",
+          "offset x: B.centerX − A.centerX = +100",
+          "inset top: B.top − A.top = 0\nclosest",
+          "inset bottom: A.bottom − B.bottom = 0",
+          "offset y: B.centerY − A.centerY = 0"
+        ]
+      }
+    },
+    {
+      "name": "diagonal: #d1 → #d2 chooser semantics",
+      "outcome": "ok",
+      "ms": 597,
+      "detail": {
+        "options": [
+          "gap x: B.left − A.right = 120\nclosest",
+          "span x: B.right − A.left = 321",
+          "offset x: B.left − A.left = +220.5",
+          "offset x: B.right − A.right = +220.5",
+          "offset x: B.centerX − A.centerX = +220.5",
+          "gap y: B.top − A.bottom = 60.5",
+          "span y: B.bottom − A.top = 180.5",
+          "offset y: B.top − A.top = +120.5",
+          "offset y: B.bottom − A.bottom = +120.5",
+          "offset y: B.centerY − A.centerY = +120.5"
+        ]
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "groundTruth": {
+    "t04": {
+      "overlap": {
+        "a": {
+          "left": 880,
+          "top": 140,
+          "right": 1020.5,
+          "bottom": 240,
+          "width": 140.5,
+          "height": 100,
+          "docLeft": 880,
+          "docTop": 140,
+          "docRight": 1020.5,
+          "docBottom": 240
+        },
+        "b": {
+          "left": 960,
+          "top": 180,
+          "right": 1100.5,
+          "bottom": 280,
+          "width": 140.5,
+          "height": 100,
+          "docLeft": 960,
+          "docTop": 180,
+          "docRight": 1100.5,
+          "docBottom": 280
+        },
+        "gapX": 0,
+        "gapY": 0,
+        "overlapX": 60.5,
+        "overlapY": 60,
+        "offsetX": 80,
+        "offsetY": 40
+      },
+      "containment": {
+        "a": {
+          "left": 880,
+          "top": 340,
+          "right": 1080,
+          "bottom": 500,
+          "width": 200,
+          "height": 160,
+          "docLeft": 880,
+          "docTop": 340,
+          "docRight": 1080,
+          "docBottom": 500
+        },
+        "b": {
+          "left": 904,
+          "top": 364,
+          "right": 1004,
+          "bottom": 424,
+          "width": 100,
+          "height": 60,
+          "docLeft": 904,
+          "docTop": 364,
+          "docRight": 1004,
+          "docBottom": 424
+        },
+        "gapX": 0,
+        "gapY": 0,
+        "overlapX": 100,
+        "overlapY": 60,
+        "offsetX": 24,
+        "offsetY": 24
+      },
+      "touching": {
+        "a": {
+          "left": 120,
+          "top": 460,
+          "right": 220,
+          "bottom": 520,
+          "width": 100,
+          "height": 60,
+          "docLeft": 120,
+          "docTop": 460,
+          "docRight": 220,
+          "docBottom": 520
+        },
+        "b": {
+          "left": 220,
+          "top": 460,
+          "right": 320,
+          "bottom": 520,
+          "width": 100,
+          "height": 60,
+          "docLeft": 220,
+          "docTop": 460,
+          "docRight": 320,
+          "docBottom": 520
+        },
+        "gapX": 0,
+        "gapY": 0,
+        "overlapX": 0,
+        "overlapY": 60,
+        "offsetX": 100,
+        "offsetY": 0
+      },
+      "diagonal": {
+        "a": {
+          "left": 120,
+          "top": 580,
+          "right": 220.5,
+          "bottom": 640,
+          "width": 100.5,
+          "height": 60,
+          "docLeft": 120,
+          "docTop": 580,
+          "docRight": 220.5,
+          "docBottom": 640
+        },
+        "b": {
+          "left": 340.5,
+          "top": 700.5,
+          "right": 441,
+          "bottom": 760.5,
+          "width": 100.5,
+          "height": 60,
+          "docLeft": 340.5,
+          "docTop": 700.5,
+          "docRight": 441,
+          "docBottom": 760.5
+        },
+        "gapX": 120,
+        "gapY": 60.5,
+        "overlapX": 0,
+        "overlapY": 0,
+        "offsetX": 220.5,
+        "offsetY": 120.5
+      }
+    }
+  },
+  "counts": {
+    "inputs": 17,
+    "clicks": 0,
+    "keys": 8,
+    "passed": 5,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T16:37:58.449Z"
+}

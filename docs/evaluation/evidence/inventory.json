@@ -1,0 +1,1965 @@
+{
+  "schemaVersion": "redline-raval-inventory/v1",
+  "frozenAt": "2026-11-06",
+  "protocol": {
+    "path": "docs/evaluation/METHOD.md",
+    "version": "v1",
+    "relevantMethodTasks": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12"
+    ]
+  },
+  "sourceSnapshot": {
+    "redline": {
+      "root": "/Users/balasivagnanam/Codes/personal-projects/redline",
+      "head": "5504b5cd2ae1e9ec896abc90d85d3f7d233ee0a2",
+      "workingTreeDirty": true,
+      "readMode": "current local working tree; preserve pre-existing changes"
+    },
+    "raval": {
+      "root": "/Users/balasivagnanam/Codes/github-downloaded-projects/raval",
+      "head": "3cf9e30756b0acb2ce3c2ea8d93273dc1a03f74b",
+      "workingTreeDirty": false,
+      "readMode": "read-only"
+    }
+  },
+  "presenceSemantics": {
+    "documented": "A README, architecture note, wireframe, product help, or store listing describes the capability.",
+    "implementedInSource": "The reviewed local source contains a corresponding UI or code path; this is not proof that it functions at runtime.",
+    "notFoundInReviewedScope": "No corresponding claim or source path was found in the reviewed local scope; this is not a runtime assertion about another build/version.",
+    "partial": "Only part of the described user goal or a different workflow/output is present in the reviewed evidence.",
+    "runtimeVerification": "Every row is not evaluated; no new runtime evidence was collected."
+  },
+  "frozenCoreSet": [
+    {
+      "id": "F01",
+      "userGoal": "Activate the extension, locate tools, switch modes, exit, and restore page input.",
+      "feature": "Activation and in-page mode navigation.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "README/architecture describe click or global-command activation and a collapsed pill; mode and page interception code is present."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "README documents icon/global-command activation and four modes; manifest/background and content script contain the activation/mode paths."
+      },
+      "sharedUniqueFlags": {
+        "classification": "shared",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "Both expose browser activation and in-page modes; visual/control layouts differ."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "docs/ARCHITECTURE.md",
+            "lines": "18-34",
+            "kind": "documentation",
+            "fact": "Describes collapsed pill, toolbar, mode surfaces and dormant-until-enabled injection."
+          },
+          {
+            "path": "src/ui/overlay/Overlay.tsx",
+            "lines": "95-102",
+            "kind": "source",
+            "fact": "Overlay listens for background open/toggle events."
+          },
+          {
+            "path": "wxt.config.ts",
+            "lines": "37-51",
+            "kind": "source",
+            "fact": "Declares the action and global toggle-redline command."
+          }
+        ],
+        "raval": [
+          {
+            "path": "README.md",
+            "lines": "20-35,106-118",
+            "kind": "documentation",
+            "fact": "Documents Alt/Option+Shift+C activation, four modes and shortcut reference."
+          },
+          {
+            "path": "apps/extension/manifest.json",
+            "lines": "16-24,52-59",
+            "kind": "source",
+            "fact": "Declares an action without a popup and the toggle-raval command."
+          },
+          {
+            "path": "apps/extension/src/content/index.ts",
+            "lines": "113-150,304-322",
+            "kind": "source",
+            "fact": "Activates and dispatches inspect/measure/guides/annotate/browse modes and keyboard shortcuts."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T01", "T11"]
+    },
+    {
+      "id": "F02",
+      "userGoal": "Identify a page element and inspect its dimensions and nearby context.",
+      "feature": "Element hit/hover inspection and dimension label.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Pin and measurement surfaces identify hovered elements; measurement inspection exposes an element card."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Inspect mode hovers dimensions and opens clicked element details."
+      },
+      "sharedUniqueFlags": {
+        "classification": "shared",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "Both expose element dimensions; Redline's inspection is surfaced through pin/measure flows while Raval has a named Inspect mode."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "docs/WIREFRAMES.md",
+            "lines": "25-39,49-69",
+            "kind": "documentation",
+            "fact": "W3/W4 describe hover target label, dimensions and comment target context."
+          },
+          {
+            "path": "src/ui/overlay/measure/MeasureLayer.tsx",
+            "lines": "117-122,564-605",
+            "kind": "source",
+            "fact": "Measurement mode documents hover inspection and renders an inspector card for a selected element."
+          },
+          {
+            "path": "src/ui/overlay/inspect/InspectCard.tsx",
+            "lines": "233-262",
+            "kind": "source",
+            "fact": "Inspector shows a target description and dimensions."
+          }
+        ],
+        "raval": [
+          {
+            "path": "README.md",
+            "lines": "28-35",
+            "kind": "documentation",
+            "fact": "Lists Inspect mode and hover width x height label."
+          },
+          {
+            "path": "apps/extension/src/content/modes/inspect.ts",
+            "lines": "2-4,823-838,914-926",
+            "kind": "source",
+            "fact": "Implements hover target sizing and click-to-open element/word details."
+          },
+          {
+            "path": "apps/extension/src/content/detector.ts",
+            "lines": "38-46",
+            "kind": "source",
+            "fact": "Reads element viewport bounds and computed box model."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T01", "T02"]
+    },
+    {
+      "id": "F03",
+      "userGoal": "Inspect typography, colors and box values, then copy a value or CSS.",
+      "feature": "Computed style inspection and value/CSS copy.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Element inspector data includes computed font, colors, border, box model and layout; selected values and JSON are copyable."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Inspect panel exposes typography, colors in multiple formats, box values and copy actions."
+      },
+      "sharedUniqueFlags": {
+        "classification": "shared",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "Both inspect browser-computed values; displayed fields, presentation and CSS export scope differ."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/inspect/inspect.ts",
+            "lines": "17-49,75-112,165-180",
+            "kind": "source",
+            "fact": "Captures computed typography/color/box/layout facts and constructs a CSS declaration block."
+          },
+          {
+            "path": "src/ui/overlay/inspect/InspectCard.tsx",
+            "lines": "265-304,309-341",
+            "kind": "source",
+            "fact": "Renders typography, foreground/background colors, border/box values and copyable variable entries."
+          },
+          {
+            "path": "docs/ARCHITECTURE.md",
+            "lines": "62-64",
+            "kind": "documentation",
+            "fact": "Describes Inspector JSON values, matched rules and stylesheet-access disclosure."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/modes/inspect.ts",
+            "lines": "478-564,642-743",
+            "kind": "source",
+            "fact": "Builds typography/color/box sections, computes style values and supports Copy CSS."
+          },
+          {
+            "path": "apps/extension/src/content/modes/inspect.ts",
+            "lines": "414-453",
+            "kind": "source",
+            "fact": "Color rows expose swatches/value text and copy on click."
+          },
+          {
+            "path": "docs/CHROME_WEB_STORE_LISTING.md",
+            "lines": "50-52",
+            "kind": "documentation",
+            "fact": "Claims font, size, weight, line-height, colors, margins, padding, border and radius inspection."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T02"]
+    },
+    {
+      "id": "F04",
+      "userGoal": "See box spacing and the gaps between layout children.",
+      "feature": "Box-model / spacing overlay and flex-grid gap inspection.",
+      "redlinePresence": {
+        "documentation": "partially documented",
+        "implementedInSource": "yes",
+        "notes": "Inspector shows box-model values and layout facts; source renders measured gap bands. It is not the same dedicated spacing overlay workflow as Raval."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Inspect spacing overlay visualizes margin, padding and flex/grid child gaps."
+      },
+      "sharedUniqueFlags": {
+        "classification": "partial_shared",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "Compare visual bands and gap semantics, not only a textual box summary."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/inspect/inspect.ts",
+            "lines": "17-49,75-112",
+            "kind": "source",
+            "fact": "Captures box model and flex/grid layout facts."
+          },
+          {
+            "path": "src/ui/overlay/inspect/InspectCard.tsx",
+            "lines": "231,290-300",
+            "kind": "source",
+            "fact": "Renders measured inter-child gap bands and box-model values."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/spacing.ts",
+            "lines": "1-9,82-149,188-205",
+            "kind": "source",
+            "fact": "Reads and draws margin/padding bands and flex/grid child gaps."
+          },
+          {
+            "path": "apps/extension/src/content/modes/inspect.ts",
+            "lines": "62-63,900-904",
+            "kind": "source",
+            "fact": "Spacing is tied to the selected target and can be shown with its highlight."
+          },
+          {
+            "path": "README.md",
+            "lines": "30-35",
+            "kind": "documentation",
+            "fact": "Lists the box-model overlay."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T02", "T04"]
+    },
+    {
+      "id": "F05",
+      "userGoal": "Find design-token/custom-property values and copy or export them.",
+      "feature": "CSS custom-property/token discovery and output.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Inspects variables and matched declarations for a selected element; JSON inspection includes variable/rule scans. This is not a global page token browser."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Scans page CSS custom properties, filters/copies values and downloads JSON; cross-origin sheet access is best-effort."
+      },
+      "sharedUniqueFlags": {
+        "classification": "partial_shared",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "Both expose CSS custom-property values, but Redline scopes to an inspected element and Raval lists page-level tokens; keep their scopes distinct in T10."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/inspect/InspectCard.tsx",
+            "lines": "310-341,346-385",
+            "kind": "source",
+            "fact": "Shows resolved custom-property values, declaration candidates, matched rules and inaccessible-sheet notice."
+          },
+          {
+            "path": "src/core/inspect/variables.ts",
+            "lines": "1-80",
+            "kind": "source",
+            "fact": "Implements custom-property scanning and sheet-access results."
+          },
+          {
+            "path": "docs/ARCHITECTURE.md",
+            "lines": "62-64",
+            "kind": "documentation",
+            "fact": "Documents inspector JSON and approximate declaration-source ranking."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/panel.ts",
+            "lines": "311-359,362-373,567-600,748-798",
+            "kind": "source",
+            "fact": "Extracts/classifies stylesheet and root/body computed custom properties; renders filters, copy and JSON download."
+          },
+          {
+            "path": "docs/CHROME_WEB_STORE_LISTING.md",
+            "lines": "62-65",
+            "kind": "documentation",
+            "fact": "Claims page CSS custom-property list and JSON export."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T10"]
+    },
+    {
+      "id": "F06",
+      "userGoal": "Measure the spatial relation between selected elements.",
+      "feature": "Element-pair measurement and displayed distances.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Element submode selects two targets and proposes edge relations; measurements can be pinned to a session/page store."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Clicking 2-5 elements creates a chain of nearest-edge distances; pins are removed by clicking again."
+      },
+      "sharedUniqueFlags": {
+        "classification": "shared",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "Use the matched element-pair task; compare Redline's selectable relations and Raval's consecutive pin chain separately."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/measure/MeasureLayer.tsx",
+            "lines": "59-115,117-122,292-373",
+            "kind": "source",
+            "fact": "Selects an element pair, derives relation candidates and previews/pins a selected edge relation."
+          },
+          {
+            "path": "src/core/measure/schema.ts",
+            "lines": "1-120",
+            "kind": "source",
+            "fact": "Defines persisted measurement targets and outputs."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/modes/measure.ts",
+            "lines": "1-21,202-235,270-288,349-386",
+            "kind": "source",
+            "fact": "Implements 2-5 element pinning, consecutive pair distance geometry and labels."
+          },
+          {
+            "path": "README.md",
+            "lines": "30-32",
+            "kind": "documentation",
+            "fact": "Describes measuring the closest-edge distance between two elements."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T03"]
+    },
+    {
+      "id": "F07",
+      "userGoal": "Distinguish gaps, touching, overlap and alignment relations rather than reporting an unlabeled delta.",
+      "feature": "Pairwise geometry semantics for overlap/containment/touching/diagonal cases.",
+      "redlinePresence": {
+        "documentation": "partially documented",
+        "implementedInSource": "yes",
+        "notes": "Relation candidate code represents directional gaps and signed offsets; exact output truth must be checked against fixture ground truth."
+      },
+      "ravalPresence": {
+        "documentation": "partially documented",
+        "implementedInSource": "yes",
+        "notes": "Distance code selects closest edges and returns non-negative horizontal/vertical gaps; source handles overlap by choosing a minimum edge relation."
+      },
+      "sharedUniqueFlags": {
+        "classification": "shared_scenario_different_semantics",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "Freeze scenario geometry and compare labels/signs/axes; source formulas are not correctness evidence."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/measure/MeasureLayer.tsx",
+            "lines": "59-94",
+            "kind": "source",
+            "fact": "Describes directional gap candidates and uses the closest alignment offset when both axes overlap."
+          },
+          {
+            "path": "src/core/measure/candidates.ts",
+            "lines": "1-125",
+            "kind": "source",
+            "fact": "Builds relation candidates for edge and axis comparisons."
+          },
+          {
+            "path": "src/core/measure/geometry.ts",
+            "lines": "1-113",
+            "kind": "source",
+            "fact": "Formats measurement geometry values."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/utils.ts",
+            "lines": "35-74",
+            "kind": "source",
+            "fact": "Computes non-negative axis gaps and chooses closest edges, including an overlap branch."
+          },
+          {
+            "path": "apps/extension/src/content/modes/measure.ts",
+            "lines": "258-288",
+            "kind": "source",
+            "fact": "Positions the measurement line on selected edges and a shared cross-axis."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T04"]
+    },
+    {
+      "id": "F08",
+      "userGoal": "Keep geometry interpretable through scroll, route changes and layout changes.",
+      "feature": "Live DOM-target geometry versus captured/frozen measurement evidence.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Measurement records retain target snapshots and screenshot state; source checks whether DOM targets still match. Guides/overlay also update with viewport changes."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Measurement pins keep live Element references and recompute their bounding rects while the extension remains active; page shelf is in-memory."
+      },
+      "sharedUniqueFlags": {
+        "classification": "shared_scenario_different_lifecycle",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "Trial both scroll and page/layout changes; explicitly label live, captured and historical displays."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/core/measure/capture.ts",
+            "lines": "1-180",
+            "kind": "source",
+            "fact": "Captures measurement targets/surfaces and checks target snapshots."
+          },
+          {
+            "path": "src/ui/overlay/measure/useMeasurements.ts",
+            "lines": "136-166",
+            "kind": "source",
+            "fact": "Loads per-page measurements with cancellation and request-generation checks."
+          },
+          {
+            "path": "docs/ARCHITECTURE.md",
+            "lines": "66-69",
+            "kind": "documentation",
+            "fact": "Describes frozen page identity, optional enrichment and stale-response rejection."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/modes/measure.ts",
+            "lines": "81-90,291-303",
+            "kind": "source",
+            "fact": "Keeps pins in a page shelf and refreshes their rects from live Elements while painting."
+          },
+          {
+            "path": "apps/extension/src/content/page-scope.ts",
+            "lines": "1-68",
+            "kind": "source",
+            "fact": "Tracks route changes and provides an in-memory page shelf."
+          },
+          {
+            "path": "apps/web/app/welcome/page.tsx",
+            "lines": "97-98",
+            "kind": "documentation",
+            "fact": "States measurements and annotations stay until leaving the page; guides are saved per page."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T05"]
+    },
+    {
+      "id": "F09",
+      "userGoal": "Place alignment guides and rulers against page geometry.",
+      "feature": "Horizontal/vertical guides, ruler-origin creation and snapping.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Guides panel includes axis/both placement, snapping, gap display and position entry; ruler drags create guides."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Guides mode places H/V/both guides and snaps positions to edges; R toggles rulers."
+      },
+      "sharedUniqueFlags": {
+        "classification": "shared",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "Core placement/snap is shared; exact guides panel and snap candidates differ."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/guides/GuidesPanel.tsx",
+            "lines": "110-130",
+            "kind": "source",
+            "fact": "Exposes both/H/V placement, snap, guide-gap display, visibility, undo/redo and numeric position entry."
+          },
+          {
+            "path": "src/ui/overlay/guides/AlignmentGuides.tsx",
+            "lines": "474-520,650-672",
+            "kind": "source",
+            "fact": "Implements guide placement/snap preview and panel actions."
+          },
+          {
+            "path": "docs/ARCHITECTURE.md",
+            "lines": "53-57",
+            "kind": "documentation",
+            "fact": "Documents page-keyed guide storage and RPC."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/modes/guides.ts",
+            "lines": "1-18,415-453,570-603",
+            "kind": "source",
+            "fact": "Declares guide mode, snap search and click placement."
+          },
+          {
+            "path": "apps/extension/src/content/panel.ts",
+            "lines": "234-250,463-474,804-815",
+            "kind": "source",
+            "fact": "Exposes H/V/both placement and toggles for guides, labels, gaps, rulers and snap."
+          },
+          {
+            "path": "README.md",
+            "lines": "32,110-114",
+            "kind": "documentation",
+            "fact": "Lists alignment guides and ruler toggle."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T06"]
+    },
+    {
+      "id": "F10",
+      "userGoal": "Move, remove, undo/redo and change visibility of guides across modes.",
+      "feature": "Guide editing, history, visibility and reload lifecycle.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Guide controls and persistence adapter include load/save states; implementation exposes undo/redo."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Guides are movable/deletable, persisted by page, visible across modes and undoable; documented undo is not redo."
+      },
+      "sharedUniqueFlags": {
+        "classification": "partial_shared",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "Guide lifecycle overlaps and T06 explicitly requires undo/redo; Redline exposes redo, while Raval's reviewed help/source documents undo only. Treat missing redo as a core scenario difference, not a unique-feature bonus."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/guides/GuidesPanel.tsx",
+            "lines": "15-27,110-127",
+            "kind": "source",
+            "fact": "Exposes guide visibility, undo, redo, delete-selected and clear-all."
+          },
+          {
+            "path": "src/ui/overlay/guides/AlignmentGuides.tsx",
+            "lines": "440-474,559-590",
+            "kind": "source",
+            "fact": "Implements undo/redo key handling, line movement and deletion."
+          },
+          {
+            "path": "src/ui/overlay/guidesPersistence.ts",
+            "lines": "1-19",
+            "kind": "source",
+            "fact": "Loads/saves page-keyed guide state through RPC."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/storage.ts",
+            "lines": "19-44",
+            "kind": "source",
+            "fact": "Loads/saves guides under a page key in chrome.storage.local."
+          },
+          {
+            "path": "apps/extension/src/content/modes/guides.ts",
+            "lines": "80-110,158-180,210-235,250-268,570-671",
+            "kind": "source",
+            "fact": "Implements undo, hydration, mode-persistent painting, clear/delete/move and persistence."
+          },
+          {
+            "path": "README.md",
+            "lines": "106-118",
+            "kind": "documentation",
+            "fact": "Documents Cmd/Ctrl+Z undo in Guides; no redo shortcut is listed."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T06"]
+    },
+    {
+      "id": "F11",
+      "userGoal": "Attach textual feedback to a visual target on a page.",
+      "feature": "Text comment/note authoring.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Comment box saves typed/dictated feedback associated with an element or area anchor."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Annotate mode creates free-position text notes; current source keeps them in an in-memory page shelf."
+      },
+      "sharedUniqueFlags": {
+        "classification": "partial_shared",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "Both place text on a reviewed page, but target anchoring, persistence and export data models are different."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "docs/ARCHITECTURE.md",
+            "lines": "18-20",
+            "kind": "documentation",
+            "fact": "Describes pinned/area comments typed or dictated and saved per page."
+          },
+          {
+            "path": "src/ui/overlay/CommentBox.tsx",
+            "lines": "170-183",
+            "kind": "source",
+            "fact": "Builds a save request from comment text/source/dictation/screenshot choice."
+          },
+          {
+            "path": "src/ui/overlay/Overlay.tsx",
+            "lines": "353-394",
+            "kind": "source",
+            "fact": "Saves a new anchored annotation or edits an existing annotation through RPC."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/modes/annotate.ts",
+            "lines": "22-48,128-143,740-756,808-889",
+            "kind": "source",
+            "fact": "Defines free-position note data, creates/commits note text and stashes notes only within the current session's page shelf."
+          },
+          {
+            "path": "docs/CHROME_WEB_STORE_LISTING.md",
+            "lines": "59-60",
+            "kind": "documentation",
+            "fact": "Describes note and other Annotate marks."
+          },
+          {
+            "path": "apps/web/app/welcome/page.tsx",
+            "lines": "97-98",
+            "kind": "documentation",
+            "fact": "States annotations stay until leaving the page."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T09"]
+    },
+    {
+      "id": "F12",
+      "userGoal": "Draw and edit arrows and freehand marks while reviewing a page.",
+      "feature": "Arrow and pen markup subtools.",
+      "redlinePresence": {
+        "documentation": "partially documented",
+        "implementedInSource": "yes",
+        "notes": "Standalone Markup control lists pen, arrow, selection and region; strokes are in-memory, page-key-scoped state."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Annotate mode has arrow and pen alongside callout and note."
+      },
+      "sharedUniqueFlags": {
+        "classification": "shared",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "The T07 matched subset is pen/arrow editing; notes, callouts and richer arrow options remain product-specific appendix detail."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/markup/MarkupPanel.tsx",
+            "lines": "5-19,58-97",
+            "kind": "source",
+            "fact": "Lists select, pen, arrow and region tools plus color, width, undo/redo, delete and clear."
+          },
+          {
+            "path": "src/ui/overlay/markup/MarkupRoot.tsx",
+            "lines": "1-18,70-85",
+            "kind": "source",
+            "fact": "Implements session-scoped page-key markup and interaction/lifecycle rules."
+          },
+          {
+            "path": "src/ui/overlay/markup/useMarkup.ts",
+            "lines": "1-5,35-65",
+            "kind": "source",
+            "fact": "Keeps markup and history in memory across in-session route round-trips; reload clears it."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/modes/annotate.ts",
+            "lines": "1-22,83-112,1084-1119",
+            "kind": "source",
+            "fact": "Defines arrow/pen annotation types, configurable endpoints/width and commits drawn marks."
+          },
+          {
+            "path": "apps/extension/src/content/panel.ts",
+            "lines": "168-214,638-679",
+            "kind": "source",
+            "fact": "Exposes callout/note/arrow/pen controls and size/font/endpoint settings."
+          },
+          {
+            "path": "docs/CHROME_WEB_STORE_LISTING.md",
+            "lines": "59-60",
+            "kind": "documentation",
+            "fact": "Describes size callouts, notes, bendable arrows and freehand pen."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T07"]
+    },
+    {
+      "id": "F13",
+      "userGoal": "Cancel or recover an edit, undo/delete marks, and switch tools without leaking input to the page.",
+      "feature": "Tool transition, cancel, deletion and history behavior.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Markup has ordered Escape handling, undo/redo and pointer ownership; comment box has focus/cancel/save handling."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Escape closes/cancels, Cmd/Ctrl+Z undoes in applicable modes, right-click removes one mark and Delete clears applicable marks."
+      },
+      "sharedUniqueFlags": {
+        "classification": "partial_shared",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "This row records control affordances only. The task's cancel/undo/delete/input-routing requirements are compared for both; do not infer completion from handlers."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/markup/MarkupRoot.tsx",
+            "lines": "14-18,350-430",
+            "kind": "source",
+            "fact": "Specifies Escape ordering and registers capture-surface pointer/key lifecycle."
+          },
+          {
+            "path": "src/ui/overlay/markup/useMarkup.ts",
+            "lines": "51-65",
+            "kind": "source",
+            "fact": "Exposes add/remove/clear/undo/redo actions."
+          },
+          {
+            "path": "src/ui/overlay/CommentBox.tsx",
+            "lines": "185-230",
+            "kind": "source",
+            "fact": "Handles keyboard/focus flow, including Escape, save and Tab focus containment."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/shortcuts-panel.ts",
+            "lines": "90-160",
+            "kind": "source",
+            "fact": "Lists mode, guide, annotate, undo, delete, screenshot and Escape shortcut behavior."
+          },
+          {
+            "path": "apps/extension/src/content/modes/annotate.ts",
+            "lines": "553-572,727-738,883-895,900-922",
+            "kind": "source",
+            "fact": "Implements undo, single-mark removal, note cancel/commit and annotate-tool switching."
+          },
+          {
+            "path": "apps/extension/src/content/index.ts",
+            "lines": "264-360",
+            "kind": "source",
+            "fact": "Routes undo/delete/Escape/mode and tool shortcuts."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T07", "T09", "T11"]
+    },
+    {
+      "id": "F14",
+      "userGoal": "Capture a viewport or selected region as a PNG that reflects the intended geometry and marks.",
+      "feature": "Viewport/region screenshot capture and PNG download.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Comment and measurement screenshots plus standalone region capture exist; source architecture describes cropped comment shots and transient region downloads. A generic full-viewport PNG export counterpart was not found in the reviewed Redline UI."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Screenshot action captures viewport; region selection crops a visible-tab capture and downloads PNG."
+      },
+      "sharedUniqueFlags": {
+        "classification": "partial_shared",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "Compare selected-region capture where possible. Do not equate Redline's attached evidence images with Raval's standalone viewport download; the scenario is shared, unmatched output scope is not a bonus."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "docs/ARCHITECTURE.md",
+            "lines": "53-61,79-83",
+            "kind": "documentation",
+            "fact": "Describes comment screenshot storage, transient region PNG capture, and downloadable bundles."
+          },
+          {
+            "path": "src/ui/overlay/markup/MarkupPanel.tsx",
+            "lines": "14-18",
+            "kind": "source",
+            "fact": "Region shot tool is a markup control."
+          },
+          {
+            "path": "src/ui/overlay/markup/region-shot.ts",
+            "lines": "1-159",
+            "kind": "source",
+            "fact": "Implements region capture and download data handling."
+          },
+          {
+            "path": "src/ui/overlay/CommentBox.tsx",
+            "lines": "1-35,170-183",
+            "kind": "source",
+            "fact": "Comment save request includes an optional screenshot choice."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/panel.ts",
+            "lines": "489-559,572-596,1094-1118,1128-1137",
+            "kind": "source",
+            "fact": "Exposes viewport and region actions and dispatches screenshot capture."
+          },
+          {
+            "path": "apps/extension/src/content/region-capture.ts",
+            "lines": "1-20,120-173,175-209",
+            "kind": "source",
+            "fact": "Selects/crops a visible-tab image and downloads a PNG; Escape cancels."
+          },
+          {
+            "path": "README.md",
+            "lines": "34,114-118",
+            "kind": "documentation",
+            "fact": "Documents screenshot PNG export and S shortcut."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T08"]
+    },
+    {
+      "id": "F15",
+      "userGoal": "Preserve and revisit saved comments, measurements and guides across routes or reloads.",
+      "feature": "Per-page data persistence and route/reload lifecycle.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Annotation records, guides and standalone measurements have separate per-page storage paths."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "partial",
+        "notes": "Guides/settings are stored in chrome.storage.local; measurements and annotations use memory/page shelves and welcome copy says they stay until leaving the page."
+      },
+      "sharedUniqueFlags": {
+        "classification": "shared_goal_lifecycle_differs",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "Persistence is a comparison target, not a binary feature checkbox. Test guide, measurement and text-feedback records separately; the durable/session difference is evaluated in core."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "docs/ARCHITECTURE.md",
+            "lines": "53-64",
+            "kind": "documentation",
+            "fact": "Lists page records, separate measurement/guide records and screenshot storage."
+          },
+          {
+            "path": "src/core/storage/repo.ts",
+            "lines": "30-75,146-198",
+            "kind": "source",
+            "fact": "Stores and loads annotation PageRecords keyed by page."
+          },
+          {
+            "path": "src/core/measure/persistence.ts",
+            "lines": "1-35,46-77",
+            "kind": "source",
+            "fact": "Stores standalone measurements separately by page key."
+          },
+          {
+            "path": "src/ui/overlay/guidesPersistence.ts",
+            "lines": "1-19",
+            "kind": "source",
+            "fact": "Loads/saves serialized guide state by page key."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/storage.ts",
+            "lines": "1-44,89-100",
+            "kind": "source",
+            "fact": "Stores guide lists and settings in chrome.storage.local."
+          },
+          {
+            "path": "apps/extension/src/content/modes/measure.ts",
+            "lines": "81-90",
+            "kind": "source",
+            "fact": "Measurement page shelf is a runtime in-memory shelf."
+          },
+          {
+            "path": "apps/extension/src/content/modes/annotate.ts",
+            "lines": "740-756",
+            "kind": "source",
+            "fact": "Annotation page shelf swaps arrays on route change; no storage call is present in this module."
+          },
+          {
+            "path": "apps/web/app/welcome/page.tsx",
+            "lines": "97-98",
+            "kind": "documentation",
+            "fact": "States that measurements/annotations stay until leaving the page and guides are saved per page."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T05", "T06", "T09"]
+    },
+    {
+      "id": "F16",
+      "userGoal": "Use keyboard shortcuts to activate, select, act, cancel and return focus.",
+      "feature": "Keyboard command coverage and configurability.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "In-page actions are recordable/resettable; global toggle belongs to Chrome. Keyboard-only completion and focus return need runtime evaluation."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "README and help panel list activation/mode/tool keys; no in-product shortcut recorder was found."
+      },
+      "sharedUniqueFlags": {
+        "classification": "shared_keyboard_task",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "The core row covers keyboard task attempts. Redline customization and Raval's fixed shortcut map are documented separately in the unweighted settings appendix."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/entrypoints/options/ShortcutsSection.tsx",
+            "lines": "7-13,18-53,56-85,88-151",
+            "kind": "source",
+            "fact": "Lists configurable actions, key recording, conflict warnings, reset and global shortcut link."
+          },
+          {
+            "path": "src/ui/overlay/CommentBox.tsx",
+            "lines": "185-230",
+            "kind": "source",
+            "fact": "Handles keyboard behavior and focus containment for the comment editor."
+          },
+          {
+            "path": "docs/WIREFRAMES.md",
+            "lines": "224-228",
+            "kind": "documentation",
+            "fact": "Documents save/cancel and dictation insertion decisions."
+          }
+        ],
+        "raval": [
+          {
+            "path": "README.md",
+            "lines": "106-118",
+            "kind": "documentation",
+            "fact": "Lists global activation, mode, ruler, tokens, color-format, screenshot, undo, help and Escape shortcuts."
+          },
+          {
+            "path": "apps/extension/src/content/index.ts",
+            "lines": "264-360",
+            "kind": "source",
+            "fact": "Routes mode, undo, delete, Escape, screenshot, spacing and color-format keys."
+          },
+          {
+            "path": "apps/extension/src/content/shortcuts-panel.ts",
+            "lines": "90-160",
+            "kind": "source",
+            "fact": "Builds the in-page shortcut reference including mode subtools."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T01", "T11"]
+    },
+    {
+      "id": "F17",
+      "userGoal": "Keep the host page usable when tools are inactive and avoid interference while active.",
+      "feature": "Dormant/active injection, input interception and performance/compatibility.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "mechanism present; performance not established",
+        "notes": "Architecture describes dormant-until-enabled behavior; source contains dynamic injection and capture-phase pick handling. There are no 100/1,000/10,000-node measurements here."
+      },
+      "ravalPresence": {
+        "documentation": "activation is documented; performance is not claimed",
+        "implementedInSource": "mechanism present; performance not established",
+        "notes": "Manifest injects a content script on all URLs at document_idle; content code has inactive browse behavior and active input interception. No overhead measurements exist here."
+      },
+      "sharedUniqueFlags": {
+        "classification": "shared_requirement_no_result",
+        "sharedGoal": true,
+        "uniqueToRedline": false,
+        "uniqueToRaval": false,
+        "matchNote": "T12 is an experiment requirement. Source presence cannot establish dormant cost, latency, compatibility or page interference."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "docs/ARCHITECTURE.md",
+            "lines": "23-34",
+            "kind": "documentation",
+            "fact": "Describes dormant-until-enabled injection and capture-phase event interception."
+          },
+          {
+            "path": "src/ui/overlay/PickLayer.tsx",
+            "lines": "145-160",
+            "kind": "source",
+            "fact": "Registers/removes capture-phase pointer and click listeners while picking."
+          },
+          {
+            "path": "src/background/inject.ts",
+            "lines": "1-115",
+            "kind": "source",
+            "fact": "Implements origin enablement and runtime content injection."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/manifest.json",
+            "lines": "30-50",
+            "kind": "source",
+            "fact": "Declares a document_idle content script for all URLs."
+          },
+          {
+            "path": "apps/extension/src/content/index.ts",
+            "lines": "59-80,264-280",
+            "kind": "source",
+            "fact": "Contains global click/key interception and mode-specific handling."
+          },
+          {
+            "path": "README.md",
+            "lines": "20-24",
+            "kind": "documentation",
+            "fact": "Claims direct DOM access and no screenshot/app switch for its inspection workflow, not a measured performance claim."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T12"]
+    }
+  ],
+  "unweightedAppendix": [
+    {
+      "id": "U01",
+      "userGoal": "Inspect a word rather than only its containing element.",
+      "feature": "Word-level text range targeting, highlight and typography/color details.",
+      "redlinePresence": {
+        "documentation": "not found in reviewed Redline documentation/UI",
+        "implementedInSource": "not found in reviewed scope",
+        "notes": "The reviewed Redline inspector is element-targeted; no text Range target control was found."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Raval uses caret hit testing to find a rendered word and reads typography for its containing element."
+      },
+      "sharedUniqueFlags": {
+        "classification": "unique_to_raval",
+        "sharedGoal": false,
+        "uniqueToRedline": false,
+        "uniqueToRaval": true,
+        "matchNote": "Unweighted unique capability; do not count as a shared-feature advantage."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/inspect/inspect.ts",
+            "lines": "17-49,75-112",
+            "kind": "scope_check",
+            "fact": "Reviewed inspector model is ElementInspect with element computed styles; no word Range is modeled in this module."
+          },
+          {
+            "path": "src/ui/overlay/measure/MeasureLayer.tsx",
+            "lines": "117-122",
+            "kind": "scope_check",
+            "fact": "Reviewed measurement hover target is an Element."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/modes/inspect.ts",
+            "lines": "150-209,823-838",
+            "kind": "source",
+            "fact": "Finds a word range under the pointer and uses it as the clicked inspection target."
+          },
+          {
+            "path": "docs/CHROME_WEB_STORE_LISTING.md",
+            "lines": "50-52",
+            "kind": "documentation",
+            "fact": "States users can click a piece of text for typography/color details."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T02"]
+    },
+    {
+      "id": "U02",
+      "userGoal": "Save feedback to a specific element/area and retain enough DOM context to revisit it.",
+      "feature": "Anchored comments, selectors, DOM snapshot, detach/re-pin and per-comment screenshot metadata.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Element/area anchors, captured DOM/page facts, re-pin, screenshot metadata and saved comments are implemented in source."
+      },
+      "ravalPresence": {
+        "documentation": "not found in reviewed Raval README/extension UI scope",
+        "implementedInSource": "not found in reviewed scope",
+        "notes": "Raval has free-position notes and temporary element measure pins, but no persisted anchored-comment record or re-pin UI was found."
+      },
+      "sharedUniqueFlags": {
+        "classification": "unique_to_redline",
+        "sharedGoal": false,
+        "uniqueToRedline": true,
+        "uniqueToRaval": false,
+        "matchNote": "Free-position Raval notes remain in the shared high-level feedback row but are not an anchored-comment counterpart."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/PickLayer.tsx",
+            "lines": "10-18,31-35,96-112",
+            "kind": "source",
+            "fact": "Defines element pin, area, re-pin and editing pick modes."
+          },
+          {
+            "path": "src/core/capture/index.ts",
+            "lines": "99-128,130-140",
+            "kind": "source",
+            "fact": "Captures DOM identity, text, HTML, geometry, computed styles, ancestors and page identity."
+          },
+          {
+            "path": "src/ui/overlay/Overlay.tsx",
+            "lines": "208-230,353-394,517-525",
+            "kind": "source",
+            "fact": "Re-pins with a new anchor, saves/edits comments and deletes annotations."
+          },
+          {
+            "path": "docs/WIREFRAMES.md",
+            "lines": "49-69,91-99",
+            "kind": "documentation",
+            "fact": "Shows DOM details, comment screenshots, detached state and re-pin workflow."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/modes/annotate.ts",
+            "lines": "128-168,740-756",
+            "kind": "scope_check",
+            "fact": "Reviewed Annotate data consists of free-position notes/arrows/strokes and an in-memory page shelf."
+          },
+          {
+            "path": "apps/extension/manifest.json",
+            "lines": "1-67",
+            "kind": "scope_check",
+            "fact": "Reviewed extension manifest exposes no review-list/options page or comment-storage entrypoint."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T09"]
+    },
+    {
+      "id": "U03",
+      "userGoal": "Recover framework component and source-file context for developer handoff.",
+      "feature": "MAIN-world framework probe and component/source location enrichment.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Architecture and source define framework probe, component chain and source-map refinement."
+      },
+      "ravalPresence": {
+        "documentation": "not found in reviewed Raval README/extension UI scope",
+        "implementedInSource": "not found in reviewed scope",
+        "notes": "No corresponding framework/source probe or source-context export was found in the reviewed Raval extension source."
+      },
+      "sharedUniqueFlags": {
+        "classification": "unique_to_redline",
+        "sharedGoal": false,
+        "uniqueToRedline": true,
+        "uniqueToRaval": false,
+        "matchNote": "Unique developer context; test/document separately and do not force a Raval counterpart."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "docs/ARCHITECTURE.md",
+            "lines": "28-29,74-83",
+            "kind": "documentation",
+            "fact": "Describes MAIN-world component/source probe and Markdown/JSON export context."
+          },
+          {
+            "path": "src/entrypoints/probe.content.ts",
+            "lines": "1-18,33-61",
+            "kind": "source",
+            "fact": "Installs MAIN-world probe that returns quick and refined framework/source information."
+          },
+          {
+            "path": "src/core/capture/index.ts",
+            "lines": "153-190",
+            "kind": "source",
+            "fact": "Requests framework/component information through the probe."
+          }
+        ],
+        "raval": [
+          {
+            "path": "README.md",
+            "lines": "28-35",
+            "kind": "scope_check",
+            "fact": "Feature list covers inspect, measure, guides, box model and screenshot export, with no framework/source-context claim."
+          },
+          {
+            "path": "apps/extension/manifest.json",
+            "lines": "30-67",
+            "kind": "scope_check",
+            "fact": "Reviewed extension entrypoints contain content script/background only; no framework probe entrypoint is declared."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T09"]
+    },
+    {
+      "id": "U04",
+      "userGoal": "Dictate feedback locally and configure/test the speech engine.",
+      "feature": "Voice engines, local helper onboarding, model management and microphone controls.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Local helper plus Chrome on-device fallback, model discovery/download, language, mic grant/test and setup path are present in source."
+      },
+      "ravalPresence": {
+        "documentation": "not found in reviewed Raval README/extension scope",
+        "implementedInSource": "not found in reviewed scope",
+        "notes": "No speech engine, microphone, native messaging or voice UI feature was found in the reviewed Raval README/manifest/extension source."
+      },
+      "sharedUniqueFlags": {
+        "classification": "unique_to_redline",
+        "sharedGoal": false,
+        "uniqueToRedline": true,
+        "uniqueToRaval": false,
+        "matchNote": "Track separately under METHOD T09; do not award shared-feature breadth."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/entrypoints/options/VoiceSection.tsx",
+            "lines": "137-215,219-259,373-435",
+            "kind": "source",
+            "fact": "Renders local/Chrome engine selection, installed/downloadable models, language, mic controls and helper setup."
+          },
+          {
+            "path": "src/speech/native.ts",
+            "lines": "1-80",
+            "kind": "source",
+            "fact": "Implements native helper speech-engine client."
+          },
+          {
+            "path": "src/speech/chrome.ts",
+            "lines": "1-43",
+            "kind": "source",
+            "fact": "Implements Chrome on-device speech engine path."
+          },
+          {
+            "path": "docs/ARCHITECTURE.md",
+            "lines": "35-42",
+            "kind": "documentation",
+            "fact": "Documents WAV recording, Chrome fallback, native helper and model management."
+          }
+        ],
+        "raval": [
+          {
+            "path": "README.md",
+            "lines": "28-35,106-118",
+            "kind": "scope_check",
+            "fact": "Reviewed product feature and keyboard lists do not include voice."
+          },
+          {
+            "path": "apps/extension/manifest.json",
+            "lines": "39-67",
+            "kind": "scope_check",
+            "fact": "Reviewed extension permissions and entrypoints do not declare native messaging or microphone support."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T09"]
+    },
+    {
+      "id": "U05",
+      "userGoal": "Review feedback from multiple pages and send comments to an agent.",
+      "feature": "All reviews search, cross-page scopes, Markdown/JSON comment copy and ZIP bundle.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Reviews page/search and selected/page/all export scopes, Markdown/JSON, and screenshot ZIP are present."
+      },
+      "ravalPresence": {
+        "documentation": "not found in reviewed Raval README/extension scope",
+        "implementedInSource": "not found in reviewed scope",
+        "notes": "Raval exports viewport/region PNG and token JSON; no All reviews page or comment/notes Markdown/JSON/ZIP export was found."
+      },
+      "sharedUniqueFlags": {
+        "classification": "unique_to_redline",
+        "sharedGoal": false,
+        "uniqueToRedline": true,
+        "uniqueToRaval": false,
+        "matchNote": "Raval screenshot/token exports have different content and should not be treated as comment-export matches."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "docs/WIREFRAMES.md",
+            "lines": "114-168,169-183",
+            "kind": "documentation",
+            "fact": "Shows copy scopes, Markdown/JSON/ZIP and All reviews search/page navigation."
+          },
+          {
+            "path": "src/ui/list/CopyMenu.tsx",
+            "lines": "45-60,90-148",
+            "kind": "source",
+            "fact": "Implements format/scope selection and ZIP export."
+          },
+          {
+            "path": "src/ui/list/copy.ts",
+            "lines": "5-24,34-44,84-122",
+            "kind": "source",
+            "fact": "Implements Markdown/JSON clipboard output, all-page loading and screenshot bundle."
+          },
+          {
+            "path": "src/entrypoints/reviews/App.tsx",
+            "lines": "1-90",
+            "kind": "source",
+            "fact": "Implements All reviews extension page and page selection/search surface."
+          }
+        ],
+        "raval": [
+          {
+            "path": "README.md",
+            "lines": "28-35,106-118",
+            "kind": "scope_check",
+            "fact": "Reviewed feature/shortcut lists identify PNG screenshots and token panel, not cross-page review/comment export."
+          },
+          {
+            "path": "apps/extension/src/content/panel.ts",
+            "lines": "362-373",
+            "kind": "source",
+            "fact": "The reviewed JSON download is a design-token object."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T09"]
+    },
+    {
+      "id": "U06",
+      "userGoal": "Change persistent product preferences and shortcut mappings.",
+      "feature": "Settings surface, per-site enablement and shortcut configuration.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Separate General, Shortcuts and Voice settings pages; all in-page shortcuts can be recorded and reset."
+      },
+      "ravalPresence": {
+        "documentation": "partially documented",
+        "implementedInSource": "yes",
+        "notes": "In-page contextual settings and global stored preferences exist; reviewed help lists fixed shortcut mappings but no recorder."
+      },
+      "sharedUniqueFlags": {
+        "classification": "partial_shared",
+        "sharedGoal": true,
+        "uniqueToRedline": true,
+        "uniqueToRaval": true,
+        "matchNote": "Both expose preferences; Redline has dedicated options pages and configurable shortcuts, Raval keeps contextual controls in its in-page panel."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/entrypoints/options/App.tsx",
+            "lines": "10-14,67-76",
+            "kind": "source",
+            "fact": "Defines General, Shortcuts and Voice options sections."
+          },
+          {
+            "path": "src/entrypoints/options/GeneralSection.tsx",
+            "lines": "31-98",
+            "kind": "source",
+            "fact": "Exposes pill corner, screenshot default, copy format and enabled-origin removal."
+          },
+          {
+            "path": "src/entrypoints/options/ShortcutsSection.tsx",
+            "lines": "18-53,56-85,88-151",
+            "kind": "source",
+            "fact": "Records shortcuts, handles conflicts/reset, and links the global Chrome command."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/panel.ts",
+            "lines": "160-168,304-306,444-485,489-559",
+            "kind": "source",
+            "fact": "Implements contextual mode settings and in-page control panel."
+          },
+          {
+            "path": "apps/extension/src/content/storage.ts",
+            "lines": "47-100",
+            "kind": "source",
+            "fact": "Persists panel position, mark color and boolean settings."
+          },
+          {
+            "path": "apps/extension/src/content/shortcuts-panel.ts",
+            "lines": "90-160",
+            "kind": "source",
+            "fact": "Shows shortcut help; this panel is a reference, not a shortcut recorder."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T01", "T11"]
+    },
+    {
+      "id": "U07",
+      "userGoal": "Annotate a page with notes and configurable visual marks.",
+      "feature": "Raval Annotate-specific callout/note/arrow/pen options and in-memory page shelf.",
+      "redlinePresence": {
+        "documentation": "partially documented",
+        "implementedInSource": "partial",
+        "notes": "Redline has separate anchored comments and pen/arrow markup, but no free-position note/callout tool in the reviewed UI."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Callout, note, bendable arrow, configurable arrowheads, pen widths/colors, note sizes/fonts, rotate/move/delete and undo are in source."
+      },
+      "sharedUniqueFlags": {
+        "classification": "unique_to_raval_details",
+        "sharedGoal": false,
+        "uniqueToRedline": false,
+        "uniqueToRaval": true,
+        "matchNote": "The common arrow/pen subset is F12; this row records Raval's unmatched tool behaviors and options."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/markup/MarkupPanel.tsx",
+            "lines": "5-19",
+            "kind": "scope_check",
+            "fact": "Reviewed standalone markup panel lists select/pen/arrow/region, not free-position note/callout."
+          },
+          {
+            "path": "src/ui/overlay/CommentBox.tsx",
+            "lines": "1-35",
+            "kind": "scope_check",
+            "fact": "Text authoring is a separate comment box associated with a draft anchor."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/modes/annotate.ts",
+            "lines": "21-112,128-168",
+            "kind": "source",
+            "fact": "Defines measure/note/arrow/pen tools and note size/font, pen width and arrow endpoint choices."
+          },
+          {
+            "path": "apps/extension/src/content/modes/annotate.ts",
+            "lines": "553-608,669-738",
+            "kind": "source",
+            "fact": "Implements note move/rotate/delete, undo and right-click deletion."
+          },
+          {
+            "path": "apps/extension/src/content/panel.ts",
+            "lines": "168-214",
+            "kind": "source",
+            "fact": "Renders Annotate subtool and option controls."
+          },
+          {
+            "path": "docs/CHROME_WEB_STORE_LISTING.md",
+            "lines": "59-60",
+            "kind": "documentation",
+            "fact": "Claims callouts, notes, bendable arrows and freehand pen."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T07", "T09"]
+    },
+    {
+      "id": "U08",
+      "userGoal": "Learn the product on first install and discover shortcuts/help.",
+      "feature": "Raval first-install welcome/practice page and in-page shortcut reference.",
+      "redlinePresence": {
+        "documentation": "README and voice setup are documented",
+        "implementedInSource": "no general welcome surface found in reviewed extension entrypoints",
+        "notes": "Redline has a voice-helper setup flow, but no general first-install practice page was found in the reviewed extension entrypoint set."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Background opens the welcome page on first install; page shows pin/open/mode steps, practice tasks and restrictions."
+      },
+      "sharedUniqueFlags": {
+        "classification": "unique_to_raval_welcome",
+        "sharedGoal": false,
+        "uniqueToRedline": false,
+        "uniqueToRaval": true,
+        "matchNote": "The Raval first-run practice surface is unweighted; Redline's optional voice setup is covered in U04."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/entrypoints/options/VoiceSection.tsx",
+            "lines": "373-435",
+            "kind": "source",
+            "fact": "Implements setup instructions only for the local voice helper."
+          },
+          {
+            "path": "wxt.config.ts",
+            "lines": "10-51",
+            "kind": "scope_check",
+            "fact": "Reviewed WXT manifest config declares action/command, with no welcome URL or popup."
+          },
+          {
+            "path": "src/entrypoints",
+            "lines": null,
+            "kind": "scope_check",
+            "fact": "Reviewed extension entrypoint file set contains content/background/offscreen/options/probe/reviews; no welcome entrypoint."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/background/index.ts",
+            "lines": "163-170",
+            "kind": "source",
+            "fact": "Opens /welcome once when the extension is installed."
+          },
+          {
+            "path": "apps/web/app/welcome/page.tsx",
+            "lines": "8-35,43-82,86-107",
+            "kind": "source",
+            "fact": "Implements install steps, mode practice, shortcut notes and lifecycle disclosures."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T01", "T11"]
+    },
+    {
+      "id": "U09",
+      "userGoal": "Review brand identity and typography assets as separate evidence from runtime UI.",
+      "feature": "Redline brand board, mark, wordmark, extension icons and store artwork.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "assets present",
+        "notes": "Brand docs list SVG/raster identity and store assets; store readme states runtime uses system UI fonts and package includes no marketing PNG/font downloads."
+      },
+      "ravalPresence": {
+        "documentation": "not a product feature",
+        "implementedInSource": "assets present",
+        "notes": "Raval asset facts are captured in U10; this row is a Redline asset inventory, not a visual-quality judgment."
+      },
+      "sharedUniqueFlags": {
+        "classification": "unweighted_brand_evidence",
+        "sharedGoal": false,
+        "uniqueToRedline": true,
+        "uniqueToRaval": false,
+        "matchNote": "Brand assets are inventory evidence only. Method requires matched-size inspection before any brand judgment."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "docs/brand/README.md",
+            "lines": "5-14,16-24,42-57",
+            "kind": "documentation",
+            "fact": "Names brand board, standalone mark, wordmark, production SVG, copy and typography direction."
+          },
+          {
+            "path": "docs/chrome-web-store/README.md",
+            "lines": "5-27",
+            "kind": "documentation",
+            "fact": "Lists icon/screenshot/promo asset sizes and distinguishes product/runtime from marketing assets."
+          },
+          {
+            "path": "src/ui/shared/styles.css",
+            "lines": "8-31,50-54",
+            "kind": "source",
+            "fact": "Declares px-based type sizing, system font stacks and rl-* color tokens."
+          },
+          {
+            "path": "public/icons",
+            "lines": null,
+            "kind": "asset",
+            "fact": "Contains icon PNGs at 16, 32, 48 and 128 px."
+          },
+          {
+            "path": "docs/brand/assets",
+            "lines": null,
+            "kind": "asset",
+            "fact": "Contains a 1536x1024 brand board, 1254x1254 mark PNG, 2172x724 wordmark PNG and SVG mark."
+          },
+          {
+            "path": "docs/chrome-web-store/assets",
+            "lines": null,
+            "kind": "asset",
+            "fact": "Contains a 128x128 store icon, 1280x800 screenshots, 440x280 promo tile and 1400x560 marquee tile."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/tokens.ts",
+            "lines": "1-38",
+            "kind": "source",
+            "fact": "Declares extension UI font stacks and color/radius/motion tokens."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": []
+    },
+    {
+      "id": "U10",
+      "userGoal": "Review brand identity and typography assets as separate evidence from runtime UI.",
+      "feature": "Raval logo/icon variants, extension UI fonts and website fonts.",
+      "redlinePresence": {
+        "documentation": "not a product feature",
+        "implementedInSource": "assets present",
+        "notes": "Redline asset facts are captured in U09; this row records Raval source asset inventory only."
+      },
+      "ravalPresence": {
+        "documentation": "brand/source facts present",
+        "implementedInSource": "assets present",
+        "notes": "Extension loads Neue Plak Text faces and declares a system fallback; website includes additional font files and logo/favicon assets."
+      },
+      "sharedUniqueFlags": {
+        "classification": "unweighted_brand_evidence",
+        "sharedGoal": false,
+        "uniqueToRedline": false,
+        "uniqueToRaval": true,
+        "matchNote": "Record assets/families and sizes; no aesthetic judgment or visual score is made here."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "docs/brand/README.md",
+            "lines": "42-49",
+            "kind": "documentation",
+            "fact": "Specifies Redline's system UI and monospace stacks and notes that wordmark lettering is raster artwork."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/tokens.ts",
+            "lines": "1-21",
+            "kind": "source",
+            "fact": "Declares Neue Plak Text/system sans and JetBrains Mono/system monospace, plus UI colors."
+          },
+          {
+            "path": "apps/extension/src/content/overlay.ts",
+            "lines": "90-120",
+            "kind": "source",
+            "fact": "Loads four Neue Plak Text font faces into the extension overlay."
+          },
+          {
+            "path": "apps/extension/public/assets/fonts",
+            "lines": null,
+            "kind": "asset",
+            "fact": "Contains Neue Plak Regular and Text Light/SemiBold/Bold TTF files."
+          },
+          {
+            "path": "apps/extension/public/assets/icons",
+            "lines": null,
+            "kind": "asset",
+            "fact": "Contains 16, 32, 48 and 128 px PNG icon variants referenced by the extension manifest."
+          },
+          {
+            "path": "apps/extension/src/assets",
+            "lines": null,
+            "kind": "asset",
+            "fact": "Contains icon-source.svg, icons/icon.svg and raval-logo.svg; the public PNG icon directory is what the manifest references, and source-file presence alone does not establish runtime use."
+          },
+          {
+            "path": "apps/extension/src/assets/icons/icon.svg",
+            "lines": "1-25",
+            "kind": "source",
+            "fact": "SVG source contains Calipers-labeled blue caliper geometry; the README also says Raval was formerly called Calipers."
+          },
+          {
+            "path": "apps/extension/manifest.json",
+            "lines": "8-23,61-66",
+            "kind": "source",
+            "fact": "Manifest icon entries point to public assets/icons PNG paths and expose assets/fonts as web-accessible resources."
+          },
+          {
+            "path": "README.md",
+            "lines": "45-48",
+            "kind": "documentation",
+            "fact": "States Raval was formerly called Calipers and that saved guides/settings carry over."
+          },
+          {
+            "path": "apps/web/public",
+            "lines": null,
+            "kind": "asset",
+            "fact": "Contains Raval logo/favicon assets and Ashbury/Neue Plak website font files."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": []
+    },
+    {
+      "id": "U11",
+      "userGoal": "Use additional measurement selection modes and pin capacities beyond the matched element pair.",
+      "feature": "Redline point-pair/rectangle measurement submodes and relation chooser; Raval 2-5 element pin chain.",
+      "redlinePresence": {
+        "documentation": "partially documented",
+        "implementedInSource": "yes",
+        "notes": "MeasureLayer exposes Elements, Point pair and Rect modes, plus a relation chooser. The frozen shared task is the matched two-element scenario."
+      },
+      "ravalPresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "Raval chains two to five element pins; this is additional to the matched pair task."
+      },
+      "sharedUniqueFlags": {
+        "classification": "unweighted_product_specific_variants",
+        "sharedGoal": true,
+        "uniqueToRedline": true,
+        "uniqueToRaval": true,
+        "matchNote": "Record capacity/submode differences in the appendix only; do not add them to the shared denominator."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/measure/MeasureLayer.tsx",
+            "lines": "19-20,117-122,546-548,604-608",
+            "kind": "source",
+            "fact": "Defines element/point/rect submodes, tool controls and relation chooser."
+          },
+          {
+            "path": "src/core/measure/candidates.ts",
+            "lines": "19-35,52-65,86-124",
+            "kind": "source",
+            "fact": "Represents gap/offset candidates across axes and edge pairs."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/modes/measure.ts",
+            "lines": "20-21,202-235",
+            "kind": "source",
+            "fact": "Limits element pins to five and implements pin/unpin selection."
+          },
+          {
+            "path": "docs/CHROME_WEB_STORE_LISTING.md",
+            "lines": "53-54",
+            "kind": "documentation",
+            "fact": "States users can pin up to five elements for a row/column."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T03", "T04"]
+    },
+    {
+      "id": "U12",
+      "userGoal": "Attach measured evidence to a saved finding.",
+      "feature": "Redline measurement attachments, retake/patch actions and ownership transfer from standalone store.",
+      "redlinePresence": {
+        "documentation": "documented",
+        "implementedInSource": "yes",
+        "notes": "MeasurementSection exposes attach/detach/edit/retake flows; Overlay saves attached measurements with a finding and releases transferred measurements."
+      },
+      "ravalPresence": {
+        "documentation": "not found in reviewed Raval README/extension UI scope",
+        "implementedInSource": "not found in reviewed scope",
+        "notes": "Raval has standalone measurements and an Annotate callout, but no measured-evidence attachment to a saved comment record was found."
+      },
+      "sharedUniqueFlags": {
+        "classification": "unique_to_redline",
+        "sharedGoal": false,
+        "uniqueToRedline": true,
+        "uniqueToRaval": false,
+        "matchNote": "Unique attachment workflow; do not force a Raval counterpart."
+      },
+      "sourceEvidence": {
+        "redline": [
+          {
+            "path": "src/ui/overlay/measure/MeasurementsSection.tsx",
+            "lines": "4-22,80-117,126-174",
+            "kind": "source",
+            "fact": "Exposes attach picker, attached measurement rows, edits and screenshot retake."
+          },
+          {
+            "path": "src/ui/overlay/Overlay.tsx",
+            "lines": "56-71,274-345,353-426",
+            "kind": "source",
+            "fact": "Stages measurements, updates evidence and saves attached measurements with a finding."
+          },
+          {
+            "path": "src/ui/overlay/measure/useMeasurements.ts",
+            "lines": "117-120,223-249",
+            "kind": "source",
+            "fact": "Tracks measurement IDs transferred to saved annotations so later undo cannot resurrect them."
+          }
+        ],
+        "raval": [
+          {
+            "path": "apps/extension/src/content/modes/measure.ts",
+            "lines": "1-3,176-188",
+            "kind": "source",
+            "fact": "Reviewed measurements are standalone pinned elements with clear support."
+          },
+          {
+            "path": "apps/extension/src/content/modes/annotate.ts",
+            "lines": "121-127,940-954",
+            "kind": "scope_check",
+            "fact": "Reviewed Annotate measurement marks store an element/color, not an attached persisted comment measurement record."
+          }
+        ]
+      },
+      "runtimeVerification": "not evaluated",
+      "relevantMethodTaskIds": ["T03", "T09"]
+    }
+  ],
+  "coverage": {
+    "coreRowCount": 17,
+    "appendixRowCount": 12,
+    "coreMethodTaskCoverage": {
+      "T01": ["F01", "F02", "F16"],
+      "T02": ["F02", "F03", "F04"],
+      "T03": ["F06"],
+      "T04": ["F04", "F07"],
+      "T05": ["F08", "F15"],
+      "T06": ["F09", "F10", "F15"],
+      "T07": ["F12", "F13"],
+      "T08": ["F14"],
+      "T09": ["F11", "F13", "F15"],
+      "T10": ["F05"],
+      "T11": ["F01", "F13", "F16"],
+      "T12": ["F17"]
+    },
+    "knownGaps": [
+      "No new runtime behavior was verified; all runtimeVerification cells are not evaluated.",
+      "No visual screenshot review or actual font rendering comparison was performed.",
+      "No control-by-control browser walkthrough established that every source path is reachable in the target local build.",
+      "No performance, compatibility, accessibility, geometry-truth or host-page-interference measurements were collected.",
+      "No current Chrome Web Store binaries or remote website build were inspected; the inventory is bounded to the named local source checkouts and reviewed local product copy.",
+      "Raval companion website coverage sampled the first-install Welcome page; other docs/use-case pages and generated marketing surfaces were not exhaustively inventoried.",
+      "Binary asset facts are file presence/dimensions, not optical inspection at native resolution or 16/32/128 px."
+    ],
+    "scoring": "none; inventory is not an evaluation result"
+  }
+}

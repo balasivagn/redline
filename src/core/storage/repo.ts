@@ -7,6 +7,22 @@ export interface AnnotationRepo {
   listPages(pageKeys: string[]): Promise<Annotation[]>;
   /** Insert or update by id. number 0 → assign the page's next number. Sets updatedAt. */
   save(annotation: Annotation): Promise<Annotation>;
+  /**
+   * Conditional save: writes `annotation` only when the stored record still exists and carries
+   * `expectUpdatedAt`. Check and write run inside the same queued task, so a concurrent edit or
+   * delete always wins — a late enrichment can never resurrect or clobber it. Returns the saved
+   * annotation, or null when skipped.
+   */
+  saveIfUnchanged(annotation: Annotation, expectUpdatedAt: string): Promise<Annotation | null>;
+  /**
+   * Atomic edit merge: applies `comment` and the attached `measurements` list onto the LATEST
+   * stored record inside one queue slot — everything the edit doesn't own (anchor, dom/
+   * framework, page, screenshot, number, timestamps) survives, and a measurement's stored
+   * `shot`/`note` are preserved when the staged copy doesn't carry them (e.g. enrichment
+   * landed after the editor opened). An empty list removes the measurements field. Returns
+   * the merged annotation, or null when it no longer exists — a delete always wins.
+   */
+  edit(pageKey: string, id: string, patch: { comment: Annotation['comment']; measurements: NonNullable<Annotation['measurements']> }): Promise<Annotation | null>;
   delete(ids: string[]): Promise<Annotation[]>;
   restore(annotations: Annotation[]): Promise<number>;
 }
@@ -86,6 +102,46 @@ export function createAnnotationRepo(area: chrome.storage.StorageArea = chrome.s
     return { pageKey: annotation.pageKey, ...pageFields(annotation), updatedAt: now, nextNumber: 1, annotations: [] };
   }
 
+  /**
+   * updatedAt must be strictly monotonic per annotation: it doubles as the CAS version for
+   * conditional writes (saveIfUnchanged), and ISO-ms precision means two writes in the same
+   * millisecond would otherwise collide and let a stale enrichment pass.
+   */
+  function nextUpdatedAt(existing: Annotation | undefined, now: string): string {
+    const prev = existing ? Date.parse(existing.updatedAt) : NaN;
+    const nowMs = Date.parse(now);
+    const bumped = Number.isFinite(prev) && Number.isFinite(nowMs) && prev >= nowMs ? prev + 1 : nowMs;
+    return new Date(bumped).toISOString();
+  }
+
+  async function upsertIntoRecord(record: PageRecord, annotation: Annotation, now: string): Promise<Annotation> {
+    const index = record.annotations.findIndex((a) => a.id === annotation.id);
+    const existing = index >= 0 ? record.annotations[index] : undefined;
+
+    let number = annotation.number;
+    if (existing) {
+      if (number <= 0) number = existing.number;
+    } else if (number <= 0 || record.annotations.some((a) => a.number === number)) {
+      number = record.nextNumber;
+    }
+
+    const stored = migrateAnnotation({
+      ...annotation,
+      number,
+      createdAt: existing?.createdAt ?? (annotation.createdAt || now),
+      updatedAt: nextUpdatedAt(existing, now),
+    });
+
+    if (index >= 0) record.annotations[index] = stored;
+    else record.annotations.push(stored);
+
+    record.nextNumber = Math.max(record.nextNumber, number + 1);
+    Object.assign(record, pageFields(annotation));
+    record.updatedAt = now;
+    await writeRecord(record);
+    return stored;
+  }
+
   return {
     list: (pageKey) =>
       enqueue(async () => {
@@ -124,31 +180,39 @@ export function createAnnotationRepo(area: chrome.storage.StorageArea = chrome.s
       enqueue(async () => {
         const now = new Date().toISOString();
         const record = (await readRecord(annotation.pageKey)) ?? emptyRecord(annotation, now);
-        const index = record.annotations.findIndex((a) => a.id === annotation.id);
-        const existing = index >= 0 ? record.annotations[index] : undefined;
+        return upsertIntoRecord(record, annotation, now);
+      }),
 
-        let number = annotation.number;
-        if (existing) {
-          if (number <= 0) number = existing.number;
-        } else if (number <= 0 || record.annotations.some((a) => a.number === number)) {
-          number = record.nextNumber;
+    saveIfUnchanged: (annotation, expectUpdatedAt) =>
+      enqueue(async () => {
+        const record = await readRecord(annotation.pageKey);
+        const existing = record?.annotations.find((a) => a.id === annotation.id);
+        if (!record || !existing || existing.updatedAt !== expectUpdatedAt) return null;
+        return upsertIntoRecord(record, annotation, new Date().toISOString());
+      }),
+
+    edit: (pageKey, id, patch) =>
+      enqueue(async () => {
+        const record = await readRecord(pageKey);
+        const existing = record?.annotations.find((a) => a.id === id);
+        if (!record || !existing) return null;
+        const storedById = new Map((existing.measurements ?? []).map((m) => [m.id, m]));
+        const merged: Annotation = { ...existing, comment: patch.comment };
+        if (patch.measurements.length) {
+          merged.measurements = patch.measurements.map((m) => {
+            const prev = storedById.get(m.id);
+            if (!prev) return m;
+            // The staged copy is authoritative for what it carries (desired, a fresh shot);
+            // evidence the stored copy alone has (a late shot/note from enrichment) survives.
+            const next = { ...m };
+            if (next.shot === undefined && prev.shot !== undefined) next.shot = prev.shot;
+            if (next.note === undefined && prev.note !== undefined) next.note = prev.note;
+            return next;
+          });
+        } else {
+          delete merged.measurements;
         }
-
-        const stored = migrateAnnotation({
-          ...annotation,
-          number,
-          createdAt: existing?.createdAt ?? (annotation.createdAt || now),
-          updatedAt: now,
-        });
-
-        if (index >= 0) record.annotations[index] = stored;
-        else record.annotations.push(stored);
-
-        record.nextNumber = Math.max(record.nextNumber, number + 1);
-        Object.assign(record, pageFields(annotation));
-        record.updatedAt = now;
-        await writeRecord(record);
-        return stored;
+        return upsertIntoRecord(record, merged, new Date().toISOString());
       }),
 
     delete: (ids) =>

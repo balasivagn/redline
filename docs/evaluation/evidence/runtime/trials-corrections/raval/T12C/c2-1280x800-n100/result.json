@@ -1,0 +1,89 @@
+{
+  "product": "raval",
+  "task": "T12C",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "pass": "corrections",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "dormant load on 100 nodes",
+      "outcome": "ok",
+      "ms": 36,
+      "detail": {
+        "domComplete": 7.4000000059604645,
+        "loadEvent": 7.4000000059604645,
+        "duration": 7.4000000059604645
+      }
+    },
+    {
+      "name": "dormant phase: scroll + rAF + click + longtasks (observer)",
+      "outcome": "ok",
+      "ms": 2259,
+      "detail": {
+        "scrollMs": 0,
+        "framesIn2s": 122,
+        "longtasksObserved": 0,
+        "legacyGetEntriesByType": 0,
+        "pageClickDelivered": true,
+        "clicksBefore": 0,
+        "clicksAfter": 1
+      }
+    },
+    {
+      "name": "passive state: product present, no capture mode",
+      "outcome": "ok",
+      "ms": 1495
+    },
+    {
+      "name": "passive phase: scroll + rAF + click + longtasks",
+      "outcome": "ok",
+      "ms": 2256,
+      "detail": {
+        "scrollMs": 0,
+        "framesIn2s": 121,
+        "longtasksObserved": 0,
+        "legacyGetEntriesByType": 0,
+        "pageClickDelivered": true,
+        "clicksBefore": 1,
+        "clicksAfter": 2
+      }
+    },
+    {
+      "name": "active state: inspect-hover goal on same node/coords",
+      "outcome": "ok",
+      "ms": 756,
+      "detail": {
+        "hoverTarget": "#n50",
+        "box": {
+          "x": 0,
+          "y": 40,
+          "width": 1280,
+          "height": 17
+        }
+      }
+    },
+    {
+      "name": "active phase: scroll + rAF + click + longtasks",
+      "outcome": "ok",
+      "ms": 2273,
+      "detail": {
+        "scrollMs": 0,
+        "framesIn2s": 121,
+        "longtasksObserved": 0,
+        "legacyGetEntriesByType": 0,
+        "pageClickDelivered": false,
+        "clicksBefore": 2,
+        "clicksAfter": 2
+      }
+    }
+  ],
+  "counts": {
+    "inputs": 8,
+    "clicks": 5,
+    "keys": 0,
+    "passed": 6,
+    "failed": 0
+  }
+}

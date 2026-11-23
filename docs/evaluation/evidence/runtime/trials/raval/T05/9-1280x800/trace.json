@@ -1,0 +1,107 @@
+{
+  "product": "raval",
+  "task": "T05",
+  "repeat": 9,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T16:46:36.709Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 620,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 948,
+      "type": "click",
+      "detail": "panel [data-mode=\"measure\"]"
+    },
+    {
+      "t": 1344,
+      "type": "click",
+      "detail": "sel:#box-a"
+    },
+    {
+      "t": 1674,
+      "type": "click",
+      "detail": "sel:#box-b"
+    },
+    {
+      "t": 32917,
+      "type": "scroll",
+      "detail": "window 0→700"
+    },
+    {
+      "t": 64037,
+      "type": "click",
+      "detail": "sel:#fixed-chip"
+    }
+  ],
+  "steps": [
+    {
+      "name": "pin A→B, scroll 700: labels/highlights behavior recorded",
+      "outcome": "ok",
+      "ms": 62320,
+      "detail": {
+        "before": [
+          "160 × 101",
+          "60px"
+        ],
+        "after": [
+          "160 × 101",
+          "60px"
+        ],
+        "beforeBox": null,
+        "afterBox": null
+      }
+    },
+    {
+      "name": "nested scroller: measure deep target while scrolled",
+      "outcome": "ok",
+      "ms": 373,
+      "detail": {
+        "nestedScrolled": true,
+        "targetVisible": true
+      }
+    },
+    {
+      "name": "fixed element pin while scrolled",
+      "outcome": "ok",
+      "ms": 372,
+      "detail": {
+        "labels": [
+          "60px",
+          "86 × 35"
+        ]
+      }
+    },
+    {
+      "name": "layout shift: pinned measurement after DOM change",
+      "outcome": "ok",
+      "ms": 550,
+      "detail": {
+        "labels": [
+          "60px",
+          "637px",
+          "260 × 35",
+          "918px"
+        ]
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "ebddpkidhbebiahgfohkibpehljicgkh",
+  "counts": {
+    "inputs": 6,
+    "clicks": 4,
+    "keys": 0,
+    "passed": 4,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T16:47:41.668Z"
+}

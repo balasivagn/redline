@@ -1,0 +1,118 @@
+{
+  "product": "redline",
+  "task": "T06",
+  "repeat": 9,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T16:45:16.887Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 612,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 857,
+      "type": "click",
+      "detail": "guides surface (650,700)"
+    },
+    {
+      "t": 31201,
+      "type": "click",
+      "detail": "right-click v@650"
+    },
+    {
+      "t": 31505,
+      "type": "key",
+      "detail": "Meta+z"
+    },
+    {
+      "t": 32254,
+      "type": "click",
+      "detail": "pill"
+    }
+  ],
+  "steps": [
+    {
+      "name": "open guides workspace, place with real mouse click (h700+v650)",
+      "outcome": "ok",
+      "ms": 126
+    },
+    {
+      "name": "numeric placement via panel + undo/redo buttons",
+      "outcome": "ok",
+      "ms": 30105,
+      "detail": {
+        "before": 3,
+        "mid": 2,
+        "after": 3
+      }
+    },
+    {
+      "name": "drag guide to snap at box-a top edge (140.25)",
+      "outcome": "ok",
+      "ms": 187,
+      "detail": {
+        "snapped": true
+      }
+    },
+    {
+      "name": "right-click deletes a guide; ⌘Z restores it",
+      "outcome": "ok",
+      "ms": 313,
+      "detail": {
+        "before": 3,
+        "mid": 2,
+        "after": 3
+      }
+    },
+    {
+      "name": "mode switch: guides persist when opening markup",
+      "outcome": "ok",
+      "ms": 115,
+      "detail": {
+        "before": 3,
+        "during": 3
+      }
+    },
+    {
+      "name": "reload: guides persist at document positions",
+      "outcome": "ok",
+      "ms": 710,
+      "detail": {
+        "persisted": [
+          {
+            "axis": "h",
+            "pos": 140.25,
+            "label": ""
+          },
+          {
+            "axis": "v",
+            "pos": 650,
+            "label": ""
+          },
+          {
+            "axis": "v",
+            "pos": 345,
+            "label": ""
+          }
+        ]
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "counts": {
+    "inputs": 5,
+    "clicks": 3,
+    "keys": 1,
+    "passed": 6,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T16:45:49.224Z"
+}

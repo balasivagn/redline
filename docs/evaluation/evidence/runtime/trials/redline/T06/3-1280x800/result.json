@@ -1,0 +1,47 @@
+{
+  "product": "redline",
+  "task": "T06",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "open guides workspace, place with real mouse click (h700+v650)",
+      "outcome": "ok",
+      "ms": 125
+    },
+    {
+      "name": "numeric placement via panel + undo/redo buttons",
+      "outcome": "ok",
+      "ms": 30106
+    },
+    {
+      "name": "drag guide to snap at box-a top edge (140.25)",
+      "outcome": "ok",
+      "ms": 182
+    },
+    {
+      "name": "right-click deletes a guide; ⌘Z restores it",
+      "outcome": "ok",
+      "ms": 316
+    },
+    {
+      "name": "mode switch: guides persist when opening markup",
+      "outcome": "ok",
+      "ms": 101
+    },
+    {
+      "name": "reload: guides persist at document positions",
+      "outcome": "ok",
+      "ms": 710
+    }
+  ],
+  "counts": {
+    "inputs": 5,
+    "clicks": 3,
+    "keys": 1,
+    "passed": 6,
+    "failed": 0
+  }
+}

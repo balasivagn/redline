@@ -1,0 +1,1634 @@
+{
+  "reviewer": "sol",
+  "protocol": "v1",
+  "items": [
+    {
+      "id": "F1",
+      "criterion": "Inspection",
+      "requirementIds": [
+        "T01",
+        "T02",
+        "T10"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Identify target; inspect typography/color/box and copy scoped values with access disclosure.",
+      "reproduction": "Read T01, T02, T10 traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T02/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T02/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T02/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T10/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T10/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T10/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png"
+        ],
+        "rationale": "Computed font fields, custom properties and copied JSON are observed across repeats; visible inspector discloses unreadable stylesheet.",
+        "confidence": "medium",
+        "limitations": [
+          "Raw T02 hover detail is empty cardText; padded-box numeric fidelity is screenshot-only."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T02/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T02/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T10/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T10/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T10/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png"
+        ],
+        "rationale": "Typography/color/box inspection and CSS copy work; scoped cross-origin inspection remains NE and inaccessible stylesheet disclosure is absent.",
+        "confidence": "medium",
+        "limitations": [
+          "Global token browser is unique and earns no shared bonus; export artifact NE."
+        ]
+      }
+    },
+    {
+      "id": "F2",
+      "criterion": "Measurement",
+      "requirementIds": [
+        "T03",
+        "T04",
+        "T05"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Measure both orders/axes and distinguish required geometric relationships.",
+      "reproduction": "Read T03, T04, T05 traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/3-1280x800/trace.json"
+        ],
+        "rationale": "Core fractional pair measurement and relationship-specific overlap/inset/gap options are demonstrated.",
+        "confidence": "medium",
+        "limitations": [
+          "Sticky/layout-shift truth and fixed-target lifecycle are not established; no edge-complete 4."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T03/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T03/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/3-1280x800/trace.json"
+        ],
+        "rationale": "Basic pairs work in both orders/axes; rounded 60/80 px and one scalar do not communicate overlap versus containment versus touching.",
+        "confidence": "medium",
+        "limitations": [
+          "Single zero gap can be geometrically valid; limited semantics is not a fabricated incorrect-distance defect."
+        ]
+      }
+    },
+    {
+      "id": "F3",
+      "criterion": "Guides/rulers",
+      "requirementIds": [
+        "T06"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Place/move/snap/delete and undo guides; retain documented positions across reload/modes.",
+      "reproduction": "Read T06 traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/3-1280x800/trace.json"
+        ],
+        "rationale": "Placement, snap to 140.25, deletion/undo, redo and reload persistence are demonstrated in three repeats.",
+        "confidence": "medium",
+        "limitations": [
+          "Not all narrow-space/ruler edge interactions sampled."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/3-1280x800/trace.json"
+        ],
+        "rationale": "Placement/snap/delete/undo and stored guides work; reload rehydration needs recorded off/on recovery.",
+        "confidence": "medium",
+        "limitations": [
+          "Auto-reactivation observation is conditional on the API-driven harness, not a confirmed supported-UI defect."
+        ]
+      }
+    },
+    {
+      "id": "F4",
+      "criterion": "Annotation/markup",
+      "requirementIds": [
+        "T07",
+        "T09"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Draw/edit arrow and pen; cancel/undo; add textual feedback.",
+      "reproduction": "Read T07, T09 traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/3-1280x800/trace.json"
+        ],
+        "rationale": "Drawing, undo/redo, transitions and durable comment edits work; editing/moving an existing drawing was not verified.",
+        "confidence": "medium",
+        "limitations": [
+          "Comment editing cannot substitute for existing-arrow editing; session markup is distinct from saved comments."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/3-1280x800/trace.json"
+        ],
+        "rationale": "Arrow/pen drawing, undo and note commit are observed; existing-drawing editing and verified note edit/delete outcomes remain NE.",
+        "confidence": "medium",
+        "limitations": [
+          "Session-scoped notes are disclosed behavior, not lost successfully saved records."
+        ]
+      }
+    },
+    {
+      "id": "F5",
+      "criterion": "Capture/export",
+      "requirementIds": [
+        "T08"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Produce PNG for requested visible region/viewport with truthful dimensions.",
+      "reproduction": "Read T08 traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md"
+        ],
+        "rationale": "Region PNG is produced in all three corrections but 300×200 declaration yields 298×198.",
+        "confidence": "medium",
+        "limitations": [
+          "Comment screenshot and offscreen/view-change output NE; no credit for artifact-less output."
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/corrected-summary.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md"
+        ],
+        "rationale": "Three corrected trials produce distinct new viewport and exact 300×200 region PNG downloads.",
+        "confidence": "medium",
+        "limitations": [
+          "Offscreen/view-change capture unverified; no 4."
+        ]
+      }
+    },
+    {
+      "id": "R1",
+      "criterion": "Numeric/output truth",
+      "requirementIds": [
+        "T02",
+        "T03",
+        "T04",
+        "T08"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Values and captured output agree with ground truth and clearly convey precision.",
+      "reproduction": "Read T02, T03, T04, T08 traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T04/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/corrected-summary.json"
+        ],
+        "rationale": "Fractional geometry is accurate in sampled chooser cases, but consistently over-declared region PNG dimensions are an observed output error.",
+        "confidence": "medium",
+        "limitations": [
+          "Minor crop discrepancy does not by itself establish the METHOD materially-incorrect-measurement release gate."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T03/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T03/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T04/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/corrected-summary.json"
+        ],
+        "rationale": "Capture is exact; geometry display rounds 59.75 to 60 and 79.75 to 80, while zero labels conflate relationships.",
+        "confidence": "medium",
+        "limitations": [
+          "Rounded display is not proof of a materially false underlying distance; T04 relationship correctness assertions absent."
+        ]
+      }
+    },
+    {
+      "id": "R2",
+      "criterion": "Persistence/lifecycle",
+      "requirementIds": [
+        "T05",
+        "T06",
+        "T09"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Saved material returns intact; live/historical presentation remains interpretable.",
+      "reproduction": "Read T05, T06, T09 traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T05/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T05/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T05/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/3-1280x800/trace.json"
+        ],
+        "rationale": "Saved guides/comments return and comment edits/delete-undo pass; document anchoring is demonstrated.",
+        "confidence": "medium",
+        "limitations": [
+          "Sticky, route lifecycle and layout-shift expectations are incomplete; cannot rate full baseline 3."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T05/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T05/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T05/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T09/3-1280x800/trace.json"
+        ],
+        "rationale": "Saved guide records rehydrate after recovery; annotations are documented session material.",
+        "confidence": "medium",
+        "limitations": [
+          "Reload active-state mismatch observed, not yet supported-UI reproduced; route/sticky and verified note editing incomplete."
+        ]
+      }
+    },
+    {
+      "id": "R3",
+      "criterion": "Cancellation/undo",
+      "requirementIds": [
+        "T06",
+        "T07",
+        "T09",
+        "T11"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Undo/cancel recover expected state and page input.",
+      "reproduction": "Read T06, T07, T09, T11 traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T06/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/3-1280x800/trace.json"
+        ],
+        "rationale": "Guide/drawing undo, drawing redo, comment delete undo and Esc recovery repeatedly work.",
+        "confidence": "medium",
+        "limitations": [
+          "Existing annotation editing cancellation not tested; no comprehensive failure suite."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/3-1280x800/trace.json"
+        ],
+        "rationale": "Guide/drawing undo and T07 Esc restore page input; T11 R/D cascade records deactivatedByEsc:false.",
+        "confidence": "medium",
+        "limitations": [
+          "T11 mode-dependent Esc observation needs supported-UI reproduction; note delete/undo outcome NE."
+        ]
+      }
+    },
+    {
+      "id": "R4",
+      "criterion": "Tool transitions",
+      "requirementIds": [
+        "T01",
+        "T06",
+        "T07",
+        "T11"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Requested mode owns input; switch both ways without ambiguous state.",
+      "reproduction": "Read T01, T06, T07, T11 traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/3-1280x800/trace.json"
+        ],
+        "rationale": "Measure↔markup transition closes competing panel, preserves strokes and returns page input on exit.",
+        "confidence": "medium",
+        "limitations": [
+          "No exhaustive interleaving stress test."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/3-1280x800/trace.json"
+        ],
+        "rationale": "Mode keys and core drawing transitions execute; item visibility is ambiguous and detailed per-tool routing unverified.",
+        "confidence": "medium",
+        "limitations": [
+          "itemsStayedVisible:false alone is not destruction; no stored-record loss asserted."
+        ]
+      }
+    },
+    {
+      "id": "R5",
+      "criterion": "Capture/failure integrity",
+      "requirementIds": [
+        "T08"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Correct-page capture, cancellation and failure handling preserve user work.",
+      "reproduction": "Read T08 traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": null,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json"
+        ],
+        "rationale": "Region truth is known, but wrong-page, navigation/cancel and failure-integrity behavior lack sufficient evidence.",
+        "confidence": "medium",
+        "limitations": [
+          "PNG output and a no-record comment trial cannot establish failure integrity."
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+          "docs/evaluation/evidence/runtime/corrected-summary.json"
+        ],
+        "rationale": "Successful viewport/region downloads do not establish correct-page capture through navigation or failure handling.",
+        "confidence": "medium",
+        "limitations": [
+          "No offscreen/view-change/failure suite; token export artifact unavailable."
+        ]
+      }
+    },
+    {
+      "id": "U1",
+      "criterion": "Findability/labels",
+      "requirementIds": [
+        "T01",
+        "T02",
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Visible tool identity and action labels support locating the shared tasks.",
+      "reproduction": "Read T01, T02, VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png"
+        ],
+        "rationale": "Pin/Area/Measure labels help, but Inspect is nested under Measure and Guides/Markup live in opposite corners with tiny controls.",
+        "confidence": "medium",
+        "limitations": [
+          "Expert heuristic, not measured novice discovery."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png"
+        ],
+        "rationale": "Compact mode bar uses recognizable symbols; icon-only modes require interpretation/help to find names.",
+        "confidence": "medium",
+        "limitations": [
+          "Shortcut help supplies names; no novice study or tooltip walkthrough."
+        ]
+      }
+    },
+    {
+      "id": "U2",
+      "criterion": "Task steps and feedback",
+      "requirementIds": [
+        "T03",
+        "T06",
+        "T07",
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Steps expose current action, next action and outcome.",
+      "reproduction": "Read T03, T06, T07, VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T03/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/measurement.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png"
+        ],
+        "rationale": "Top instruction bar, selected mode and explicit relation chooser communicate stages and precision.",
+        "confidence": "medium",
+        "limitations": [
+          "Chooser has substantial choice density; cannot infer human speed from automation."
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T03/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T03/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T03/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/measurement.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png"
+        ],
+        "rationale": "A/B badges, connected label, next-element hint and contextual subtool choices give clear happy-path feedback.",
+        "confidence": "medium",
+        "limitations": [
+          "T12 and trial delays do not measure human task ease; edge semantics remain limited."
+        ]
+      }
+    },
+    {
+      "id": "U3",
+      "criterion": "Recovery",
+      "requirementIds": [
+        "T06",
+        "T07",
+        "T09",
+        "T11"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Visible recovery/cancel options restore a comprehensible state.",
+      "reproduction": "Read T06, T07, T09, T11 traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T09/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/3-1280x800/trace.json"
+        ],
+        "rationale": "Undo/redo, timed delete undo and Esc cascade provide demonstrated recovery.",
+        "confidence": "medium",
+        "limitations": [
+          "No error-state walkthrough; focus return only BODY recorded."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T06/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T07/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/3-1280x800/trace.json"
+        ],
+        "rationale": "Undo and simple Esc work, but reload needs a power cycle and the longer Esc sequence stays active.",
+        "confidence": "medium",
+        "limitations": [
+          "Conditional observations require supported-UI confirmation; no generic Esc-broken claim."
+        ]
+      }
+    },
+    {
+      "id": "U4",
+      "criterion": "Obstruction/density",
+      "requirementIds": [
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Tools leave relevant page content and controls visible at sampled sizes.",
+      "reproduction": "Read VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png"
+        ],
+        "rationale": "Main toolbar overlaps markup palette at both widths; dense inspector truncates values and reaches behind the toolbar.",
+        "confidence": "medium",
+        "limitations": [
+          "Visual overlap demonstrated; exact click-target blockage not replayed."
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png"
+        ],
+        "rationale": "Small central bar and vertically grouped popovers avoid toolbar-to-toolbar collisions in sampled views.",
+        "confidence": "medium",
+        "limitations": [
+          "Popovers still cover page targets; no constrained-edge or zoom testing."
+        ]
+      }
+    },
+    {
+      "id": "U5",
+      "criterion": "Coherent navigation/modes",
+      "requirementIds": [
+        "T07",
+        "T11",
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Mode organization and exits remain predictable.",
+      "reproduction": "Read T07, T11, VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png"
+        ],
+        "rationale": "Settings navigation is orderly; page controls split among top-right Guides, lower-left Markup and bottom-right review/measure bar.",
+        "confidence": "medium",
+        "limitations": [
+          "Separate workspaces are not inherently wrong; weak visible relationship between them limits coherence."
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png"
+        ],
+        "rationale": "Inspect/Measure/Guides/Annotate share one stable anchor and consistent contextual popovers.",
+        "confidence": "medium",
+        "limitations": [
+          "Reload/Esc correctness remains separately qualified; no long-session navigation study."
+        ]
+      }
+    },
+    {
+      "id": "V1",
+      "criterion": "Typography/readability",
+      "requirementIds": [
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Actual rendered type remains readable with clear data/label distinction.",
+      "reproduction": "Read VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/font-evidence.json",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png"
+        ],
+        "rationale": "System sans labels and monospace numbers fit a precision tool, but small compressed metadata, long truncated CSS values and dense guide hints impede reading.",
+        "confidence": "medium",
+        "limitations": [
+          "No zoom testing or complete measured line-height/weight census; fixture heading is page typography, not product identity."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/font-evidence.json",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png"
+        ],
+        "rationale": "Fallback sans is orderly, with aligned monospace values, but small pale token values/help text and tiny segmented-control labels weaken readability.",
+        "confidence": "medium",
+        "limitations": [
+          "Neue Plak faces unloaded in default captures; forced-loaded frame is supplementary only; exact contrast unmeasured."
+        ]
+      }
+    },
+    {
+      "id": "V2",
+      "criterion": "Hierarchy/composition",
+      "requirementIds": [
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Panel/action/data priorities are visually organized.",
+      "reproduction": "Read VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png"
+        ],
+        "rationale": "Settings has strong headings and separators; simultaneous floating bars and crowded inspector compete with the primary task.",
+        "confidence": "medium",
+        "limitations": [
+          "No populated all-reviews visual; empty state does not prove dense-state quality."
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png"
+        ],
+        "rationale": "Single toolbar anchor, grouped controls and restrained cards create a clear primary/secondary hierarchy.",
+        "confidence": "medium",
+        "limitations": [
+          "Sparse token sample; large lists/error/narrow states absent, preventing 4."
+        ]
+      }
+    },
+    {
+      "id": "V3",
+      "criterion": "Spacing/alignment",
+      "requirementIds": [
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Controls and data align without unintended collisions.",
+      "reproduction": "Read VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png"
+        ],
+        "rationale": "Within-row alignment is disciplined, but palette/main-bar collision and clipped inspector footer are material layout inconsistencies.",
+        "confidence": "medium",
+        "limitations": [
+          "No responsive range beyond 1280/1440 widths."
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/markup.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png"
+        ],
+        "rationale": "Regular rows, even swatch spacing and aligned toggles hold across the sampled widths/themes without bar collisions.",
+        "confidence": "medium",
+        "limitations": [
+          "Not narrow/zoom or dense-content validation."
+        ]
+      }
+    },
+    {
+      "id": "V4",
+      "criterion": "Color/contrast/state differentiation",
+      "requirementIds": [
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Selected and passive states are visibly distinct across light/dark pages.",
+      "reproduction": "Read VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-dark/measurement.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png"
+        ],
+        "rationale": "Ink/white labels plus red selected pills and outlines make active tools conspicuous in both fixture themes.",
+        "confidence": "medium",
+        "limitations": [
+          "Muted microcopy and white-on-red require measured contrast; no WCAG claim; errors not sampled."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/measurement.png"
+        ],
+        "rationale": "Orange outlines and peach selection consistently indicate active tools, but pale gray small text and controls on white have weak visible emphasis.",
+        "confidence": "medium",
+        "limitations": [
+          "White panels on dark pages are an aesthetic choice, not proof of contrast failure; exact ratios unmeasured."
+        ]
+      }
+    },
+    {
+      "id": "V5",
+      "criterion": "Component/icon/motion consistency",
+      "requirementIds": [
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Controls and icons use a coherent vocabulary; motion does not compromise clarity.",
+      "reproduction": "Read VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png"
+        ],
+        "rationale": "Red/ink rounded controls recur, but symbol-heavy utility bars and native-looking settings inputs differ in finish and density.",
+        "confidence": "medium",
+        "limitations": [
+          "Static images do not establish motion quality; no motion bonus/penalty."
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-hover.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png"
+        ],
+        "rationale": "Fine-line icons, rounded white cards, pills and toggles maintain a consistent visual system.",
+        "confidence": "medium",
+        "limitations": [
+          "Original faded toolbar invalid; settled rest/hover opaque; no motion/accessibility inference from stills."
+        ]
+      }
+    },
+    {
+      "id": "B1",
+      "criterion": "Distinctive identity",
+      "requirementIds": [
+        "brand",
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Recognizable product identity beyond generic UI styling.",
+      "reproduction": "Read brand, VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/brand/redline-icon-16.png",
+          "docs/evaluation/evidence/brand/redline-icon-32.png",
+          "docs/evaluation/evidence/brand/redline-icon-128.png",
+          "docs/brand/README.md",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png"
+        ],
+        "rationale": "Extended red R foot connects name, redline motif and precise annotation; ink/red palette is recognizable.",
+        "confidence": "medium",
+        "limitations": [
+          "Expert opinion; no recognition study or competitor distinctiveness survey."
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/brand/raval-icon-16.png",
+          "docs/evaluation/evidence/brand/raval-icon-32.png",
+          "docs/evaluation/evidence/brand/raval-icon-128.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/inventory.json"
+        ],
+        "rationale": "Orange measuring-frame native icon directly signals spatial tooling; spare white/orange runtime has a recognizable character.",
+        "confidence": "medium",
+        "limitations": [
+          "Toolbar uses a different black angular mark, weakening one-to-one recognition; no user study."
+        ]
+      }
+    },
+    {
+      "id": "B2",
+      "criterion": "Icon/wordmark legibility at actual sizes",
+      "requirementIds": [
+        "brand"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Native 16/32/128 icons remain identifiable; wordmark use is evidenced.",
+      "reproduction": "Read brand traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/brand/redline-icon-16.png",
+          "docs/evaluation/evidence/brand/redline-icon-32.png",
+          "docs/evaluation/evidence/brand/redline-icon-128.png",
+          "docs/brand/assets/redline-wordmark-v1.png"
+        ],
+        "rationale": "Flat R silhouette remains legible at 16 and clearer at 32/128; horizontal wordmark reads at supplied size.",
+        "confidence": "medium",
+        "limitations": [
+          "16px counter/foot compressed; wordmark not supplied at a defined small runtime size; transparent-image viewer background affects dark lettering."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/brand/raval-icon-16.png",
+          "docs/evaluation/evidence/brand/raval-icon-32.png",
+          "docs/evaluation/evidence/brand/raval-icon-128.png",
+          "docs/evaluation/evidence/brand/assets.json"
+        ],
+        "rationale": "128px measuring frame is clear and 32px recognizable; 16px frame survives but interior ruler detail collapses.",
+        "confidence": "medium",
+        "limitations": [
+          "No matched small runtime wordmark raster; source angular logo inspected separately, not rendered as a substitute."
+        ]
+      }
+    },
+    {
+      "id": "B3",
+      "criterion": "Coherence across surfaces/assets",
+      "requirementIds": [
+        "brand",
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Native assets and runtime surfaces share identity, color and type roles.",
+      "reproduction": "Read brand, VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 3,
+        "evidence": [
+          "docs/brand/README.md",
+          "docs/evaluation/evidence/brand/redline-icon-16.png",
+          "docs/evaluation/evidence/brand/redline-icon-32.png",
+          "docs/evaluation/evidence/brand/redline-icon-128.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/reviews.png"
+        ],
+        "rationale": "Same red R appears in toolbar/settings/reviews; red selection and system sans/mono match documented product roles.",
+        "confidence": "medium",
+        "limitations": [
+          "Marketing heavy lettering is deliberately separate; board is concept evidence only and earns no runtime polish points."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/brand/raval-icon-16.png",
+          "docs/evaluation/evidence/brand/raval-icon-32.png",
+          "docs/evaluation/evidence/brand/raval-icon-128.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/font-evidence.json",
+          "docs/evaluation/evidence/inventory.json"
+        ],
+        "rationale": "Orange accent is consistent, but launcher measuring-frame and black toolbar lightning-like mark differ; declared Neue Plak is not loaded in captured default UI.",
+        "confidence": "medium",
+        "limitations": [
+          "Source logo/welcome read only; font mismatch observed in this environment, not generalized across installs."
+        ]
+      }
+    },
+    {
+      "id": "B4",
+      "criterion": "Product language/positioning",
+      "requirementIds": [
+        "brand",
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Copy states concrete workflow and limitations without misleading promises.",
+      "reproduction": "Read brand, VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 3,
+        "evidence": [
+          "docs/brand/README.md",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+          "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/reviews.png"
+        ],
+        "rationale": "Pin/Area/Measure and empty-state guidance align with contextual feedback; settings specify agent Markdown/JSON purpose.",
+        "confidence": "medium",
+        "limitations": [
+          "Voice/source extras are unweighted and their runtime quality unverified."
+        ]
+      },
+      "raval": {
+        "rating": 3,
+        "evidence": [
+          "docs/evaluation/evidence/inventory.json",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png",
+          "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png"
+        ],
+        "rationale": "Inspect/Measure/Guides/Annotate and direct instructions explain tool purpose; welcome source discloses session lifetime and browser-page restrictions.",
+        "confidence": "medium",
+        "limitations": [
+          "Precision/pixel-perfect source copy needs qualification for integer-rounded displayed geometry; welcome not runtime walked."
+        ]
+      }
+    },
+    {
+      "id": "A1",
+      "criterion": "Keyboard task completion/focus",
+      "requirementIds": [
+        "T11",
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Measured representative accessibility task completion/checks.",
+      "reproduction": "Read T11, VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": null,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md"
+        ],
+        "rationale": "T11 demonstrates mode keys and host-level BODY focus only; activation is harness-limited and selection used pointer hover/click. Full keyboard-only task/focus restoration not established.",
+        "confidence": "medium",
+        "limitations": [
+          "NE is insufficient evidence, not an accessibility failure."
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md"
+        ],
+        "rationale": "T11 demonstrates mode keys and host-level BODY focus only; activation is harness-limited and selection used pointer hover/click. Full keyboard-only task/focus restoration not established.",
+        "confidence": "medium",
+        "limitations": [
+          "NE is insufficient evidence, not an accessibility failure."
+        ]
+      }
+    },
+    {
+      "id": "A2",
+      "criterion": "Semantics/announcements",
+      "requirementIds": [
+        "T11",
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Measured representative accessibility task completion/checks.",
+      "reproduction": "Read T11, VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": null,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md"
+        ],
+        "rationale": "No accessibility-tree or screen-reader/announcement evidence; source semantics alone cannot establish functioning accessibility.",
+        "confidence": "medium",
+        "limitations": [
+          "NE is insufficient evidence, not an accessibility failure."
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md"
+        ],
+        "rationale": "No accessibility-tree or screen-reader/announcement evidence; source semantics alone cannot establish functioning accessibility.",
+        "confidence": "medium",
+        "limitations": [
+          "NE is insufficient evidence, not an accessibility failure."
+        ]
+      }
+    },
+    {
+      "id": "A3",
+      "criterion": "Contrast/reduced motion",
+      "requirementIds": [
+        "T11",
+        "VIS"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Measured representative accessibility task completion/checks.",
+      "reproduction": "Read T11, VIS traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": null,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/redline/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md"
+        ],
+        "rationale": "No measured contrast-pair audit or prefers-reduced-motion runtime check. Visual impressions cannot establish this combined accessibility criterion.",
+        "confidence": "medium",
+        "limitations": [
+          "NE is insufficient evidence, not an accessibility failure."
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T11/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md"
+        ],
+        "rationale": "No measured contrast-pair audit or prefers-reduced-motion runtime check. Visual impressions cannot establish this combined accessibility criterion.",
+        "confidence": "medium",
+        "limitations": [
+          "NE is insufficient evidence, not an accessibility failure."
+        ]
+      }
+    },
+    {
+      "id": "P1",
+      "criterion": "Dormant/active overhead",
+      "requirementIds": [
+        "T12C"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Matched modes and node sizes measure attributable overhead.",
+      "reproduction": "Read T12C traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n10000/trace.json"
+        ],
+        "rationale": "Nine corrected runs observe zero buffered longtasks and approximately 121–122 frames per two seconds in dormant/passive/active modes.",
+        "confidence": "medium",
+        "limitations": [
+          "No extension-free paired overhead baseline or CPU/memory budget; #n50 target y=-1640 for 1k/10k nodes, so active target-hit work is not validated. Measured coarse sampling only."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n10000/trace.json"
+        ],
+        "rationale": "Nine corrected runs observe zero buffered longtasks and approximately 121–122 frames per two seconds in dormant/passive/active modes.",
+        "confidence": "medium",
+        "limitations": [
+          "No extension-free paired overhead baseline or CPU/memory budget; #n50 target y=-1640 for 1k/10k nodes, so active target-hit work is not validated. Measured coarse sampling only."
+        ]
+      }
+    },
+    {
+      "id": "P2",
+      "criterion": "Interaction latency",
+      "requirementIds": [
+        "T12C"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Event-to-visible-result latency with repeated distributions.",
+      "reproduction": "Read T12C traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": null,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md"
+        ],
+        "rationale": "Step wall times contain scripted waits and selector timeouts; rAF counts do not measure input-to-paint latency.",
+        "confidence": "medium",
+        "limitations": [
+          "No measured pointer-to-overlay or action-to-feedback distribution."
+        ]
+      },
+      "raval": {
+        "rating": null,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md"
+        ],
+        "rationale": "Step wall times contain scripted waits and selector timeouts; rAF counts do not measure input-to-paint latency.",
+        "confidence": "medium",
+        "limitations": [
+          "No measured pointer-to-overlay or action-to-feedback distribution."
+        ]
+      }
+    },
+    {
+      "id": "P3",
+      "criterion": "Page interference across fixtures",
+      "requirementIds": [
+        "T01",
+        "T05",
+        "T12C"
+      ],
+      "state": "Canonical local source builds; runtime repeats 1–3 at 1280×800 light; visuals additionally both sizes/themes as enumerated.",
+      "expected": "Input/scroll behavior remains appropriate in dormant, passive and active capture modes.",
+      "reproduction": "Read T01, T05, T12C traces and corresponding screenshots in evidence/runtime; replay only in a separately authorized evidence collection.",
+      "redline": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c2-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c3-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T01/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T05/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T05/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/redline/T05/3-1280x800/trace.json"
+        ],
+        "rationale": "All corrected sizes/repeats deliver clicks dormant/passive and consume clicks in active capture mode; T01 restores host input.",
+        "confidence": "medium",
+        "limitations": [
+          "Expected active interception is not a defect. Limited synthetic fixtures; sticky and real-site/CSP/SPA compatibility not established; offscreen hover target limits generalization."
+        ]
+      },
+      "raval": {
+        "rating": 2,
+        "evidence": [
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n100/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n1000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c2-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c3-1280x800-n10000/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T01/3-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T05/1-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T05/2-1280x800/trace.json",
+          "docs/evaluation/evidence/runtime/trials/raval/T05/3-1280x800/trace.json"
+        ],
+        "rationale": "All corrected sizes/repeats deliver clicks dormant/passive and consume clicks in active capture mode; T01 restores host input.",
+        "confidence": "medium",
+        "limitations": [
+          "Expected active interception is not a defect. Limited synthetic fixtures; sticky and real-site/CSP/SPA compatibility not established; offscreen hover target limits generalization."
+        ]
+      }
+    }
+  ],
+  "viewedImages": [
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-rest.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/toolbar-hover.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-light/hover-inspect.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/measurement.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/guides.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-hover.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/hover-inspect.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/measurement.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/guides.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/markup.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-dark/toolbar-rest.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-dark/toolbar-hover.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1280x800-dark/hover-inspect.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-dark/measurement.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-dark/guides.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-dark/markup.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-dark/toolbar-rest.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-dark/toolbar-hover.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-dark/hover-inspect.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-dark/measurement.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-dark/guides.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-dark/markup.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-light/toolbar-rest.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-light/toolbar-hover.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-light/hover-inspect.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-light/measurement.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-light/guides.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-light/markup.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1440x900-light/toolbar-rest.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1440x900-light/toolbar-hover.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1440x900-light/hover-inspect.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-light/measurement.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-light/guides.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-light/markup.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-dark/toolbar-rest.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-dark/toolbar-hover.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/redline/VISC/c1-1440x900-dark/hover-inspect.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/measurement.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/guides.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/markup.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1440x900-dark/toolbar-rest.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1440x900-dark/toolbar-hover.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1440x900-dark/hover-inspect.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/measurement.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/guides.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1440x900-dark/markup.png",
+    "docs/evaluation/evidence/brand/redline-icon-16.png",
+    "docs/evaluation/evidence/brand/redline-icon-32.png",
+    "docs/evaluation/evidence/brand/redline-icon-128.png",
+    "docs/evaluation/evidence/brand/raval-icon-16.png",
+    "docs/evaluation/evidence/brand/raval-icon-32.png",
+    "docs/evaluation/evidence/brand/raval-icon-128.png",
+    "docs/brand/assets/redline-wordmark-v1.png",
+    "docs/brand/assets/redline-brand-board-v1.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/options.png",
+    "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/reviews.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+    "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png",
+    "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/t02-details.png",
+    "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/t02-boxmodel.png",
+    "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-loaded-fonts.png"
+  ],
+  "overall": {
+    "redline": null,
+    "raval": null,
+    "reason": "WITHHOLD overall: A has 0/3 supported items and P has 2/3 (<80%); R has 4/5. Weighted supported coverage 88.3333% (<90%). No renormalization and no winner."
+  },
+  "scope": {
+    "round": 1,
+    "reviewType": "Unblinded independent expert inspection of existing evidence; subjective visual judgment; no human study.",
+    "products": {
+      "redline": {
+        "version": "0.1.0",
+        "head": "5504b5cd2ae1e9ec896abc90d85d3f7d233ee0a2",
+        "provenanceLimitation": "Dirty source historical byte equality is not proven; canonical source digest included evidence. Loaded artifact/source-only attestation read."
+      },
+      "raval": {
+        "version": "0.4.0",
+        "head": "3cf9e30756b0acb2ce3c2ea8d93273dc1a03f74b",
+        "provenanceLimitation": "Canonical build of workspace-local reference copy; no store-version inference."
+      }
+    },
+    "environment": "Headless Chromium 157.0.8103.15, macOS arm64, DPR1. Functional repetitions 1–3 at 1280×800; matched visual states also 1440×900 and both fixture themes.",
+    "restrictions": "No product edits, reruns, commits, subagents, or previous-review scores. Only sol.md and sol.json written.",
+    "sourceReads": [
+      "docs/evaluation/METHOD.md",
+      "docs/evaluation/INVENTORY.md",
+      "docs/evaluation/evidence/inventory.json",
+      "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+      "docs/evaluation/evidence/runtime/corrected-summary.json",
+      "docs/evaluation/evidence/runtime/provenance-source-hashes.json",
+      "docs/ARCHITECTURE.md",
+      "docs/WIREFRAMES.md",
+      "docs/brand/README.md",
+      "docs/evaluation/evidence/brand/assets.json",
+      "/Users/balasivagnanam/Codes/github-downloaded-projects/raval/README.md",
+      "/Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/web/app/welcome/page.tsx",
+      "/Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/assets/raval-logo.svg"
+    ]
+  },
+  "categorySupport": [
+    {
+      "category": "F",
+      "weight": 15,
+      "redlineSupported": 5,
+      "ravalSupported": 5,
+      "total": 5,
+      "qualifies": true,
+      "note": "Capabilities evidenced at basic/core levels; edits/offscreen capture and scoped Raval tokens remain incomplete; unique capabilities excluded."
+    },
+    {
+      "category": "R",
+      "weight": 25,
+      "redlineSupported": 4,
+      "ravalSupported": 4,
+      "total": 5,
+      "qualifies": true,
+      "note": "80% item coverage exactly; R5 NE for failure integrity. Baseline trial counts do not imply full reliability."
+    },
+    {
+      "category": "U",
+      "weight": 20,
+      "redlineSupported": 5,
+      "ravalSupported": 5,
+      "total": 5,
+      "qualifies": true,
+      "note": "Expert heuristic ratings backed by traces/screenshots; no human timings or discoverability population."
+    },
+    {
+      "category": "V",
+      "weight": 20,
+      "redlineSupported": 5,
+      "ravalSupported": 5,
+      "total": 5,
+      "qualifies": true,
+      "note": "64 original-resolution images enumerated, including all 4 size/theme combinations for 6 states per product. Dense/error/narrow/motion limits prevent excellent-state assertions."
+    },
+    {
+      "category": "B",
+      "weight": 10,
+      "redlineSupported": 4,
+      "ravalSupported": 4,
+      "total": 4,
+      "qualifies": true,
+      "note": "Equivalent native icons inspected at 16/32/128; runtime and concept assets distinguished. Small runtime wordmark evidence partial; no recognition study."
+    },
+    {
+      "category": "A",
+      "weight": 5,
+      "redlineSupported": 0,
+      "ravalSupported": 0,
+      "total": 3,
+      "qualifies": false,
+      "note": "No complete keyboard task, screen-reader semantics, measured contrast or reduced-motion runtime audit."
+    },
+    {
+      "category": "P",
+      "weight": 5,
+      "redlineSupported": 2,
+      "ravalSupported": 2,
+      "total": 3,
+      "qualifies": false,
+      "note": "Coarse overhead and contextual clicks measured; interaction latency NE and active hover target offscreen on larger fixtures."
+    }
+  ],
+  "unsupportedAssertions": [
+    {
+      "evidence": "docs/evaluation/evidence/runtime/RUNTIME.md",
+      "assertion": "All task bodies/ok counts establish completed tasks; no NE.",
+      "correction": "Use corrected-summary coverageMatrix; omit shakeout r9 and unasserted/never-run subtasks. No blanket pass."
+    },
+    {
+      "evidence": "docs/evaluation/evidence/runtime/RUNTIME.md",
+      "assertion": "Raval region PNG is full viewport; active interception differs; zero legacy longtasks proves no overhead; faded panel is rest.",
+      "correction": "T08C/T12C/VISC supersede these interpretations: exact Raval crop, both intercept active, buffered zero longtasks only coarse sampling, settled panel opaque."
+    },
+    {
+      "evidence": "docs/evaluation/evidence/runtime/RUNTIME.md",
+      "assertion": "T04 Raval outputs 40/60/121/132 px on canonical pairs.",
+      "correction": "Canonical repeats 1–3 raw T04 trace details show 0/0/0/120 px. Use raw refs, not narrative numbers."
+    },
+    {
+      "evidence": "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+      "assertion": "All T02 hover/box-model states asserted and all source files absolutely byte-identical to evaluated inputs.",
+      "correction": "Redline raw T02 hover detail cardText is empty; field-presence booleans and screenshots support availability, not full numeric truth. Audit itself disclaims historical Redline source byte equality. Limit attestation accordingly."
+    },
+    {
+      "evidence": "docs/evaluation/evidence/runtime/corrected-summary.json",
+      "assertion": "Active inspect-hover goal fully validated at 1k/10k nodes.",
+      "correction": "Every larger T12C trace records #n50 box y=-1640; mode engagement and clicks are supported, target-hit processing/active hover latency is not."
+    },
+    {
+      "evidence": "docs/evaluation/evidence/runtime/trials/raval/T02/1-1280x800/t02-details.png",
+      "assertion": "Pale detail panel proves settled low-opacity UI.",
+      "correction": "Frame visibly appears transient like original toolbar; no settled detail-panel opacity evidence. Do not score that fading as a defect. Use settled boxmodel frame for panel styling."
+    },
+    {
+      "evidence": "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/font-evidence.json",
+      "assertion": "Declared font or fonts.check true proves shipped Neue Plak rendered.",
+      "correction": "All four declared faces unloaded in default run; forced-loaded supplement does not replace actual default font evidence."
+    }
+  ],
+  "findings": [
+    {
+      "id": "S01",
+      "priority": "P1",
+      "product": "redline",
+      "classification": "product-defect",
+      "title": "Declared region size disagrees with saved pixels",
+      "impact": "A precise crop is two pixels smaller on each axis than represented; downstream pixel comparisons/export users receive misleading geometry.",
+      "frequency": "3/3 corrected region trials",
+      "evidence": [
+        "docs/evaluation/evidence/runtime/corrected-summary.json",
+        "docs/evaluation/evidence/runtime/trials-corrections/redline/T08C/c1-1280x800/result.json"
+      ],
+      "reproduction": "Activate region capture; drag 300×200; compare card declaration to newly downloaded PNG IHDR.",
+      "acceptance": "For 300×200 and fractional/boundary selections, reported output dimensions equal decoded PNG dimensions and intended crop; use fresh download IDs, no loose tolerance.",
+      "confidence": "high"
+    },
+    {
+      "id": "S02",
+      "priority": "P1",
+      "product": "redline",
+      "classification": "design-inconsistency",
+      "title": "Markup palette collides with the main toolbar",
+      "impact": "Palette controls are visually obscured where bars intersect; simultaneous utility controls lose a clear hierarchy.",
+      "frequency": "All four matched markup size/theme screenshots",
+      "evidence": [
+        "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/markup.png",
+        "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1440x900-dark/markup.png"
+      ],
+      "reproduction": "Open markup with default bottom-right main toolbar in each sampled viewport/theme.",
+      "acceptance": "All palette controls and instructions remain visible, separated from the main toolbar and hit-testable; verify both sizes/themes and supported toolbar corners.",
+      "confidence": "high"
+    },
+    {
+      "id": "S03",
+      "priority": "P1",
+      "product": "both",
+      "classification": "untested-claim",
+      "title": "Accessibility and failure-state coverage cannot support an overall score",
+      "impact": "Current baseline cannot establish keyboard-only completion, accessible feedback or capture integrity during page changes.",
+      "frequency": "Pack-wide missing required checks",
+      "evidence": [
+        "docs/evaluation/evidence/runtime/EVIDENCE-AUDIT.md",
+        "docs/evaluation/evidence/runtime/corrected-summary.json"
+      ],
+      "reproduction": "Audit T11 pointer use/BODY focus and missing T08 offscreen/navigation failure cases.",
+      "acceptance": "Collect full keyboard-only workflows with deep focus records, semantics/announcement checks, measured contrast/reduced motion, and capture cancel/navigation/failure artifacts before recomputing gates.",
+      "confidence": "medium"
+    },
+    {
+      "id": "S04",
+      "priority": "P2",
+      "product": "raval",
+      "classification": "untested-claim",
+      "title": "Reload active-state mismatch needs supported-UI confirmation",
+      "impact": "User may see pressed mode while guides are absent and need a power cycle; stored guides themselves are retained.",
+      "frequency": "3/3 canonical T06 observations",
+      "evidence": [
+        "docs/evaluation/evidence/runtime/trials/raval/T06/1-1280x800/trace.json",
+        "docs/evaluation/evidence/runtime/trials/raval/T06/2-1280x800/trace.json",
+        "docs/evaluation/evidence/runtime/trials/raval/T06/3-1280x800/trace.json"
+      ],
+      "reproduction": "Through supported browser action, create guides, reload, reopen and compare pressed mode with overlay; record before recovery.",
+      "acceptance": "Either reopened active tool actually handles input/displays saved guides or clearly shows inactive state; preserve guide records without unexplained off/on recovery. Classify product-defect only after this reproduction.",
+      "confidence": "medium"
+    },
+    {
+      "id": "S05",
+      "priority": "P2",
+      "product": "raval",
+      "classification": "capability-gap",
+      "title": "One distance cannot distinguish required spatial relationships",
+      "impact": "Overlap, containment and touching all display 0px, limiting diagnostic usefulness; rounded fractional gaps obscure precision.",
+      "frequency": "T03/T04 repeats 1–3",
+      "evidence": [
+        "docs/evaluation/evidence/runtime/trials/raval/T03/1-1280x800/trace.json",
+        "docs/evaluation/evidence/runtime/trials/raval/T04/1-1280x800/trace.json"
+      ],
+      "reproduction": "Measure ov-a/ov-b, outer/inner, t1/t2, d1/d2 and fractional A/B in both orders.",
+      "acceptance": "For the shared diagnostic goal, visibly distinguish relation/axis and show or disclose rounding; preserve valid scalar-gap semantics rather than treating zero as incorrect.",
+      "confidence": "medium"
+    },
+    {
+      "id": "S06",
+      "priority": "P2",
+      "product": "both",
+      "classification": "design-inconsistency",
+      "title": "Small secondary typography loses useful information",
+      "impact": "Redline CSS/guide metadata is compressed/truncated; Raval light gray token values/help labels are small and weakly emphasized.",
+      "frequency": "Repeated overlay patterns; default captured font state",
+      "evidence": [
+        "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-light/inspect-vars.png",
+        "docs/evaluation/evidence/runtime/trials/redline/VIS/1-1280x800-dark/guides.png",
+        "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/tokens.png",
+        "docs/evaluation/evidence/runtime/trials/raval/VIS/1-1280x800-light/shortcuts.png"
+      ],
+      "reproduction": "Open variable inspector, guide controls, tokens and help at native DPR1; inspect complete values and secondary instructions.",
+      "acceptance": "Full critical values accessible without hidden clipping; readable secondary type at intended scale; measure final foreground/background contrast and check zoom, avoiding claims from screenshot impression alone.",
+      "confidence": "medium"
+    },
+    {
+      "id": "S07",
+      "priority": "P2",
+      "product": "raval",
+      "classification": "design-inconsistency",
+      "title": "Native launcher and in-page symbol use different identities",
+      "impact": "Orange ruler-frame icon and black angular toolbar mark make recognition across surfaces less immediate.",
+      "frequency": "Native icons versus all settled toolbar states",
+      "evidence": [
+        "docs/evaluation/evidence/brand/raval-icon-16.png",
+        "docs/evaluation/evidence/brand/raval-icon-128.png",
+        "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-rest.png"
+      ],
+      "reproduction": "Compare manifest-native icon with leftmost toolbar mark at actual sizes.",
+      "acceptance": "Adopt a documented relationship or consistent silhouette across launcher, toolbar and onboarding; inspect 16/32/128 and runtime placement. Do not require a full marketing redesign.",
+      "confidence": "medium"
+    },
+    {
+      "id": "S08",
+      "priority": "P2",
+      "product": "raval",
+      "classification": "untested-claim",
+      "title": "Esc and unreadable-stylesheet outcomes were labeled ok",
+      "impact": "Users may remain in active mode or mistake a partial token list for a complete scan; raw observations do not validate expected behavior.",
+      "frequency": "T10 discloses:false and T11 deactivatedByEsc:false in all 3 repeats",
+      "evidence": [
+        "docs/evaluation/evidence/runtime/trials/raval/T10/1-1280x800/trace.json",
+        "docs/evaluation/evidence/runtime/trials/raval/T11/1-1280x800/trace.json"
+      ],
+      "reproduction": "Use second-origin stylesheet fixture and D token panel; independently walk R/D/Esc cascade through supported UI.",
+      "acceptance": "Disclose unreadable stylesheet scope; document/assert expected Esc level on each press and verify actual mode/page input. Confirm before classifying a broader runtime defect.",
+      "confidence": "medium"
+    },
+    {
+      "id": "S09",
+      "priority": "P2",
+      "product": "both",
+      "classification": "harness-limitation",
+      "title": "Large-fixture active hover is recorded against an offscreen target",
+      "impact": "Coarse no-longtask results cannot establish overlay work or interaction latency on the intended target.",
+      "frequency": "12/18 T12C runs (both products, 1k/10k, three repeats)",
+      "evidence": [
+        "docs/evaluation/evidence/runtime/trials-corrections/redline/T12C/c1-1280x800-n1000/trace.json",
+        "docs/evaluation/evidence/runtime/trials-corrections/raval/T12C/c1-1280x800-n10000/trace.json"
+      ],
+      "reproduction": "Read t12c.hoverTarget.box: y=-1640 after prior scrolling.",
+      "acceptance": "In a future evidence run assert target intersects viewport and pointer hit-test resolves to it before measurement; collect event-to-paint latency and extension-free baseline. No rerun performed in this review.",
+      "confidence": "high"
+    },
+    {
+      "id": "S10",
+      "priority": "P3",
+      "product": "raval",
+      "classification": "design-inconsistency",
+      "title": "Declared typeface differs from captured default rendering",
+      "impact": "Intended Neue Plak identity cannot be credited to the fallback UI actually seen.",
+      "frequency": "Four default VISC size/theme states",
+      "evidence": [
+        "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/font-evidence.json",
+        "docs/evaluation/evidence/runtime/trials-corrections/raval/VISC/c1-1280x800-light/toolbar-loaded-fonts.png"
+      ],
+      "reproduction": "Inspect declaredFaces before any forced FontFace.load; compare against supplemental forced-loaded image.",
+      "acceptance": "Document intentional fallback or demonstrate intended faces loaded at settled default capture without manual force; preserve readable fallback and verify text-bearing panels across states.",
+      "confidence": "high"
+    }
+  ]
+}

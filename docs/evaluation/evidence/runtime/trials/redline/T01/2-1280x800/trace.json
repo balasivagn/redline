@@ -1,0 +1,98 @@
+{
+  "product": "redline",
+  "task": "T01",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T16:57:38.477Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 1329,
+      "type": "key",
+      "detail": "Meta+Shift+Period"
+    },
+    {
+      "t": 2235,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 2521,
+      "type": "hover",
+      "detail": "#box-a"
+    },
+    {
+      "t": 2572,
+      "type": "click",
+      "detail": "toolbar ✕"
+    },
+    {
+      "t": 2613,
+      "type": "click",
+      "detail": "sel:#click-btn"
+    }
+  ],
+  "steps": [
+    {
+      "name": "goto fixture (dormant)",
+      "outcome": "ok",
+      "ms": 716
+    },
+    {
+      "name": "dormant: no product UI mounted",
+      "outcome": "ok",
+      "ms": 33
+    },
+    {
+      "name": "global keyboard shortcut attempt (chrome.commands)",
+      "outcome": "ok",
+      "ms": 906,
+      "detail": "no effect (headless Chromium does not dispatch chrome.commands keys)"
+    },
+    {
+      "name": "activate via production Chrome-API path",
+      "outcome": "ok",
+      "ms": 180
+    },
+    {
+      "name": "locate tools",
+      "outcome": "ok",
+      "ms": 31
+    },
+    {
+      "name": "inspect an element (hover)",
+      "outcome": "ok",
+      "ms": 124
+    },
+    {
+      "name": "exit: deactivate",
+      "outcome": "ok",
+      "ms": 43
+    },
+    {
+      "name": "page input restored",
+      "outcome": "ok",
+      "ms": 59,
+      "detail": {
+        "pageClicks": 1,
+        "inputKeys": 2
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "keyboardShortcut": "no-effect",
+  "counts": {
+    "inputs": 5,
+    "clicks": 2,
+    "keys": 1,
+    "passed": 8,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T16:57:41.149Z"
+}

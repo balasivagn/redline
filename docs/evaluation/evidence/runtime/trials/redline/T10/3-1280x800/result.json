@@ -1,0 +1,28 @@
+{
+  "product": "redline",
+  "task": "T10",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "has-failures",
+  "steps": [
+    {
+      "name": "inspect element with cross-origin stylesheet: vars + disclosure",
+      "outcome": "ok",
+      "ms": 795
+    },
+    {
+      "name": "global token browser (shared?)",
+      "outcome": "capability-absent",
+      "ms": 0,
+      "error": "Redline has no global token browser — per-element CSS variables only (unique-Raval surface)"
+    }
+  ],
+  "counts": {
+    "inputs": 3,
+    "clicks": 0,
+    "keys": 1,
+    "passed": 1,
+    "failed": 1
+  }
+}

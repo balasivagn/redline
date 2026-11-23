@@ -1,0 +1,15 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Nav fixture</title>
+<style>
+  body { font: 16px/1.5 system-ui; margin: 40px; background: #f6f7f9; }
+  #target { position: absolute; left: 120px; top: 160px; width: 220px; height: 90px; background: #fff; border-radius: 10px; box-shadow: 0 1px 3px #0002; padding: 12px; }
+</style></head>
+<body>
+<h1 id="title"></h1>
+<div id="target">Pin target</div>
+<p><a id="to-b" href="/page-b">Go to page B</a></p>
+<script>
+  document.getElementById('title').textContent = 'Page ' + location.pathname;
+  document.title = 'Nav ' + location.pathname;
+</script>
+</body></html>

@@ -1,0 +1,46 @@
+{
+  "recordedAt": "2026-11-05T16:56:37.304Z",
+  "redline": {
+    "product": "Redline",
+    "version": "0.1.0",
+    "head": "5504b5cd2ae1e9ec896abc90d85d3f7d233ee0a2",
+    "dirtyEntries": 60,
+    "dirtyTreeContentSha256": "ca0f738049ce52bd2a0d1d09b7073bc634aff519d9df6bab5048dbbaf7ca0f6f",
+    "dirtyTreeHashMethod": "git ls-files -z -c -o --exclude-standard | sort -z | xargs -0 shasum -a 256 | shasum -a 256",
+    "buildCommand": "bun run build (wxt build)",
+    "buildOutput": ".output/chrome-mv3",
+    "dependencyInstall": "pre-existing node_modules (bun.lock present)",
+    "notes": "Working tree has uncommitted feature work (measure/guides/inspect/markup/storage-persistence dirs are untracked); evaluated exactly as found."
+  },
+  "raval": {
+    "product": "Raval",
+    "version": "0.4.0",
+    "sourceCheckout": "/Users/balasivagnanam/Codes/github-downloaded-projects/raval",
+    "head": "3cf9e30756b0acb2ce3c2ea8d93273dc1a03f74b",
+    "dirtyEntries": 0,
+    "trackedTreeContentSha256": "276738104a9128f8ef2d3f241f0e2f65ec0d1bccbef8e2decea5cc960eabb153",
+    "buildFromCopy": ".orca-scratch/evaluation/runtime/raval (rsync of source, no .git/node_modules/dist)",
+    "buildCommand": "pnpm install && pnpm build --filter=@raval/extension (turbo → vite + @crxjs)",
+    "buildOutput": "apps/extension/dist",
+    "pnpmVersion": "10.20.0 (resolved from packageManager field)",
+    "notes": "Canonical production build of the untouched reference checkout. Reference tree was never written."
+  },
+  "environment": {
+    "os": "macOS Darwin 25.6.0 (arm64)",
+    "node": "v22.23.4",
+    "playwright": "1.64.1",
+    "chromium": "Google Chrome for Testing 157.0.8103.15 (ms-playwright chromium-1252)",
+    "dpr": 1,
+    "viewports": [
+      "1280x800",
+      "1440x900"
+    ],
+    "fonts": "system-ui only (fixture uses no webfonts)",
+    "browserArgs": [
+      "--disable-extensions-except=<ext>",
+      "--load-extension=<ext>",
+      "--font-render-hinting=none"
+    ],
+    "isolation": "fresh mkdtemp persistent-context profile per trial; extensions never co-resident"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "product": "redline",
+  "task": "T07",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "open markup tools; pen draws a stroke; page input swallowed",
+      "outcome": "ok",
+      "ms": 291
+    },
+    {
+      "name": "arrow tool draws shaft+head",
+      "outcome": "ok",
+      "ms": 199
+    },
+    {
+      "name": "undo / redo via panel chips",
+      "outcome": "ok",
+      "ms": 58
+    },
+    {
+      "name": "tool switch both directions: markup → measure → markup",
+      "outcome": "ok",
+      "ms": 735
+    },
+    {
+      "name": "Esc cancels panel; strokes remain visible; page input restored",
+      "outcome": "ok",
+      "ms": 634
+    }
+  ],
+  "counts": {
+    "inputs": 5,
+    "clicks": 1,
+    "keys": 3,
+    "passed": 5,
+    "failed": 0
+  }
+}

@@ -7,6 +7,7 @@ export interface Shortcuts {
    *  and focus is not in a text field (except `dictate`, which also works inside the comment box). */
   pin: string;
   area: string;
+  measure: string;
   screenshot: string;
   list: string;
   dictate: string;
@@ -29,7 +30,7 @@ export interface Settings {
 
 export const DEFAULT_SETTINGS: Settings = {
   version: 1,
-  shortcuts: { pin: 'P', area: 'A', screenshot: 'S', list: 'L', dictate: 'Alt+Space' },
+  shortcuts: { pin: 'P', area: 'A', measure: 'M', screenshot: 'S', list: 'L', dictate: 'Alt+Space' },
   screenshotByDefault: false,
   pillCorner: 'br',
   voice: { engine: 'native', language: 'en' },

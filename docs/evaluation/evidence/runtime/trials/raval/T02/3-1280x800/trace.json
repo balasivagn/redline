@@ -1,0 +1,119 @@
+{
+  "product": "raval",
+  "task": "T02",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T17:05:17.621Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 584,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 925,
+      "type": "note",
+      "detail": "mode \"inspect\" already active — no click (clicking it would toggle browse)"
+    },
+    {
+      "t": 978,
+      "type": "hover",
+      "detail": "#box-a"
+    },
+    {
+      "t": 1739,
+      "type": "click",
+      "detail": "sel:#type-h"
+    },
+    {
+      "t": 2150,
+      "type": "key",
+      "detail": "KeyF"
+    },
+    {
+      "t": 2479,
+      "type": "click",
+      "detail": "#inner"
+    }
+  ],
+  "steps": [
+    {
+      "name": "inspect hover label shows element size (non-text target)",
+      "outcome": "ok",
+      "ms": 804,
+      "detail": {
+        "labels": [
+          "201 × 80"
+        ]
+      }
+    },
+    {
+      "name": "click opens details panel with typography / colors / box model",
+      "outcome": "ok",
+      "ms": 69,
+      "detail": {
+        "fontSize": true,
+        "lineHeight": true,
+        "weight": true,
+        "color": true
+      }
+    },
+    {
+      "name": "Copy CSS copies declarations to clipboard",
+      "outcome": "ok",
+      "ms": 341
+    },
+    {
+      "name": "F cycles color format",
+      "outcome": "ok",
+      "ms": 304,
+      "detail": {
+        "changed": true,
+        "before": "<h2>\n341 × 66\nTypography\nsystem-ui\nFont\nsystem-ui\nSize\n27.5px\nWeight\n650\nLine height\n33px / 1.2\nLetter spacing\n-0.55px / -0.02em\nCopy CSS\nColours\nHEX\nRGB\nHSL\nColor\n#2563eb\nBox\nMargin\n0 0 8px\nBorder\n0\nPadding\n0",
+        "after": "<h2>\n341 × 66\nTypography\nsystem-ui\nFont\nsystem-ui\nSize\n27.5px\nWeight\n650\nLine height\n33px / 1.2\nLetter spacing\n-0.55px / -0.02em\nCopy CSS\nColours\nHEX\nRGB\nHSL\nColor\nrgb(37, 99, 235)\nBox\nMargin\n0 0 8px\nBorder\n0\nPadding\n0"
+      }
+    },
+    {
+      "name": "box model: padded/bordered element inspect",
+      "outcome": "ok",
+      "ms": 551,
+      "detail": {
+        "mentionsPadding": true,
+        "mentionsBorder": true,
+        "snippet": "<div>\n100 × 60\nColours\nHEX\nRGB\nHSL\nBackground\nrgb(22, 163, 74)\nColor\nrgb(255, 255, 255)\nBox\nMargin\n0\nBorder\n0\nPadding\n4px"
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "ebddpkidhbebiahgfohkibpehljicgkh",
+  "groundTruth": {
+    "typeH": {
+      "fontFamily": "system-ui",
+      "fontSize": "27.5px",
+      "fontWeight": "650",
+      "lineHeight": "33px",
+      "color": "rgb(37, 99, 235)",
+      "letterSpacing": "-0.55px"
+    }
+  },
+  "t02details": {
+    "fontSize": true,
+    "lineHeight": true,
+    "weight": true,
+    "color": true
+  },
+  "counts": {
+    "inputs": 6,
+    "clicks": 2,
+    "keys": 1,
+    "passed": 5,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T17:05:20.625Z"
+}

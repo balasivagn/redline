@@ -1,0 +1,43 @@
+{
+  "product": "redline",
+  "task": "T11",
+  "repeat": 1,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "has-failures",
+  "steps": [
+    {
+      "name": "global activation shortcut (chrome.commands) — headless limitation check",
+      "outcome": "harness",
+      "ms": 919,
+      "error": "chrome.commands shortcut has no effect in headless Chromium (same for both products); activation below uses the production Chrome-API path"
+    },
+    {
+      "name": "keyboard scope: shortcut ignored while a text field is focused",
+      "outcome": "ok",
+      "ms": 4
+    },
+    {
+      "name": "keyboard: M enters measure; Enter picks; Esc backs out",
+      "outcome": "ok",
+      "ms": 58
+    },
+    {
+      "name": "keyboard: P pin mode + Esc cascade",
+      "outcome": "ok",
+      "ms": 1016
+    },
+    {
+      "name": "focus return: where does focus land after Esc",
+      "outcome": "ok",
+      "ms": 2
+    }
+  ],
+  "counts": {
+    "inputs": 11,
+    "clicks": 0,
+    "keys": 9,
+    "passed": 4,
+    "failed": 1
+  }
+}

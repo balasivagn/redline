@@ -8,6 +8,7 @@ import { ToastHost, useToasts } from '../../ui/list/Toast';
 import { formatRelativeTime } from '../../ui/list/time';
 import { useSettings } from '../../ui/list/useSettings';
 import { cn } from '../../ui/shared/cn';
+import { BrandMark } from '../../ui/shared/BrandMark';
 import { groupByOrigin, hashForPage, originCheckState, pageFromHash, toggleOrigin, togglePage, type OriginGroup } from './groups';
 import { filterPages, tokenize } from './search';
 
@@ -116,7 +117,7 @@ export function App() {
     <div className="flex h-screen flex-col bg-rl-ink text-rl-text">
       <header className="flex flex-wrap items-center gap-4 border-b border-rl-line px-5 py-3">
         <h1 className="flex items-center gap-2 text-lg font-semibold">
-          <span aria-hidden="true" className="text-rl-accent">✎</span> Redline — All reviews
+          <BrandMark /> Redline — All reviews
         </h1>
         <span className="text-xs text-rl-muted">
           {pages ? `${total} comment${total === 1 ? '' : 's'} · ${pages.length} page${pages.length === 1 ? '' : 's'}` : ''}

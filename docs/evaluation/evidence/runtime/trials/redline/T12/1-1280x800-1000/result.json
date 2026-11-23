@@ -1,0 +1,37 @@
+{
+  "product": "redline",
+  "task": "T12",
+  "repeat": 1,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "dormant load on 1000 nodes",
+      "outcome": "ok",
+      "ms": 7
+    },
+    {
+      "name": "dormant: scroll + click cost (longtasks counted)",
+      "outcome": "ok",
+      "ms": 2019
+    },
+    {
+      "name": "activate product",
+      "outcome": "ok",
+      "ms": 162
+    },
+    {
+      "name": "active: scroll + click + interference",
+      "outcome": "ok",
+      "ms": 2207
+    }
+  ],
+  "counts": {
+    "inputs": 1,
+    "clicks": 0,
+    "keys": 0,
+    "passed": 4,
+    "failed": 0
+  }
+}

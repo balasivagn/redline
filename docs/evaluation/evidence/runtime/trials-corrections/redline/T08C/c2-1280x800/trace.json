@@ -1,0 +1,78 @@
+{
+  "product": "redline",
+  "task": "T08C",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "pass": "corrections",
+  "startedAt": "2026-11-05T17:25:22.599Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 603,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 1029,
+      "type": "key",
+      "detail": "Escape"
+    },
+    {
+      "t": 1030,
+      "type": "key",
+      "detail": "Escape"
+    }
+  ],
+  "steps": [
+    {
+      "name": "region capture: drag 300×200 → card declaration vs exact PNG dims",
+      "outcome": "ok",
+      "ms": 356,
+      "detail": {
+        "liveDims": "300×200",
+        "cardDeclared": "300×200✕Download PNGRetake",
+        "filename": "redline-region-300x200-2026-11-05-17-25-23.png",
+        "pageDownloadEvents": {
+          "before": 0,
+          "after": 1
+        },
+        "requested": {
+          "w": 300,
+          "h": 200
+        },
+        "png": {
+          "width": 298,
+          "height": 198,
+          "magic": "PNG"
+        },
+        "exactMatch": false,
+        "delta": {
+          "w": -2,
+          "h": -2
+        },
+        "note": "declared geometry over-reports actual PNG — 1px selection border excluded per edge (observed product behavior, recorded without tolerance)"
+      }
+    },
+    {
+      "name": "comment screenshot: captureVisibleTab crop saved with annotation",
+      "outcome": "ne",
+      "ms": 908,
+      "error": "screenshot toggle state \"enabled-by-harness\" but annotation has no screenshot record — capture-with-comment path unverified"
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "counts": {
+    "inputs": 3,
+    "clicks": 0,
+    "keys": 2,
+    "passed": 1,
+    "failed": 1
+  },
+  "finishedAt": "2026-11-05T17:25:24.536Z"
+}

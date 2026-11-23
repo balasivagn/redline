@@ -1,0 +1,78 @@
+{
+  "fontsReadyStatus": "loaded",
+  "declaredFaces": [
+    {
+      "family": "Neue Plak Text",
+      "status": "unloaded",
+      "weight": "300"
+    },
+    {
+      "family": "Neue Plak Text",
+      "status": "unloaded",
+      "weight": "400"
+    },
+    {
+      "family": "Neue Plak Text",
+      "status": "unloaded",
+      "weight": "600"
+    },
+    {
+      "family": "Neue Plak Text",
+      "status": "unloaded",
+      "weight": "700"
+    }
+  ],
+  "checks": {
+    "Neue Plak Text 13px": false,
+    "Neue Plak 13px": true,
+    "JetBrains Mono 12px": true,
+    "system-ui 13px": true
+  },
+  "surfaceSelector": "#raval-panel",
+  "surfaceFontFamily": "\"Neue Plak Text\", -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+  "surfaceFontSize": "13px",
+  "fontResources": [],
+  "runningAnimations": 1,
+  "forcedLoad": {
+    "tried": [
+      "Neue Plak Text/300",
+      "Neue Plak Text/400",
+      "Neue Plak Text/600",
+      "Neue Plak Text/700"
+    ],
+    "settled": [
+      "Neue Plak Text/300:ok",
+      "Neue Plak Text/400:ok",
+      "Neue Plak Text/600:ok",
+      "Neue Plak Text/700:ok"
+    ],
+    "after": [
+      {
+        "family": "Neue Plak Text",
+        "weight": "300",
+        "status": "loaded"
+      },
+      {
+        "family": "Neue Plak Text",
+        "weight": "400",
+        "status": "loaded"
+      },
+      {
+        "family": "Neue Plak Text",
+        "weight": "600",
+        "status": "loaded"
+      },
+      {
+        "family": "Neue Plak Text",
+        "weight": "700",
+        "status": "loaded"
+      }
+    ]
+  },
+  "renderedProbe": {
+    "neuePlakTextWidth": 165.1387939453125,
+    "appleSystemWidth": 154.146484375,
+    "distinctFace": true,
+    "checkNow": true
+  }
+}

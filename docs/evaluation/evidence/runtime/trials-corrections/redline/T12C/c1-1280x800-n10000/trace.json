@@ -1,0 +1,149 @@
+{
+  "product": "redline",
+  "task": "T12C",
+  "repeat": 1,
+  "viewport": "1280x800",
+  "theme": "light",
+  "nodes": 10000,
+  "pass": "corrections",
+  "startedAt": "2026-11-05T17:27:09.194Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 2706,
+      "type": "click",
+      "detail": "page (200,300)"
+    },
+    {
+      "t": 2967,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 5807,
+      "type": "click",
+      "detail": "page (200,300)"
+    },
+    {
+      "t": 6157,
+      "type": "hover",
+      "detail": "#n50"
+    },
+    {
+      "t": 8789,
+      "type": "click",
+      "detail": "page (200,300)"
+    }
+  ],
+  "steps": [
+    {
+      "name": "dormant load on 10000 nodes",
+      "outcome": "ok",
+      "ms": 36,
+      "detail": {
+        "domComplete": 17.900000005960464,
+        "loadEvent": 18,
+        "duration": 18
+      }
+    },
+    {
+      "name": "dormant phase: scroll + rAF + click + longtasks (observer)",
+      "outcome": "ok",
+      "ms": 2267,
+      "detail": {
+        "scrollMs": 0,
+        "framesIn2s": 122,
+        "longtasksObserved": 0,
+        "legacyGetEntriesByType": 0,
+        "pageClickDelivered": true,
+        "clicksBefore": 0,
+        "clicksAfter": 1
+      }
+    },
+    {
+      "name": "passive state: product present, no capture mode",
+      "outcome": "ok",
+      "ms": 820
+    },
+    {
+      "name": "passive phase: scroll + rAF + click + longtasks",
+      "outcome": "ok",
+      "ms": 2275,
+      "detail": {
+        "scrollMs": 0,
+        "framesIn2s": 122,
+        "longtasksObserved": 0,
+        "legacyGetEntriesByType": 0,
+        "pageClickDelivered": true,
+        "clicksBefore": 1,
+        "clicksAfter": 2
+      }
+    },
+    {
+      "name": "active state: inspect-hover goal on same node/coords",
+      "outcome": "ok",
+      "ms": 712,
+      "detail": {
+        "hoverTarget": "#n50",
+        "box": {
+          "x": 0,
+          "y": -1640,
+          "width": 1280,
+          "height": 17
+        }
+      }
+    },
+    {
+      "name": "active phase: scroll + rAF + click + longtasks",
+      "outcome": "ok",
+      "ms": 2280,
+      "detail": {
+        "scrollMs": 0,
+        "framesIn2s": 121,
+        "longtasksObserved": 0,
+        "legacyGetEntriesByType": 0,
+        "pageClickDelivered": false,
+        "clicksBefore": 3,
+        "clicksAfter": 3
+      }
+    }
+  ],
+  "console": {
+    "page": [
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type."
+    ],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "longtaskSupport": {
+    "supported": true,
+    "prior": 0
+  },
+  "t12c": {
+    "passiveMode": "toolbar-open-no-mode",
+    "activeMode": "measure-hover",
+    "hoverTarget": {
+      "selector": "#n50",
+      "box": {
+        "x": 0,
+        "y": -1640,
+        "width": 1280,
+        "height": 17
+      }
+    }
+  },
+  "counts": {
+    "inputs": 5,
+    "clicks": 3,
+    "keys": 0,
+    "passed": 6,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T17:27:18.248Z"
+}

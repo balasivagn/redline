@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { computeCropBox, computeCropPlan, createCaptureQueue } from './screenshots';
 
 describe('computeCropBox', () => {
@@ -76,5 +76,75 @@ describe('capture queue', () => {
     await expect(capture(1)).rejects.toThrow('No window');
     expect(await capture(1)).toBe('ok');
     expect(calls).toBe(2);
+  });
+
+  describe('tab-bound guard', () => {
+    it('verifies the requesting tab right before and right after the capture', async () => {
+      const order: string[] = [];
+      const capture = createCaptureQueue({
+        minGapMs: 0,
+        capture: async () => { order.push('capture'); return 'data:1'; },
+        verifyActiveTab: async () => { order.push('verify'); return true; },
+      });
+      expect(await capture(7, 42)).toBe('data:1');
+      expect(order).toEqual(['verify', 'capture', 'verify']);
+    });
+
+    it('rejects without capturing when the requesting tab stopped being active while queued', async () => {
+      const snap = vi.fn(async () => 'data:wrong-tab');
+      const capture = createCaptureQueue({ minGapMs: 0, capture: snap, verifyActiveTab: async () => false });
+      await expect(capture(7, 42)).rejects.toThrow('the tab is no longer active');
+      expect(snap).not.toHaveBeenCalled();
+    });
+
+    it('discards the bitmap when the active tab changes mid-capture', async () => {
+      let stillActive = true;
+      const capture = createCaptureQueue({
+        minGapMs: 0,
+        capture: async () => { stillActive = false; return 'data:other-tab'; },
+        verifyActiveTab: async () => stillActive,
+      });
+      await expect(capture(7, 42)).rejects.toThrow('the active tab changed during the capture');
+    });
+
+    it('a switch detected while waiting in the queue is caught before capture, not after', async () => {
+      let t = 0;
+      let stillActive = false; // already switched away before the queued call ran
+      const snap = vi.fn(async () => { stillActive = true; return 'data:1'; });
+      const capture = createCaptureQueue({
+        now: () => t,
+        sleep: async (ms) => { t += ms; },
+        capture: snap,
+        verifyActiveTab: async () => stillActive,
+      });
+      await expect(capture(7, 42)).rejects.toThrow('the tab is no longer active');
+      expect(snap).not.toHaveBeenCalled();
+    });
+
+    it('re-verifies on the quota retry instead of trusting the first check', async () => {
+      let t = 0;
+      let calls = 0;
+      const checks: number[] = [];
+      const capture = createCaptureQueue({
+        now: () => t,
+        sleep: async (ms) => { t += ms; },
+        capture: async () => {
+          calls++;
+          if (calls === 1) throw new Error('MAX_CAPTURE_VISIBLE_TAB_CALLS_PER_SECOND quota');
+          return 'data:2';
+        },
+        verifyActiveTab: async () => { checks.push(calls); return true; },
+      });
+      expect(await capture(7, 42)).toBe('data:2');
+      // pre-check before the failed attempt (post-check skipped by the throw), then pre+post on retry
+      expect(checks).toEqual([0, 1, 2]);
+    });
+
+    it('skips the check entirely when no requesting tab was given (older callers)', async () => {
+      const verify = vi.fn(async () => false);
+      const capture = createCaptureQueue({ minGapMs: 0, capture: async () => 'ok', verifyActiveTab: verify });
+      expect(await capture(7)).toBe('ok');
+      expect(verify).not.toHaveBeenCalled();
+    });
   });
 });

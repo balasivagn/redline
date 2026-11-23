@@ -1,0 +1,76 @@
+{
+  "product": "redline",
+  "task": "T10",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T16:59:00.845Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 601,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 848,
+      "type": "hover",
+      "detail": "#d2"
+    },
+    {
+      "t": 848,
+      "type": "key",
+      "detail": "Enter"
+    }
+  ],
+  "steps": [
+    {
+      "name": "inspect element with cross-origin stylesheet: vars + disclosure",
+      "outcome": "ok",
+      "ms": 805,
+      "detail": {
+        "hasCustomProps": true,
+        "disclosesStylesheetAccess": true,
+        "keys": [
+          "schema",
+          "capturedAt",
+          "url",
+          "element",
+          "computed",
+          "box",
+          "variables",
+          "variableSourceAccuracy",
+          "rules",
+          "stylesheetAccess"
+        ]
+      }
+    },
+    {
+      "name": "global token browser (shared?)",
+      "outcome": "capability-absent",
+      "ms": 0,
+      "error": "Redline has no global token browser — per-element CSS variables only (unique-Raval surface)"
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "groundTruth": {
+    "tokens": {
+      "brand": "#2563eb",
+      "space": "18.5px",
+      "d2outline": "dotted"
+    }
+  },
+  "counts": {
+    "inputs": 3,
+    "clicks": 0,
+    "keys": 1,
+    "passed": 1,
+    "failed": 1
+  },
+  "finishedAt": "2026-11-05T16:59:02.418Z"
+}

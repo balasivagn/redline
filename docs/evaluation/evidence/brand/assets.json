@@ -1,0 +1,68 @@
+[
+  {
+    "product": "redline",
+    "source": "public/icons/icon-16.png",
+    "artifact": "docs/evaluation/evidence/brand/redline-icon-16.png",
+    "nativeSize": 16
+  },
+  {
+    "product": "redline",
+    "source": "public/icons/icon-32.png",
+    "artifact": "docs/evaluation/evidence/brand/redline-icon-32.png",
+    "nativeSize": 32
+  },
+  {
+    "product": "redline",
+    "source": "public/icons/icon-128.png",
+    "artifact": "docs/evaluation/evidence/brand/redline-icon-128.png",
+    "nativeSize": 128
+  },
+  {
+    "product": "raval",
+    "source": "/Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/assets/icons/icon-16.png",
+    "artifact": "docs/evaluation/evidence/brand/raval-icon-16.png",
+    "nativeSize": 16,
+    "role": "unused-source-asset; NOT valid shipped brand evidence"
+  },
+  {
+    "product": "raval",
+    "source": "/Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/assets/icons/icon-32.png",
+    "artifact": "docs/evaluation/evidence/brand/raval-icon-32.png",
+    "nativeSize": 32,
+    "role": "unused-source-asset; NOT valid shipped brand evidence"
+  },
+  {
+    "product": "raval",
+    "source": "/Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/src/assets/icons/icon-128.png",
+    "artifact": "docs/evaluation/evidence/brand/raval-icon-128.png",
+    "nativeSize": 128,
+    "role": "unused-source-asset; NOT valid shipped brand evidence"
+  },
+  {
+    "product": "raval",
+    "source": "/Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/icons/icon-16.png",
+    "artifact": "docs/evaluation/evidence/brand/raval-shipped-icon-16.png",
+    "nativeSize": 16,
+    "role": "shipped-manifest-icon",
+    "sha256": "bca653ee04784b65db07fd65deaa57e277f8c2c7a295007d08feb89043e6b188",
+    "matchesLoadedBuild": true
+  },
+  {
+    "product": "raval",
+    "source": "/Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/icons/icon-32.png",
+    "artifact": "docs/evaluation/evidence/brand/raval-shipped-icon-32.png",
+    "nativeSize": 32,
+    "role": "shipped-manifest-icon",
+    "sha256": "15cd299f5309413b11cb6d73edea08dd074b239d5466e5c3d0648d72c9aec354",
+    "matchesLoadedBuild": true
+  },
+  {
+    "product": "raval",
+    "source": "/Users/balasivagnanam/Codes/github-downloaded-projects/raval/apps/extension/public/assets/icons/icon-128.png",
+    "artifact": "docs/evaluation/evidence/brand/raval-shipped-icon-128.png",
+    "nativeSize": 128,
+    "role": "shipped-manifest-icon",
+    "sha256": "518c949daf4465fd59e3b47a2ae067cddd889bda05646681503f15edade82e85",
+    "matchesLoadedBuild": true
+  }
+]

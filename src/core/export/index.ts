@@ -1,7 +1,7 @@
 import { strToU8, zipSync } from 'fflate';
 import { EXPORT_SCHEMA } from '../schema';
 import type { Annotation, ExportDocument } from '../schema';
-import { groupByPage, renderMarkdown, shotPath } from './markdown';
+import { groupByPage, measureShotPath, renderMarkdown, shotPath } from './markdown';
 import type { ExportOptions } from './types';
 
 export type { ExportOptions } from './types';
@@ -52,6 +52,22 @@ export async function buildBundle(
       available.add(shotId);
     } catch (error) {
       console.warn(`[redline] could not read screenshot ${shotId}`, error);
+    }
+  }
+
+  for (const a of annotations) {
+    if (!a.measurements) continue;
+    for (let i = 0; i < a.measurements.length; i++) {
+      const shotId = a.measurements[i]?.shot?.shotId;
+      if (!shotId) continue;
+      try {
+        const blob = await getShot(shotId);
+        if (!blob) continue;
+        files[measureShotPath(a, i)] = [new Uint8Array(await blob.arrayBuffer()), { level: 0 }];
+        available.add(shotId);
+      } catch (error) {
+        console.warn(`[redline] could not read measurement screenshot ${shotId}`, error);
+      }
     }
   }
 

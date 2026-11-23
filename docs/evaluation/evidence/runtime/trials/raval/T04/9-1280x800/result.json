@@ -1,0 +1,37 @@
+{
+  "product": "raval",
+  "task": "T04",
+  "repeat": 9,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "overlap: #ov-a → #ov-b displayed output",
+      "outcome": "ok",
+      "ms": 2365
+    },
+    {
+      "name": "containment: #outer → #inner displayed output",
+      "outcome": "ok",
+      "ms": 2360
+    },
+    {
+      "name": "touching: #t1 → #t2 displayed output",
+      "outcome": "ok",
+      "ms": 2352
+    },
+    {
+      "name": "diagonal: #d1 → #d2 displayed output",
+      "outcome": "ok",
+      "ms": 2384
+    }
+  ],
+  "counts": {
+    "inputs": 22,
+    "clicks": 9,
+    "keys": 12,
+    "passed": 4,
+    "failed": 0
+  }
+}

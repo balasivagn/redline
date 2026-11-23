@@ -1,0 +1,108 @@
+{
+  "product": "raval",
+  "task": "T01",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T17:02:55.309Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 1366,
+      "type": "key",
+      "detail": "Alt+Shift+KeyC"
+    },
+    {
+      "t": 2273,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 2305,
+      "type": "note",
+      "detail": "mode \"inspect\" already active — no click (clicking it would toggle browse)"
+    },
+    {
+      "t": 2406,
+      "type": "hover",
+      "detail": "#box-a"
+    },
+    {
+      "t": 3167,
+      "type": "key",
+      "detail": "Escape"
+    },
+    {
+      "t": 3171,
+      "type": "click",
+      "detail": "sel:#click-btn"
+    }
+  ],
+  "steps": [
+    {
+      "name": "goto fixture (dormant)",
+      "outcome": "ok",
+      "ms": 717
+    },
+    {
+      "name": "dormant: no product UI mounted",
+      "outcome": "ok",
+      "ms": 36
+    },
+    {
+      "name": "global keyboard shortcut attempt (chrome.commands)",
+      "outcome": "ok",
+      "ms": 907,
+      "detail": "no effect (headless Chromium does not dispatch chrome.commands keys)"
+    },
+    {
+      "name": "activate via production Chrome-API path",
+      "outcome": "ok",
+      "ms": 63
+    },
+    {
+      "name": "locate tools",
+      "outcome": "ok",
+      "ms": 30
+    },
+    {
+      "name": "inspect an element (hover)",
+      "outcome": "ok",
+      "ms": 801,
+      "detail": {
+        "labels": [
+          "201 × 80"
+        ]
+      }
+    },
+    {
+      "name": "exit: deactivate",
+      "outcome": "ok",
+      "ms": 3
+    },
+    {
+      "name": "page input restored",
+      "outcome": "ok",
+      "ms": 55,
+      "detail": {
+        "pageClicks": 1,
+        "inputKeys": 2
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "ebddpkidhbebiahgfohkibpehljicgkh",
+  "keyboardShortcut": "no-effect",
+  "counts": {
+    "inputs": 6,
+    "clicks": 1,
+    "keys": 2,
+    "passed": 8,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T17:02:58.534Z"
+}

@@ -1,0 +1,123 @@
+{
+  "product": "redline",
+  "task": "T11",
+  "repeat": 2,
+  "viewport": "1280x800",
+  "theme": "light",
+  "startedAt": "2026-11-05T16:59:02.506Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 594,
+      "type": "key",
+      "detail": "Meta+Shift+Period"
+    },
+    {
+      "t": 1515,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 1605,
+      "type": "focus",
+      "detail": "#key-input before activation"
+    },
+    {
+      "t": 1605,
+      "type": "key",
+      "detail": "KeyM"
+    },
+    {
+      "t": 1614,
+      "type": "key",
+      "detail": "KeyM"
+    },
+    {
+      "t": 1686,
+      "type": "key",
+      "detail": "Enter"
+    },
+    {
+      "t": 1694,
+      "type": "key",
+      "detail": "Escape"
+    },
+    {
+      "t": 1696,
+      "type": "key",
+      "detail": "Escape"
+    },
+    {
+      "t": 1699,
+      "type": "key",
+      "detail": "KeyP"
+    },
+    {
+      "t": 2102,
+      "type": "key",
+      "detail": "Escape"
+    },
+    {
+      "t": 2408,
+      "type": "key",
+      "detail": "Escape"
+    }
+  ],
+  "steps": [
+    {
+      "name": "global activation shortcut (chrome.commands) — headless limitation check",
+      "outcome": "harness",
+      "ms": 921,
+      "error": "chrome.commands shortcut has no effect in headless Chromium (same for both products); activation below uses the production Chrome-API path"
+    },
+    {
+      "name": "keyboard scope: shortcut ignored while a text field is focused",
+      "outcome": "ok",
+      "ms": 7,
+      "detail": {
+        "inputValue": "m",
+        "measureEnteredWhileTyping": false,
+        "note": "M lands in the field, not the mode"
+      }
+    },
+    {
+      "name": "keyboard: M enters measure; Enter picks; Esc backs out",
+      "outcome": "ok",
+      "ms": 87,
+      "detail": {
+        "backAtToolbar": true
+      }
+    },
+    {
+      "name": "keyboard: P pin mode + Esc cascade",
+      "outcome": "ok",
+      "ms": 1021,
+      "detail": {
+        "collapsed": true
+      }
+    },
+    {
+      "name": "focus return: where does focus land after Esc",
+      "outcome": "ok",
+      "ms": 2,
+      "detail": {
+        "activeElement": "BODY#",
+        "note": "shadow-DOM UI — page focus model is host-level"
+      }
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "counts": {
+    "inputs": 11,
+    "clicks": 0,
+    "keys": 9,
+    "passed": 4,
+    "failed": 1
+  },
+  "finishedAt": "2026-11-05T16:59:05.228Z"
+}

@@ -1,0 +1,32 @@
+{
+  "product": "raval",
+  "task": "T09",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "annotate: note tool → click → type → commit",
+      "outcome": "ok",
+      "ms": 997
+    },
+    {
+      "name": "note survives Esc-to-browse but is session-scoped (no reload persistence)",
+      "outcome": "ok",
+      "ms": 1870
+    },
+    {
+      "name": "edit/delete via click on note (record behavior)",
+      "outcome": "ok",
+      "ms": 834
+    }
+  ],
+  "counts": {
+    "inputs": 8,
+    "clicks": 1,
+    "keys": 4,
+    "passed": 3,
+    "failed": 0
+  }
+}

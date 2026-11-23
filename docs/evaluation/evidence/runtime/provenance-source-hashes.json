@@ -1,0 +1,50 @@
+{
+  "generatedAt": "2026-11-05T17:35:21.728Z",
+  "method": {
+    "digest": "per-file sha256 → sha256 of the sorted \"<digest>  <path>\" lines",
+    "redline": "git ls-files -c -o --exclude-standard, minus docs/ .output/ .orca-scratch/",
+    "ravalReference": "git ls-files -c (tracked) — same set as the canonical trackedTreeContentSha256",
+    "note": "Canonical redline provenance hashed the UNFILTERED ls-files set, so docs/evaluation/** evidence files written during collection were included; that digest cannot be reproduced after evidence writes. This pass isolates product source."
+  },
+  "products": {
+    "redline": {
+      "head": "5504b5cd2ae1e9ec896abc90d85d3f7d233ee0a2",
+      "dirtyEntries": 60,
+      "source": {
+        "fileCount": 267,
+        "sha256": "f1a4c87c486522b2c9fafed63d14e856eff85fa48ed7e858d93bcaabc9b4cd23",
+        "filesManifest": "hash-manifests/redline-source.txt"
+      },
+      "builtExtension": {
+        "fileCount": 18,
+        "sha256": "870f6c7408df86808a7aa61f1b0c1a00669363ea79cf6e30e9e938a14c0a1821",
+        "filesManifest": "hash-manifests/redline-artifact.txt",
+        "newestMtime": "2026-11-05T16:16:16.327Z"
+      }
+    },
+    "ravalReference": {
+      "head": "3cf9e30756b0acb2ce3c2ea8d93273dc1a03f74b",
+      "source": {
+        "fileCount": 198,
+        "sha256": "39c913fd78119606533f1ddb388f7bc0b0e14cce07f026add92c119a85ede513",
+        "filesManifest": "hash-manifests/raval-reference-source.txt"
+      },
+      "canonicalPipelineSha256": "276738104a9128f8ef2d3f241f0e2f65ec0d1bccbef8e2decea5cc960eabb153",
+      "canonicalRecordedSha256": "276738104a9128f8ef2d3f241f0e2f65ec0d1bccbef8e2decea5cc960eabb153",
+      "matchesCanonical": true
+    },
+    "ravalScratchCopy": {
+      "source": {
+        "fileCount": 197,
+        "sha256": "deaacabd767731395986c5275d530013c2bdc3e2178c1a516c47f70d720b25c5",
+        "filesManifest": "hash-manifests/raval-scratch-source.txt"
+      }
+    },
+    "ravalBuilt": {
+      "fileCount": 19,
+      "sha256": "5eb899375146374b9c2e3e3e37c8106940044e924d861475073b6a33a05bee72",
+      "filesManifest": "hash-manifests/raval-artifact.txt",
+      "newestMtime": "2026-11-05T16:16:22.812Z"
+    }
+  }
+}

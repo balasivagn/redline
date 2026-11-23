@@ -1,0 +1,164 @@
+{
+  "product": "raval",
+  "task": "T12C",
+  "repeat": 3,
+  "viewport": "1280x800",
+  "theme": "light",
+  "nodes": 10000,
+  "pass": "corrections",
+  "startedAt": "2026-11-05T17:29:52.021Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 3312,
+      "type": "click",
+      "detail": "page (200,300)"
+    },
+    {
+      "t": 3566,
+      "type": "api",
+      "detail": "chrome.tabs.sendMessage TOGGLE_PANEL (same message as action.onClicked)"
+    },
+    {
+      "t": 3652,
+      "type": "note",
+      "detail": "mode \"inspect\" already active — no click (clicking it would toggle browse)"
+    },
+    {
+      "t": 3656,
+      "type": "click",
+      "detail": "panel [data-mode=\"browse\"]"
+    },
+    {
+      "t": 6962,
+      "type": "click",
+      "detail": "page (200,300)"
+    },
+    {
+      "t": 7227,
+      "type": "click",
+      "detail": "panel [data-mode=\"inspect\"]"
+    },
+    {
+      "t": 7322,
+      "type": "hover",
+      "detail": "#n50"
+    },
+    {
+      "t": 9945,
+      "type": "click",
+      "detail": "page (200,300)"
+    }
+  ],
+  "steps": [
+    {
+      "name": "dormant load on 10000 nodes",
+      "outcome": "ok",
+      "ms": 67,
+      "detail": {
+        "domComplete": 21.099999994039536,
+        "loadEvent": 21.19999998807907,
+        "duration": 21.19999998807907
+      }
+    },
+    {
+      "name": "dormant phase: scroll + rAF + click + longtasks (observer)",
+      "outcome": "ok",
+      "ms": 2261,
+      "detail": {
+        "scrollMs": 0,
+        "framesIn2s": 122,
+        "longtasksObserved": 0,
+        "legacyGetEntriesByType": 0,
+        "pageClickDelivered": true,
+        "clicksBefore": 0,
+        "clicksAfter": 1
+      }
+    },
+    {
+      "name": "passive state: product present, no capture mode",
+      "outcome": "ok",
+      "ms": 1392
+    },
+    {
+      "name": "passive phase: scroll + rAF + click + longtasks",
+      "outcome": "ok",
+      "ms": 2258,
+      "detail": {
+        "scrollMs": 0,
+        "framesIn2s": 121,
+        "longtasksObserved": 0,
+        "legacyGetEntriesByType": 0,
+        "pageClickDelivered": true,
+        "clicksBefore": 1,
+        "clicksAfter": 2
+      }
+    },
+    {
+      "name": "active state: inspect-hover goal on same node/coords",
+      "outcome": "ok",
+      "ms": 722,
+      "detail": {
+        "hoverTarget": "#n50",
+        "box": {
+          "x": 0,
+          "y": -1640,
+          "width": 1280,
+          "height": 17
+        }
+      }
+    },
+    {
+      "name": "active phase: scroll + rAF + click + longtasks",
+      "outcome": "ok",
+      "ms": 2265,
+      "detail": {
+        "scrollMs": 0,
+        "framesIn2s": 121,
+        "longtasksObserved": 0,
+        "legacyGetEntriesByType": 0,
+        "pageClickDelivered": false,
+        "clicksBefore": 2,
+        "clicksAfter": 2
+      }
+    }
+  ],
+  "console": {
+    "page": [
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type.",
+      "[warning] Deprecated API for given entry type."
+    ],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "ebddpkidhbebiahgfohkibpehljicgkh",
+  "longtaskSupport": {
+    "supported": true,
+    "prior": 0
+  },
+  "t12c": {
+    "passiveMode": "browse",
+    "activeMode": "inspect-hover",
+    "hoverTarget": {
+      "selector": "#n50",
+      "box": {
+        "x": 0,
+        "y": -1640,
+        "width": 1280,
+        "height": 17
+      }
+    }
+  },
+  "counts": {
+    "inputs": 8,
+    "clicks": 5,
+    "keys": 0,
+    "passed": 6,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T17:30:02.224Z"
+}

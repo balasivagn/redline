@@ -1,0 +1,52 @@
+{
+  "product": "raval",
+  "task": "VIS",
+  "repeat": 1,
+  "viewport": "1440x900",
+  "theme": "light",
+  "outcome": "all-steps-ok",
+  "steps": [
+    {
+      "name": "dormant",
+      "outcome": "ok",
+      "ms": 735
+    },
+    {
+      "name": "toolbar/panel",
+      "outcome": "ok",
+      "ms": 30
+    },
+    {
+      "name": "hover inspect",
+      "outcome": "ok",
+      "ms": 715
+    },
+    {
+      "name": "measurement result",
+      "outcome": "ok",
+      "ms": 1684
+    },
+    {
+      "name": "guides",
+      "outcome": "ok",
+      "ms": 635
+    },
+    {
+      "name": "markup/annotate",
+      "outcome": "ok",
+      "ms": 551
+    },
+    {
+      "name": "tokens + help surfaces",
+      "outcome": "ok",
+      "ms": 1572
+    }
+  ],
+  "counts": {
+    "inputs": 8,
+    "clicks": 0,
+    "keys": 6,
+    "passed": 7,
+    "failed": 0
+  }
+}

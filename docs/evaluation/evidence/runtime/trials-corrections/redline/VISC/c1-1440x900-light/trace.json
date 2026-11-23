@@ -1,0 +1,112 @@
+{
+  "product": "redline",
+  "task": "VISC",
+  "repeat": 1,
+  "viewport": "1440x900",
+  "theme": "light",
+  "pass": "corrections",
+  "startedAt": "2026-11-05T17:32:26.501Z",
+  "browserVersion": "157.0.8103.15",
+  "inputs": [
+    {
+      "t": 1521,
+      "type": "api",
+      "detail": "chrome: __redlineTest.toggleTab (same injector.toggle as action click / toggle-redline command)"
+    },
+    {
+      "t": 1690,
+      "type": "pointer",
+      "detail": "neutral (400,380)"
+    },
+    {
+      "t": 32938,
+      "type": "pointer",
+      "detail": "over product surface"
+    },
+    {
+      "t": 33658,
+      "type": "hover",
+      "detail": "#type-h"
+    }
+  ],
+  "steps": [
+    {
+      "name": "dormant (fonts.ready + settled)",
+      "outcome": "ok",
+      "ms": 728
+    },
+    {
+      "name": "toolbar/panel — REST state (pointer parked at neutral, settled)",
+      "outcome": "ok",
+      "ms": 1236,
+      "detail": {
+        "opacity": "1",
+        "filter": "none",
+        "animations": []
+      }
+    },
+    {
+      "name": "toolbar/panel — HOVER state (pointer over surface)",
+      "outcome": "ok",
+      "ms": 30651,
+      "detail": {
+        "opacity": "1",
+        "filter": "none",
+        "animations": []
+      }
+    },
+    {
+      "name": "runtime font evidence",
+      "outcome": "ok",
+      "ms": 3,
+      "detail": {
+        "facesDeclared": [],
+        "facesLoadedAtCapture": [],
+        "forcedLoad": {
+          "tried": [],
+          "settled": [],
+          "after": []
+        },
+        "renderedProbe": {
+          "neuePlakTextWidth": 154.146484375,
+          "appleSystemWidth": 154.146484375,
+          "distinctFace": false,
+          "checkNow": true
+        },
+        "surfaceFont": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "fontResourcesSeen": 0
+      }
+    },
+    {
+      "name": "hover inspect (unchanged VIS surface, for pairing)",
+      "outcome": "ok",
+      "ms": 710
+    }
+  ],
+  "console": {
+    "page": [],
+    "sw": [],
+    "errors": []
+  },
+  "extensionId": "oodbmobigjfjcjmjmbaihhpljakkmmgh",
+  "visc": {
+    "restState": {
+      "opacity": "1",
+      "filter": "none",
+      "animations": []
+    },
+    "hoverState": {
+      "opacity": "1",
+      "filter": "none",
+      "animations": []
+    }
+  },
+  "counts": {
+    "inputs": 4,
+    "clicks": 0,
+    "keys": 0,
+    "passed": 5,
+    "failed": 0
+  },
+  "finishedAt": "2026-11-05T17:33:00.786Z"
+}
